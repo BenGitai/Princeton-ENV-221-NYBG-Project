@@ -9,16 +9,16 @@
  ],
  "species": [
   {
-   "id": "iris-pseudacorus",
-   "scientific_name": "Iris pseudacorus",
+   "id": "artemisia-vulgaris",
+   "scientific_name": "Artemisia vulgaris",
    "names": [
-    "Iris pseudacorus"
+    "Artemisia vulgaris"
    ],
    "synonyms": [],
    "common_names": [
-    "yellow flag",
-    "water flag",
-    "yellow flag iris"
+    "mugwort",
+    "common wormwood",
+    "green-ginger"
    ],
    "category": 1,
    "list_sources": [
@@ -30,69 +30,436 @@
    "provenance": {
     "names": "NYBG invasive species list 2026",
     "category": "NYBG invasive species list 2026",
-    "info_page": "ENV 221 info page (pptx)",
-    "public": [
-     "Stone, K. R. 2009, Iris pseudacorus, Fire Effects Information System, USDA Forest Service (reference numbers omitted) (U.S. government work, public domain)"
+    "voices": [
+     "Melissa Ozawa, \"Ask the Experts: How Do You Reduce Invasive Plants Without Using Herbicides?\", Perfect Earth Project, May 16, 2025",
+     "Leslie Coleman, NYBG Plant Information Service, \"How can I get rid of mugwort?\", NYBG LibAnswers (updated Oct 7, 2026)"
     ]
    },
-   "info_page": {
-    "origin_line": "INVASIVE: native to Europe, Western Asia, and Northeast Africa",
-    "native_range": "Europe, Western Asia, and Northeast Africa",
-    "impact": "Outcompetes native species by forming dense, impenetrable colonies. Because they grow in wet environments, the seeds are able to spread via water. This plant is toxic to animals.",
-    "impact_source": "https://www.lhprism.org/iris-pseudacorus-yellow-iris/",
-    "photo": "iris-pseudacorus.png",
-    "photo_credit": "Photo: Myrabella / Wikimedia Commons, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=19482170",
-    "alternatives": [
-     {
-      "name": "Marsh marigold",
-      "photo": "public/caltha-palustris.jpg",
-      "credit": "Photo: GT1976, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:2018-04-09_(120)_Caltha_palustris_(marsh-marigold)_at_Bichlh%C3%A4usl_at_Haltgraben_in_Frankenfels.jpg)"
-     },
-     {
-      "name": "Yellow stargrass",
-      "photo": "public/hypoxis-hirsuta.jpg",
-      "credit": "Photo: Patrick Alexander from Las Cruces, NM, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Hypoxis_hirsuta_-_Flickr_-_aspidoscelis_(1).jpg)"
-     },
-     {
-      "name": "Golden star",
-      "photo": "public/chrysogonum-virginianum.jpg",
-      "credit": "Photo: Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Chrysogonum_virginianum_kz01.jpg)"
-     },
-     {
-      "name": "Northern blue flag",
-      "photo": "public/iris-versicolor.jpg",
-      "credit": "Photo: Cbaile19, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Iris_versicolor,_Bird_Park,_2026-05-18.jpg)"
-     }
+   "voices": [
+    {
+     "title": "Steaming the Native Plant Garden",
+     "source": "Melissa Ozawa, \"Ask the Experts: How Do You Reduce Invasive Plants Without Using Herbicides?\", Perfect Earth Project, May 16, 2025",
+     "speaker": "Michael Hagen, curator of the Rock Garden and Native Plant Garden",
+     "text": [
+      "The beautiful Native Plant Garden opened in 2013, but by 2021 the meadow had succumbed to mugwort pressures.",
+      "Since the garden can see a million visitors, Michael Hagen, curator of the Rock Garden and Native Plant Garden, and his team needed quick results. They decided to try to steam away the mugwort in the fall.",
+      "After clearing the area (they discovered manually removing the weeds and then broadforking was the most effective), they placed a large steam blanket on the ground, covering it with a heavy chain to keep as much of the steam in as possible, and steamed for about two hours.",
+      "They then seeded with a native Virginia wild rye cover crop to prevent any seeds setting in over the winter.",
+      "In the spring, they replanted with native perennial plugs like Monarda fistulosa, Heliopsis, and a mix of native asters. They also discovered that adding biochar was “the magic ingredient” for improving plant health after steaming.",
+      "Steaming is a very expensive process, but if you don’t want to use harmful herbicides, it’s the best way to clear an area quickly so you can manage it effectively, he says."
+     ],
+     "quote": "It’s an ongoing process, but one that is exciting",
+     "url": "https://perfectearthproject.org/managing-invasive-plants/"
+    },
+    {
+     "title": "In your own garden",
+     "source": "Leslie Coleman, NYBG Plant Information Service, \"How can I get rid of mugwort?\", NYBG LibAnswers (updated Oct 7, 2026)",
+     "speaker": "Leslie Coleman, NYBG Plant Information Service",
+     "text": [
+      "Mugwort (Artemisia vulgaris) is a terribly difficult to manage weed and there is no technique or control that has been developed yet that will eradicate it in your yard.",
+      "It is considered a prohibited invasive species in the states of New York, New Jersey and Connecticut.",
+      "It will help with techniques to avoid as well, such as pulling up the plants, which may only make matters worse. Sticking with the repeated treatments is important for maximum impact."
+     ],
+     "url": "https://libanswers.nybg.org/faq/433380"
+    }
+   ],
+   "completeness": 0,
+   "tour_stop": 2
+  },
+  {
+   "id": "ampelopsis-glandulosa",
+   "scientific_name": "Ampelopsis glandulosa",
+   "names": [
+    "Ampelopsis glandulosa",
+    "Ampelopsis glandulosa var. brevipedunculata"
+   ],
+   "synonyms": [],
+   "common_names": [
+    "porcelain-berry"
+   ],
+   "category": 1,
+   "list_sources": [
+    "NYS/LH PRISM Tier 1-4",
+    "NYS 575",
+    "PGSIP",
+    "RegionalProhibited"
+   ],
+   "kind": "plant",
+   "provenance": {
+    "names": "NYBG invasive species list 2026",
+    "category": "NYBG invasive species list 2026",
+    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+    "public": [
+     "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 118-119 (U.S. government work, public domain)"
     ]
+   },
+   "forest_plan": {
+    "common_name": "porcelain-berry",
+    "family": "Vitaceae",
+    "plan_section": "Invasive Plants of Immediate Concern",
+    "summary": "Porcelain-berry is a fast-growing, bird-dispersed woody vine that thrives along forest edges and in canopy gaps where it damages saplings and tree crowns. Seeds remain viable in the soil for two years (Emmerich, 1999).",
+    "native_range": "China, Korea, Japan, and the Russian Far East",
+    "first_record": "unknown, has spread substantially since 1999",
+    "threat": "Porcelain-berry engulfs seedlings and saplings of native trees, damages crowns of mature plants, and shades out herbaceous plants.",
+    "control": "Physical removal of mature plants is potentially damaging to surrounding native plants. Cut climbing vines, remove from native vegetation, if possible, and grub roots or apply herbicide to cut stump. Most porcelain-berry present in the Forest are seedlings and young saplings that can be mechanically removed."
    },
    "public": {
-    "summary": {
-     "text": "Paleyellow iris is native to Europe, northern Africa, and temperate Asia. A valued horticultural plant, paleyellow iris was brought to North America and escaped cultivation, often spreading down watercourses or washing downstream in floods.",
-     "source": "Stone, K. R. 2009, Iris pseudacorus, Fire Effects Information System, USDA Forest Service (reference numbers omitted) (U.S. government work, public domain)"
-    },
     "checklist": {
      "items": [
-      "The few to several leaves of paleyellow iris are stiff and erect, linear, and 10 to 35 inches (25-90 cm) long.",
-      "Flowers are bright yellow or cream-colored and 3 to 4 inches (7-9 cm) wide.",
-      "Paleyellow iris fruits are 6-angled capsules, 2 to 4 inches (5-9 cm) long.",
-      "Paleyellow iris has rhizomes that are 0.4 to 2 inches (1-4 cm) in diameter."
+      "Plant: deciduous, woody, perennial vine that resembles grape and climbs by non-adhesive tendrils at the base of each leaf",
+      "Leaves: alternate, simple, 3-5 lobed to highly dissected with heart-shaped base and coarsely toothed margins, shiny underneath with hairs on veins.",
+      "Flowers, fruits and seeds: tiny, greenish-white flowers with petals separate at their tips occur in flat-topped clusters opposite the leaves; appear in summer (June through August); fruit is a speckled berry in colors ranging from aqua to pink to purple; each berry carries 2-4 seeds.",
+      "Look-alikes: native species of grape (Vitis) and peppervine (Ampelopsis) including heartleaf peppervine (Ampelopsis cordata) which is native to the Southeast and has unlobed leaves and smooth (hairless) stems; other native Ampelopsis have compound leaves."
      ],
-     "source": "Stone, K. R. 2009, Iris pseudacorus, Fire Effects Information System, USDA Forest Service (reference numbers omitted) (U.S. government work, public domain)"
+     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 118-119 (U.S. government work, public domain)"
     },
     "seasons": [
      {
       "months": [
-       5,
        6,
-       7
+       7,
+       8
       ],
-      "look": "Paleyellow iris flowers from late May to early July in North America.",
-      "source": "Stone, K. R. 2009, Iris pseudacorus, Fire Effects Information System, USDA Forest Service (reference numbers omitted) (U.S. government work, public domain)"
+      "look": "Flowers, fruits and seeds: tiny, greenish-white flowers with petals separate at their tips occur in flat-topped clusters opposite the leaves; appear in summer (June through August); fruit is a speckled berry in colors ranging from aqua to pink to purple; each berry carries 2-4 seeds.",
+      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 118-119 (U.S. government work, public domain)"
      }
     ]
    },
-   "tour_stop": 2,
-   "completeness": 1
+   "completeness": 1,
+   "tour_stop": 3
+  },
+  {
+   "id": "celastrus-orbiculatus",
+   "scientific_name": "Celastrus orbiculatus",
+   "names": [
+    "Celastrus orbiculatus"
+   ],
+   "synonyms": [],
+   "common_names": [
+    "Asian bittersweet",
+    "Japanese bittersweet",
+    "Oriental bittersweet"
+   ],
+   "category": 1,
+   "list_sources": [
+    "NYS/LH PRISM Tier 1-4",
+    "NYS 575",
+    "RegionalProhibited"
+   ],
+   "kind": "plant",
+   "provenance": {
+    "names": "NYBG invasive species list 2026",
+    "category": "NYBG invasive species list 2026",
+    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+    "public": [
+     "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 115-116 (U.S. government work, public domain)"
+    ]
+   },
+   "forest_plan": {
+    "common_name": "Asian bittersweet",
+    "family": "Celastraceae",
+    "plan_section": "Invasive Plants of Immediate Concern",
+    "summary": "Bittersweet is a bird-and animal-dispersed, aggressive woody vine that colonizes forest edges produces copious quantities of fruit. Its seeds have a high germination rate. Once established it is very difficult to remove.",
+    "native_range": "Japan and China",
+    "first_record": "unknown",
+    "threat": "Bittersweet can choke out native trees, shrubs, and herbs. Aggressive climbing stems pull down saplings and damage tree crowns. Bittersweet is a problem in disturbed areas along edges and in canopy gaps.",
+    "control": "Physical removal of mature plants is difficult and often damages surrounding native plants. Seedlings and young plants should be pulled as soon as they are seen."
+   },
+   "public": {
+    "checklist": {
+     "items": [
+      "Plant: deciduous, woody, twining vine, sometimes occurring as a trailing shrub; stems of older plants can reach 4 in. in diameter.",
+      "Leaves: alternate, glossy and rounded with finely toothed margins.",
+      "Flowers, fruits and seeds: abundant clusters of small greenish flowers emerge from most leaf axils; globular, green to yellow fruits split open at maturity to reveal fleshy red-orange arils that cover the seeds",
+      "Look-alikes: is easily confused with the native American bittersweet (Celastrus scandens), which produces flowers just at the terminal ends (stem tips) rather than from multiple leaf axils as in the exotic invasive."
+     ],
+     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 115-116 (U.S. government work, public domain)"
+    }
+   },
+   "completeness": 1,
+   "tour_stop": 4
+  },
+  {
+   "id": "reynoutria-japonica",
+   "scientific_name": "Reynoutria japonica",
+   "names": [
+    "Reynoutria japonica",
+    "Reynoutria japonica var. japonica"
+   ],
+   "synonyms": [
+    "Fallopia japonica",
+    "Polygonum cuspidatum",
+    "Fallopia japonica var. japonica"
+   ],
+   "common_names": [
+    "Japanese knotweed",
+    "Mexican-bamboo"
+   ],
+   "category": 1,
+   "list_sources": [
+    "NYS 575",
+    "RegionalProhibited",
+    "NYS/LH PRISM Tier 1-4"
+   ],
+   "kind": "plant",
+   "provenance": {
+    "names": "NYBG invasive species list 2026",
+    "category": "NYBG invasive species list 2026",
+    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+    "public": [
+     "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 48-49 (U.S. government work, public domain)"
+    ]
+   },
+   "forest_plan": {
+    "common_name": "knotweeds",
+    "family": "Polygonaceae",
+    "plan_section": "Invasive Plants of Immediate Concern",
+    "summary": "Knotweed is a wind-or water-dispersed, sun-loving, perennial that grows from nearly impenetrable mats of rhizomes. Once established, it forms a monoculture that prevents the growth of native plants. It is very difficult to control.",
+    "native_range": "Asia",
+    "first_record": "1901 accession record",
+    "threat": "Knotweed has colonized large areas of the Bronx River floodplain and is invading the upland forest along edges and in gaps. It completely displaces native vegetation—in fact, nothing can grow through the mats of rhizomes.",
+    "control": "Small populations can be treated with a 33% Rodeo® mixture, applied with a foam paint brush to all leaves and stem surfaces. Start applications in early May to prevent stems from growing tall and hardening off. If this is not possible, consider cutting stems and then treating. Repeat treatments are necessary. Larger colonies are a challenge and their management requires repeated monthly cutting beginning in May and ending in September. Once stem density of a colony decreases, densely planting an area with restoration trees and continuing knotweed management will further reduce its vigor."
+   },
+   "public": {
+    "impact": {
+     "text": "It spreads quickly to form dense thickets and pushes out native plant species. Knotweed poses a significant threat to riparian areas where it can survive flooding events and rapidly colonize scoured shores and islands. Once established, populations are extremely persistent.",
+     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 48-49 (U.S. government work, public domain)"
+    },
+    "checklist": {
+     "items": [
+      "Plant: upright, shrubby, herbaceous perennial 4-10 ft. tall with stems that are smooth, stout and hollow; stem leaf junctures are swollen and surrounded by a membranous sheath called an “ocrea” which is typical of the family.",
+      "Leaves: variable; about 6 in. long by 3-4 in. wide, broadly oval to somewhat triangular with a truncated base and a tapered tip.",
+      "Flowers, fruits and seeds: tiny greenish to white colored flowers occur in attractive sprays in summer; fruits are winged on three sides; seeds are triangular, dark brown, shiny and about 1/10 in. long.",
+      "Look-alikes: the lovely native Virginia knotweed (Tovara virginiana), and two exotic invasive relatives - prince’s feather (Polygonum orientale) and giant knotweed (Polygonum sachalinense)."
+     ],
+     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 48-49 (U.S. government work, public domain)"
+    },
+    "seasons": [
+     {
+      "months": [
+       6,
+       7,
+       8
+      ],
+      "look": "Flowers, fruits and seeds: tiny greenish to white colored flowers occur in attractive sprays in summer; fruits are winged on three sides; seeds are triangular, dark brown, shiny and about 1/10 in. long.",
+      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 48-49 (U.S. government work, public domain)"
+     }
+    ],
+    "photo": {
+     "file": "public/reynoutria-japonica.jpg",
+     "credit": "Photo: W.carter, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Reynoutria_japonica_in_Brastad_1.jpg)"
+    }
+   },
+   "completeness": 1,
+   "tour_stop": 5
+  },
+  {
+   "id": "ficaria-verna",
+   "scientific_name": "Ficaria verna",
+   "names": [
+    "Ficaria verna"
+   ],
+   "synonyms": [
+    "Ranunculus ficaria"
+   ],
+   "common_names": [
+    "lesser celandine",
+    "fig buttercup",
+    "ranunculus",
+    "Ficaria"
+   ],
+   "category": 1,
+   "list_sources": [
+    "NYS/LH PRISM Tier 1-4",
+    "NYS 575",
+    "RegionalProhibited"
+   ],
+   "kind": "plant",
+   "provenance": {
+    "names": "NYBG invasive species list 2026",
+    "category": "NYBG invasive species list 2026",
+    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+    "public": [
+     "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 44-45 (U.S. government work, public domain)"
+    ],
+    "voices": [
+     "Robert Naczi, \"All that Glitters…\", NYBG Plant Talk, April 29, 2009"
+    ]
+   },
+   "forest_plan": {
+    "common_name": "lesser celandine",
+    "family": "Ranunculaceae",
+    "plan_section": "Invasive Plants of Immediate Concern",
+    "summary": "Lesser celandine is a spring ephemeral that grows from belowground tubers, bulbils, and seed. It leafs out in early spring, flowers in March-April, and goes dormant by early summer. It thrives in disturbed areas, spreads easily, and forms dense monocultures that inhibit the growth of native species.",
+    "native_range": "Europe",
+    "first_record": "1900 accession record",
+    "threat": "Lesser celandine has spread across the Garden landscape and region in the past decade, primarily invading river banks, streams, and roadsides, but also invading upland forests. Water plays a role in spreading this species’ seeds and bulbils. Lawn mowers, string trimmers, and other garden tools also spread lesser celandine across the landscape.",
+    "control": "This species is extremely difficult to control. Hand weeding smaller upland patches in the Forest has been successful with 80% control per season. All bulbils and tubers must be removed completely and discarded plant material kept separate from regular compost and monitored closely. Herbicide treatment with a 33% Rodeo® mixture before the plants flower can be effective if the conditions for uptake are perfect."
+   },
+   "public": {
+    "checklist": {
+     "items": [
+      "Plant: perennial herbaceous spring ephemeral plant with thick tuberous roots and bulblets.",
+      "Leaves: shiny, dark green, kidney-shaped, and stalked.",
+      "Flowers, fruits and seeds: glossy, butter-yellow flowers appear in March and April supported on delicate stalks above the leaves. Aboveground portions of lesser celandine die back by early June.",
+      "Look-alikes: marsh marigold (Caltha palustris), a native relative in the buttercup family, wood or celandine poppy (Stylophorum diphyllum) and greater celandine (Chelidonium majus), native and non-native members of the poppy family, respectively."
+     ],
+     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 44-45 (U.S. government work, public domain)"
+    },
+    "seasons": [
+     {
+      "months": [
+       3,
+       4
+      ],
+      "look": "Flowers, fruits and seeds: glossy, butter-yellow flowers appear in March and April supported on delicate stalks above the leaves. Aboveground portions of lesser celandine die back by early June.",
+      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 44-45 (U.S. government work, public domain)"
+     }
+    ],
+    "natives": {
+     "text": "Wood poppy (Stylophorum canadense) and marsh marigold (Caltha palustris) are two good native alternatives available depending on the conditions of the planting site.",
+     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 44-45 (U.S. government work, public domain)"
+    }
+   },
+   "completeness": 1,
+   "voices": [
+    {
+     "title": "Gold on the Bronx River floodplain",
+     "source": "Robert Naczi, \"All that Glitters…\", NYBG Plant Talk, April 29, 2009",
+     "speaker": "Robert Naczi, Ph.D., Curator of North American Botany",
+     "text": [
+      "At this time of year, one can hardly miss the grand display of yellow flowers on the floodplain of the Bronx River. The show is especially spectacular from the vantage point of the Magnolia Way bridge at the northern end of the Garden.",
+      "The profusion of yellow blooms belongs to an invasive species, Ranunculus ficaria, the Lesser Celandine."
+     ],
+     "quote": "Yes, beautiful, but a menace nevertheless.",
+     "url": "https://www.nybg.org/blogs/plant-talk/2009/04/science/all-that-glitters%e2%80%a6/"
+    }
+   ],
+   "tour_stop": 6
+  },
+  {
+   "id": "aralia-elata",
+   "scientific_name": "Aralia elata",
+   "names": [
+    "Aralia elata"
+   ],
+   "synonyms": [],
+   "common_names": [
+    "Japanese angelica tree",
+    "angelica tree",
+    "Japanese aralia"
+   ],
+   "category": 1,
+   "list_sources": [
+    "NYS/LH PRISM Tier 1-4",
+    "NYS 575",
+    "RegionalProhibited"
+   ],
+   "kind": "plant",
+   "provenance": {
+    "names": "NYBG invasive species list 2026",
+    "category": "NYBG invasive species list 2026",
+    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+    "public": [
+     "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 137-138 (U.S. government work, public domain)"
+    ]
+   },
+   "forest_plan": {
+    "common_name": "Japanese angelica tree",
+    "family": "Araliaceae",
+    "plan_section": "Invasive Plants of Immediate Concern",
+    "summary": "Japanese angelica tree is a spiny, colony-forming tree that spreads by root suckers and forms large clumps in disturbed or open areas throughout our region.",
+    "native_range": "Japan, Korea, Manchuria, and Russian Far East",
+    "first_record": "1901 accession record",
+    "threat": "A vigorous grower that outcompetes native trees and shrubs. This is by far the most threatening woody invasive plant species currently growing in the Forest. Its seeds are more abundant in the Forest soil seedbank than any other species. Previous mechanical management and recent natural disturbances have resulted in an exponential spread of this species over the past five years.",
+    "control": "First- and second-year seedlings are carefully weeded using a weed fork to remove all parts of the root system. Saplings less than one meter tall are treated with a 50% Rodeo® mixture applied with a foam brush to leaves and stems. Young trees larger than one meter tall are cut with a handsaw by 1/3 diameter and the fresh cut is treated with 50% Rodeo® mixture. Wounding the trees but not felling them results in greater uptake and better control. Based on inventory data, Forest staff target priority areas throughout the growing season and remove all flowering individuals in July to reduce additional seed production in August. All treated areas are monitored for three to four weeks after an application. Follow-up treatments are necessary for at least two years."
+   },
+   "public": {
+    "checklist": {
+     "items": [
+      "It can grow to 30 ft. in height.",
+      "It has prickly stems and large compound leaves that are 2 or 3 times pinnate.",
+      "Flowers are small and white and emerge from tips of stems in broad umbels 1-2 ft. across that lack a central stalk.",
+      "Fruits are black and about 1/10 in. across."
+     ],
+     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 137-138 (U.S. government work, public domain)"
+    },
+    "seasons": [
+     {
+      "months": [
+       7,
+       8,
+       9
+      ],
+      "look": "Flowering occurs late July through August and fruits mature in August and September.",
+      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 137-138 (U.S. government work, public domain)"
+     }
+    ]
+   },
+   "completeness": 1,
+   "tour_stop": 7
+  },
+  {
+   "id": "hedera-helix",
+   "scientific_name": "Hedera helix",
+   "names": [
+    "Hedera helix",
+    "Hedera helix ssp. helix"
+   ],
+   "synonyms": [],
+   "common_names": [
+    "English ivy",
+    "common ivy"
+   ],
+   "category": 1,
+   "list_sources": [
+    "PGSIP",
+    "RegionalProhibited",
+    "NYS/LH PRISM Tier 1-4"
+   ],
+   "kind": "plant",
+   "provenance": {
+    "names": "NYBG invasive species list 2026",
+    "category": "NYBG invasive species list 2026",
+    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+    "public": [
+     "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 105-106 (U.S. government work, public domain)"
+    ]
+   },
+   "forest_plan": {
+    "common_name": "English ivy",
+    "family": "Araliaceae",
+    "plan_section": "Invasive Plants of Immediate Concern",
+    "summary": "English ivy is a shade-tolerant, evergreen vine, commonly used as a groundcover in cultivation, which spreads vegetatively or by bird-dispersed seeds.",
+    "native_range": "Europe",
+    "first_record": "unknown",
+    "threat": "English ivy forms a dense groundcover that overwhelms native species. Forest staff have been removing all fruiting specimens across the grounds over the past decade, reducing the amount of propagule pressure within the landscape and Forest.",
+    "control": "English ivy is effectively managed by mechanical removal in late fall or early winter when native plants are dormant."
+   },
+   "public": {
+    "checklist": {
+     "items": [
+      "Plant: evergreen perennial climbing vine that attaches to bark of trees, brickwork and other surfaces by root-like structures that exude a glue-like substance to aid in adherence.",
+      "Leaves: alternate, dark green, waxy, somewhat leathery; extremely variable leaf forms, from unlobed to 3-5 lobed; typically green with whitish veins.",
+      "Flowers, fruits and seeds: flowering occurs in late summer to early fall, typically under full sun conditions; flowers are small, greenish-yellow and occur in globular starburst type inflorescences at tips of flowering stems; fruits are black with a fleshy outer layer and stone-like seeds.",
+      "Poison ivy (Toxicodendron radicans) may sometimes be confused with English ivy because of its hairy stems but because it is deciduous, it will lack leaves in the winter."
+     ],
+     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 105-106 (U.S. government work, public domain)"
+    },
+    "seasons": [
+     {
+      "months": [
+       8,
+       9,
+       10
+      ],
+      "look": "Flowers, fruits and seeds: flowering occurs in late summer to early fall, typically under full sun conditions; flowers are small, greenish-yellow and occur in globular starburst type inflorescences at tips of flowering stems; fruits are black with a fleshy outer layer and stone-like seeds.",
+      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 105-106 (U.S. government work, public domain)"
+     }
+    ]
+   },
+   "completeness": 1,
+   "tour_stop": 8
   },
   {
    "id": "vinca-minor",
@@ -177,8 +544,187 @@
      "credit": "Photo: George Chernilevsky, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vinca_minor_2011_G2.jpg)"
     }
    },
-   "tour_stop": 3,
-   "completeness": 1
+   "completeness": 1,
+   "tour_stop": 9
+  },
+  {
+   "id": "iris-pseudacorus",
+   "scientific_name": "Iris pseudacorus",
+   "names": [
+    "Iris pseudacorus"
+   ],
+   "synonyms": [],
+   "common_names": [
+    "yellow flag",
+    "water flag",
+    "yellow flag iris"
+   ],
+   "category": 1,
+   "list_sources": [
+    "NYS/LH PRISM Tier 1-4",
+    "NYS 575",
+    "RegionalProhibited"
+   ],
+   "kind": "plant",
+   "provenance": {
+    "names": "NYBG invasive species list 2026",
+    "category": "NYBG invasive species list 2026",
+    "info_page": "ENV 221 info page (pptx)",
+    "public": [
+     "Stone, K. R. 2009, Iris pseudacorus, Fire Effects Information System, USDA Forest Service (reference numbers omitted) (U.S. government work, public domain)"
+    ]
+   },
+   "info_page": {
+    "origin_line": "INVASIVE: native to Europe, Western Asia, and Northeast Africa",
+    "native_range": "Europe, Western Asia, and Northeast Africa",
+    "impact": "Outcompetes native species by forming dense, impenetrable colonies. Because they grow in wet environments, the seeds are able to spread via water. This plant is toxic to animals.",
+    "impact_source": "https://www.lhprism.org/iris-pseudacorus-yellow-iris/",
+    "photo": "iris-pseudacorus.png",
+    "photo_credit": "Photo: Myrabella / Wikimedia Commons, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=19482170",
+    "alternatives": [
+     {
+      "name": "Marsh marigold",
+      "photo": "public/caltha-palustris.jpg",
+      "credit": "Photo: GT1976, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:2018-04-09_(120)_Caltha_palustris_(marsh-marigold)_at_Bichlh%C3%A4usl_at_Haltgraben_in_Frankenfels.jpg)"
+     },
+     {
+      "name": "Yellow stargrass",
+      "photo": "public/hypoxis-hirsuta.jpg",
+      "credit": "Photo: Patrick Alexander from Las Cruces, NM, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Hypoxis_hirsuta_-_Flickr_-_aspidoscelis_(1).jpg)"
+     },
+     {
+      "name": "Golden star",
+      "photo": "public/chrysogonum-virginianum.jpg",
+      "credit": "Photo: Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Chrysogonum_virginianum_kz01.jpg)"
+     },
+     {
+      "name": "Northern blue flag",
+      "photo": "public/iris-versicolor.jpg",
+      "credit": "Photo: Cbaile19, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Iris_versicolor,_Bird_Park,_2026-05-18.jpg)"
+     }
+    ]
+   },
+   "public": {
+    "summary": {
+     "text": "Paleyellow iris is native to Europe, northern Africa, and temperate Asia. A valued horticultural plant, paleyellow iris was brought to North America and escaped cultivation, often spreading down watercourses or washing downstream in floods.",
+     "source": "Stone, K. R. 2009, Iris pseudacorus, Fire Effects Information System, USDA Forest Service (reference numbers omitted) (U.S. government work, public domain)"
+    },
+    "checklist": {
+     "items": [
+      "The few to several leaves of paleyellow iris are stiff and erect, linear, and 10 to 35 inches (25-90 cm) long.",
+      "Flowers are bright yellow or cream-colored and 3 to 4 inches (7-9 cm) wide.",
+      "Paleyellow iris fruits are 6-angled capsules, 2 to 4 inches (5-9 cm) long.",
+      "Paleyellow iris has rhizomes that are 0.4 to 2 inches (1-4 cm) in diameter."
+     ],
+     "source": "Stone, K. R. 2009, Iris pseudacorus, Fire Effects Information System, USDA Forest Service (reference numbers omitted) (U.S. government work, public domain)"
+    },
+    "seasons": [
+     {
+      "months": [
+       5,
+       6,
+       7
+      ],
+      "look": "Paleyellow iris flowers from late May to early July in North America.",
+      "source": "Stone, K. R. 2009, Iris pseudacorus, Fire Effects Information System, USDA Forest Service (reference numbers omitted) (U.S. government work, public domain)"
+     }
+    ]
+   },
+   "completeness": 1,
+   "tour_stop": 10
+  },
+  {
+   "id": "phellodendron-amurense",
+   "scientific_name": "Phellodendron amurense",
+   "names": [
+    "Phellodendron amurense"
+   ],
+   "synonyms": [
+    "Phellodendron japonicum",
+    "Phellodendron lavallei",
+    "Phellodendron sachalinense",
+    "Phellodendron piriforme"
+   ],
+   "common_names": [
+    "Amur corktree",
+    "chinese corktree"
+   ],
+   "category": 1,
+   "list_sources": [
+    "NYS/LH PRISM Tier 1-4",
+    "NYS 575",
+    "PGSIP",
+    "RegionalProhibited"
+   ],
+   "kind": "plant",
+   "provenance": {
+    "names": "NYBG invasive species list 2026",
+    "category": "NYBG invasive species list 2026",
+    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+    "public": [
+     "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 137 (U.S. government work, public domain)"
+    ]
+   },
+   "forest_plan": {
+    "common_name": "Amur corktree",
+    "family": "Rutaceae",
+    "plan_section": "Invasive Plants of Immediate Concern",
+    "summary": "Amur corktree has the qualities of the perfect invasive: it is bird-dispersed, shade and drought-tolerant, and long lived. Female trees can produce large seed crops at a relatively young age.",
+    "native_range": "China, Korea, Siberia, Japan",
+    "first_record": "1896 accession record",
+    "threat": "Since it is shade-tolerant, Amur corktree competes with the regeneration of native tree species throughout the Forest. Amur corktree thrives on good soils and competes with tulip tree and sweetgum on the best sites. Amur corktree is abundant in the Forest soil seedbank and a continual threat to the future of the Forest.",
+    "control": "Seedlings and saplings can be removed by hand or with a weed-wrench. Mature specimens are effectively managed by injecting glyphosate. Cut stumps will resprout and require additional herbicide treatments. Surrounding areas will require at least two years of postremoval management to eliminate seedlings."
+   },
+   "public": {
+    "impact": {
+     "text": "Once established, it can form patches that displace native plants.",
+     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 137 (U.S. government work, public domain)"
+    },
+    "checklist": {
+     "items": [
+      "The distinctive bark is a light golden brown on younger trees and gray-brown, ridged, and furrowed on mature trees.",
+      "Bark of both young and old trees is slightly spongy or corky to the touch and has a distinctive bright neon yellow layer of inner bark that can be revealed with a quick scrape of a pocket-knife.",
+      "The leaves are 10-15 in. long, opposite, pinnately compound with 5-11 (up to 13) entire leaflets that are dark green, turning bright yellow in the fall.",
+      "When crushed, the leaves have a distinctive citrusy smell sometimes likened to a disinfectant or skunk odor.",
+      "From mid-June to mid-July, female trees produce abundant clusters of fruits (technically drupes) which are ¼-½ in. diameter."
+     ],
+     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 137 (U.S. government work, public domain)"
+    },
+    "seasons": [
+     {
+      "months": [
+       5,
+       6
+      ],
+      "look": "Male and female plants are separate (dioecious) and each bears hanging panicles of yellowish-green flowers from May through June.",
+      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 137 (U.S. government work, public domain)"
+     },
+     {
+      "months": [
+       7
+      ],
+      "look": "From mid-June to mid-July, female trees produce abundant clusters of fruits (technically drupes) which are ¼-½ in. diameter.",
+      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 137 (U.S. government work, public domain)"
+     },
+     {
+      "months": [
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "look": "The fruits bright are green, turning black in late summer to fall, and may remain on the tree until winter.",
+      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 137 (U.S. government work, public domain)"
+     }
+    ],
+    "photo": {
+     "file": "public/phellodendron-amurense.jpg",
+     "credit": "Photo: Agnieszka Kwiecień, Nova, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Phellodendron_amurense_Korkowiec_amurski_2019-05-24_03.jpg)"
+    }
+   },
+   "completeness": 1,
+   "tour_stop": 11
   },
   {
    "id": "alliaria-petiolata",
@@ -303,24 +849,18 @@
      "credit": "Photo: Robert Flogaus-Faust, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Alliaria_petiolata_4_RF.jpg)"
     }
    },
-   "tour_stop": 4,
    "completeness": 2
   },
   {
-   "id": "phellodendron-amurense",
-   "scientific_name": "Phellodendron amurense",
+   "id": "acer-platanoides",
+   "scientific_name": "Acer platanoides",
    "names": [
-    "Phellodendron amurense"
+    "Acer platanoides"
    ],
-   "synonyms": [
-    "Phellodendron japonicum",
-    "Phellodendron lavallei",
-    "Phellodendron sachalinense",
-    "Phellodendron piriforme"
-   ],
+   "synonyms": [],
    "common_names": [
-    "Amur corktree",
-    "chinese corktree"
+    "Norway maple",
+    "erable plane"
    ],
    "category": 1,
    "list_sources": [
@@ -333,237 +873,60 @@
    "provenance": {
     "names": "NYBG invasive species list 2026",
     "category": "NYBG invasive species list 2026",
-    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-    "public": [
-     "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 137 (U.S. government work, public domain)"
-    ]
+    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
    },
    "forest_plan": {
-    "common_name": "Amur corktree",
-    "family": "Rutaceae",
+    "common_name": "Norway maple",
+    "family": "Sapindaceae",
     "plan_section": "Invasive Plants of Immediate Concern",
-    "summary": "Amur corktree has the qualities of the perfect invasive: it is bird-dispersed, shade and drought-tolerant, and long lived. Female trees can produce large seed crops at a relatively young age.",
-    "native_range": "China, Korea, Siberia, Japan",
+    "summary": "Norway maple is a wind-dispersed, shade-tolerant tree that has become one of the most widespread and destructive invasive exotic species in eastern forests (Emmerich, 1999). It produces allelopathic chemicals that inhibit the growth of native species.",
+    "native_range": "Europe",
+    "first_record": "1897 (N.L. Britton, 1898)",
+    "threat": "Norway maple is present in small numbers in the Forest but will certainly increase over time. This shade-tolerant species inhibits the regeneration of native plants and can lead to erosion by reducing the herbaceous layer.",
+    "control": "Seedlings and saplings can be removed by hand or with a weed-wrench. Mature specimens can be girdled or cut and treated with glyphosate. Cut stumps should be monitored for resprouting and recut and treated with herbicide if necessary. Injection with glyphosate has proven ineffective."
+   },
+   "completeness": 1
+  },
+  {
+   "id": "acer-pseudoplatanus",
+   "scientific_name": "Acer pseudoplatanus",
+   "names": [
+    "Acer pseudoplatanus"
+   ],
+   "synonyms": [],
+   "common_names": [
+    "sycamore maple",
+    "planetree maple",
+    "great maple",
+    "false planetree",
+    "gray harewood",
+    "english harewood",
+    "scottish plane",
+    "scottish maple"
+   ],
+   "category": 1,
+   "list_sources": [
+    "NYS/LH PRISM Tier 1-4",
+    "NYS 575",
+    "PGSIP",
+    "RegionalProhibited"
+   ],
+   "kind": "plant",
+   "provenance": {
+    "names": "NYBG invasive species list 2026",
+    "category": "NYBG invasive species list 2026",
+    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+   },
+   "forest_plan": {
+    "common_name": "Sycamore maple",
+    "family": "Sapindaceae",
+    "plan_section": "Invasive Plants of Potential Concern in the Future",
+    "summary": "This wind-dispersed, shade tolerant tree inhibits the growth of native species.",
+    "native_range": "Europe",
     "first_record": "1896 accession record",
-    "threat": "Since it is shade-tolerant, Amur corktree competes with the regeneration of native tree species throughout the Forest. Amur corktree thrives on good soils and competes with tulip tree and sweetgum on the best sites. Amur corktree is abundant in the Forest soil seedbank and a continual threat to the future of the Forest.",
-    "control": "Seedlings and saplings can be removed by hand or with a weed-wrench. Mature specimens are effectively managed by injecting glyphosate. Cut stumps will resprout and require additional herbicide treatments. Surrounding areas will require at least two years of postremoval management to eliminate seedlings."
+    "threat": "Sycamore maple is present in small numbers in the Forest but has the potential of increasing over time. This shade-tolerant species inhibits the regeneration of native plants and can lead to erosion by reducing the herbaceous layer.",
+    "control": "Seedlings and saplings can be removed by hand or with a weed-wrench. Mature specimens can be girdled or cut. Cut stumps should be monitored for resprouting and cut again or treated with herbicide as necessary. Injection with glyphosate is not an effective method of control."
    },
-   "public": {
-    "impact": {
-     "text": "Once established, it can form patches that displace native plants.",
-     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 137 (U.S. government work, public domain)"
-    },
-    "checklist": {
-     "items": [
-      "The distinctive bark is a light golden brown on younger trees and gray-brown, ridged, and furrowed on mature trees.",
-      "Bark of both young and old trees is slightly spongy or corky to the touch and has a distinctive bright neon yellow layer of inner bark that can be revealed with a quick scrape of a pocket-knife.",
-      "The leaves are 10-15 in. long, opposite, pinnately compound with 5-11 (up to 13) entire leaflets that are dark green, turning bright yellow in the fall.",
-      "When crushed, the leaves have a distinctive citrusy smell sometimes likened to a disinfectant or skunk odor.",
-      "From mid-June to mid-July, female trees produce abundant clusters of fruits (technically drupes) which are ¼-½ in. diameter."
-     ],
-     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 137 (U.S. government work, public domain)"
-    },
-    "seasons": [
-     {
-      "months": [
-       5,
-       6
-      ],
-      "look": "Male and female plants are separate (dioecious) and each bears hanging panicles of yellowish-green flowers from May through June.",
-      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 137 (U.S. government work, public domain)"
-     },
-     {
-      "months": [
-       7
-      ],
-      "look": "From mid-June to mid-July, female trees produce abundant clusters of fruits (technically drupes) which are ¼-½ in. diameter.",
-      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 137 (U.S. government work, public domain)"
-     },
-     {
-      "months": [
-       8,
-       9,
-       10,
-       11,
-       12
-      ],
-      "look": "The fruits bright are green, turning black in late summer to fall, and may remain on the tree until winter.",
-      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 137 (U.S. government work, public domain)"
-     }
-    ],
-    "photo": {
-     "file": "public/phellodendron-amurense.jpg",
-     "credit": "Photo: Agnieszka Kwiecień, Nova, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Phellodendron_amurense_Korkowiec_amurski_2019-05-24_03.jpg)"
-    }
-   },
-   "tour_stop": 5,
-   "completeness": 1
-  },
-  {
-   "id": "microstegium-vimineum",
-   "scientific_name": "Microstegium vimineum",
-   "names": [
-    "Microstegium vimineum"
-   ],
-   "synonyms": [],
-   "common_names": [
-    "Japanese stilt grass",
-    "Chinese packing grass",
-    "flexible sea grass",
-    "Nepal grass",
-    "Nepalese browntop"
-   ],
-   "category": 1,
-   "list_sources": [
-    "NYS/LH PRISM Tier 1-4",
-    "NYS 575",
-    "RegionalProhibited"
-   ],
-   "kind": "plant",
-   "provenance": {
-    "names": "NYBG invasive species list 2026",
-    "category": "NYBG invasive species list 2026",
-    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-    "public": [
-     "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 28-29 (U.S. government work, public domain)"
-    ]
-   },
-   "forest_plan": {
-    "common_name": "Japanese stiltgrass",
-    "family": "Poaceae",
-    "plan_section": "Invasive Plants of Immediate Concern",
-    "summary": "Stiltgrass is a mammal- and water-dispersed annual grass that thrives in a variety of habitats. It spreads vegetatively or by seed and has formed dense monocultures in forests throughout the mid-Atlantic and southern New England.",
-    "native_range": "Asia",
-    "first_record": "1991 field inventory",
-    "threat": "Stiltgrass is regularly found growing along Forest trails and in the turnaround oval of the Waterfall Walk. We believe it is brought in on the shoes or clothing of visitors.",
-    "control": "Stiltgrass is an early detection and rapid response species that Forest staff monitors for and removes immediately. This method of control has been successful to date."
-   },
-   "public": {
-    "impact": {
-     "text": "Stiltgrass threatens native understory vegetation in full sun to deep shade. It readily invades disturbed shaded areas, like floodplains that are prone to natural scouring, and areas subject to mowing, tilling and other soil-disturbing activities including white-tailed deer traffic. It spreads opportunistically following disturbance to form dense patches, displacing native wetland and forest vegetation as the patch expands.",
-     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 28-29 (U.S. government work, public domain)"
-    },
-    "checklist": {
-     "items": [
-      "Look for asymmetrical leaves with a shiny midrib and the stilt-like growth form.",
-      "Plant: annual grass resembling a small, delicate bamboo; mature plants grow to 2-3 ft. in height.",
-      "Leaves: pale green, lance-shaped, asymmetrical, about 3 in. in length, with a shiny midrib.",
-      "Flowers, fruits and seeds: hidden (cleistogamous), self-fertilizing flowers in axils and/or exposed (chasmogamous) flowers in terminal racemes of paired, hairy spikelets that open and are wind-pollinated; fruits awned and bristly; late summer to fall.",
-      "Look-alikes: Virginia cutgrass (Leersia virginica), hairy jointgrass or small carpetgrass (Arthraxon hispidus), and possibly other delicate grasses and wildflowers like Pennsylvania knotweed (Polygonum persicaria)."
-     ],
-     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 28-29 (U.S. government work, public domain)"
-    },
-    "seasons": [
-     {
-      "months": [
-       8,
-       9,
-       10,
-       11
-      ],
-      "look": "Flowers, fruits and seeds: hidden (cleistogamous), self-fertilizing flowers in axils and/or exposed (chasmogamous) flowers in terminal racemes of paired, hairy spikelets that open and are wind-pollinated; fruits awned and bristly; late summer to fall.",
-      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 28-29 (U.S. government work, public domain)"
-     }
-    ],
-    "natives": {
-     "text": "Following disturbance to an area susceptible to stiltgrass, stabilize with native vegetation suitable to site conditions.",
-     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 28-29 (U.S. government work, public domain)"
-    },
-    "photo": {
-     "file": "public/microstegium-vimineum.jpg",
-     "credit": "Photo: Theresa Yednock, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Microstegium_vimineum_NPS.jpg)"
-    }
-   },
-   "tour_stop": 6,
-   "completeness": 1
-  },
-  {
-   "id": "lythrum-salicaria",
-   "scientific_name": "Lythrum salicaria",
-   "names": [
-    "Lythrum salicaria"
-   ],
-   "synonyms": [],
-   "common_names": [
-    "purple loosestrife"
-   ],
-   "category": 1,
-   "list_sources": [
-    "NYS/LH PRISM Tier 1-4",
-    "NYS 575",
-    "RegionalProhibited"
-   ],
-   "kind": "plant",
-   "provenance": {
-    "names": "NYBG invasive species list 2026",
-    "category": "NYBG invasive species list 2026",
-    "info_page": "Invasive Species Reference Guide (ENV 221), slide 1",
-    "public": [
-     "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 51-52 (U.S. government work, public domain)"
-    ]
-   },
-   "info_page": {
-    "origin_line": "INVASIVE: native to Europe and Asia",
-    "native_range": "Europe and Asia",
-    "impact": "Outcompetes native wetland vegetation by forming dense, impenetrable stands that choke native flora. A single mature plant produces over 2 million seeds annually, spreading rapidly through water systems and severely reducing marsh biodiversity.",
-    "impact_source": "https://www.lhprism.org/species/lythrum-salicaria",
-    "photo": null,
-    "photo_credit": null,
-    "alternatives": [
-     {
-      "name": "Blue vervain",
-      "photo": "public/verbena-hastata.jpg",
-      "credit": "Photo: Cbaile19, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Verbena_hastata,_Robin_Hill_Park,_2024-08-01.jpg)"
-     },
-     {
-      "name": "Dense blazing star",
-      "photo": "public/liatris-spicata.jpg",
-      "credit": "Photo: Drew Avery, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Dense_Blazing_Star_-_liatris_spicata_(4347689892).jpg)"
-     },
-     {
-      "name": "Obedient plant",
-      "photo": "public/physostegia-virginiana.jpg",
-      "credit": "Photo: Agnieszka Kwiecień, Nova, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Physostegia_virginiana_Od%C4%99tka_wirginijska_2023-07-30_01.jpg)"
-     },
-     {
-      "name": "Swamp milkweed",
-      "photo": "public/asclepias-incarnata.jpg",
-      "credit": "Photo: Jasper Shide, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Asclepias_incarnata_-_Swamp_Milkweed_(7-15-24)_01.jpg)"
-     }
-    ]
-   },
-   "public": {
-    "summary": {
-     "text": "Purple loosestrife was introduced to the northeastern United States and Canada in the 1800s for ornamental and medicinal uses. It is still widely sold as an ornamental, except in states such as Minnesota, Wisconsin and Illinois where regulations now prohibit its sale, purchase and distribution. Purple loosestrife adapts readily to natural and disturbed wetlands.",
-     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 51-52 (U.S. government work, public domain)"
-    },
-    "checklist": {
-     "items": [
-      "Plant: erect perennial herb with a square, woody stem usually covered by downy hair; 4-10 ft. high, depending upon conditions.",
-      "Leaves: lance-shaped, stalk-less and rounded to heart-shaped at the base; arranged in pairs or whorls around the stem.",
-      "Flowers, fruits and seeds: produces a showy display of magenta-colored flower spikes throughout much of the summer. Individual flowers have five to seven petals.",
-      "Look-alikes: from a distance, purple loosestrife may be confused with blue vervain (Verbena hastata), blazing star (Liatris aspera and L. spicata), Canada germander (Teucrium canadense), swamp milkweed (Asclepias incarnata), and fireweed (Chamaenerion angustifolium), which is native to the northern U.S. and Canada."
-     ],
-     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 51-52 (U.S. government work, public domain)"
-    },
-    "seasons": [
-     {
-      "months": [
-       6,
-       7,
-       8,
-       9
-      ],
-      "look": "The flowering season extends from June to September; flowers require pollination by insects, for which they supply an abundant source of nectar.",
-      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 51-52 (U.S. government work, public domain)"
-     }
-    ],
-    "photo": {
-     "file": "public/lythrum-salicaria.jpg",
-     "credit": "Photo: Ivar Leidus, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lythrum_salicaria_flowers_-_Kulna.jpg)"
-    }
-   },
-   "tour_stop": 7,
    "completeness": 1
   },
   {
@@ -645,159 +1008,6 @@
      "credit": "Photo: Michael Montgomery, USDA Forest Service, CC BY 3.0 us, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Adelges_tsugae_1276001.jpg)"
     }
    },
-   "tour_stop": 8,
-   "completeness": 1
-  },
-  {
-   "id": "reynoutria-japonica",
-   "scientific_name": "Reynoutria japonica",
-   "names": [
-    "Reynoutria japonica",
-    "Reynoutria japonica var. japonica"
-   ],
-   "synonyms": [
-    "Fallopia japonica",
-    "Polygonum cuspidatum",
-    "Fallopia japonica var. japonica"
-   ],
-   "common_names": [
-    "Japanese knotweed",
-    "Mexican-bamboo"
-   ],
-   "category": 1,
-   "list_sources": [
-    "NYS 575",
-    "RegionalProhibited",
-    "NYS/LH PRISM Tier 1-4"
-   ],
-   "kind": "plant",
-   "provenance": {
-    "names": "NYBG invasive species list 2026",
-    "category": "NYBG invasive species list 2026",
-    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-    "public": [
-     "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 48-49 (U.S. government work, public domain)"
-    ]
-   },
-   "forest_plan": {
-    "common_name": "knotweeds",
-    "family": "Polygonaceae",
-    "plan_section": "Invasive Plants of Immediate Concern",
-    "summary": "Knotweed is a wind-or water-dispersed, sun-loving, perennial that grows from nearly impenetrable mats of rhizomes. Once established, it forms a monoculture that prevents the growth of native plants. It is very difficult to control.",
-    "native_range": "Asia",
-    "first_record": "1901 accession record",
-    "threat": "Knotweed has colonized large areas of the Bronx River floodplain and is invading the upland forest along edges and in gaps. It completely displaces native vegetation—in fact, nothing can grow through the mats of rhizomes.",
-    "control": "Small populations can be treated with a 33% Rodeo® mixture, applied with a foam paint brush to all leaves and stem surfaces. Start applications in early May to prevent stems from growing tall and hardening off. If this is not possible, consider cutting stems and then treating. Repeat treatments are necessary. Larger colonies are a challenge and their management requires repeated monthly cutting beginning in May and ending in September. Once stem density of a colony decreases, densely planting an area with restoration trees and continuing knotweed management will further reduce its vigor."
-   },
-   "public": {
-    "impact": {
-     "text": "It spreads quickly to form dense thickets and pushes out native plant species. Knotweed poses a significant threat to riparian areas where it can survive flooding events and rapidly colonize scoured shores and islands. Once established, populations are extremely persistent.",
-     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 48-49 (U.S. government work, public domain)"
-    },
-    "checklist": {
-     "items": [
-      "Plant: upright, shrubby, herbaceous perennial 4-10 ft. tall with stems that are smooth, stout and hollow; stem leaf junctures are swollen and surrounded by a membranous sheath called an “ocrea” which is typical of the family.",
-      "Leaves: variable; about 6 in. long by 3-4 in. wide, broadly oval to somewhat triangular with a truncated base and a tapered tip.",
-      "Flowers, fruits and seeds: tiny greenish to white colored flowers occur in attractive sprays in summer; fruits are winged on three sides; seeds are triangular, dark brown, shiny and about 1/10 in. long.",
-      "Look-alikes: the lovely native Virginia knotweed (Tovara virginiana), and two exotic invasive relatives - prince’s feather (Polygonum orientale) and giant knotweed (Polygonum sachalinense)."
-     ],
-     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 48-49 (U.S. government work, public domain)"
-    },
-    "seasons": [
-     {
-      "months": [
-       6,
-       7,
-       8
-      ],
-      "look": "Flowers, fruits and seeds: tiny greenish to white colored flowers occur in attractive sprays in summer; fruits are winged on three sides; seeds are triangular, dark brown, shiny and about 1/10 in. long.",
-      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 48-49 (U.S. government work, public domain)"
-     }
-    ],
-    "photo": {
-     "file": "public/reynoutria-japonica.jpg",
-     "credit": "Photo: W.carter, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Reynoutria_japonica_in_Brastad_1.jpg)"
-    }
-   },
-   "tour_stop": 9,
-   "completeness": 1
-  },
-  {
-   "id": "acer-platanoides",
-   "scientific_name": "Acer platanoides",
-   "names": [
-    "Acer platanoides"
-   ],
-   "synonyms": [],
-   "common_names": [
-    "Norway maple",
-    "erable plane"
-   ],
-   "category": 1,
-   "list_sources": [
-    "NYS/LH PRISM Tier 1-4",
-    "NYS 575",
-    "PGSIP",
-    "RegionalProhibited"
-   ],
-   "kind": "plant",
-   "provenance": {
-    "names": "NYBG invasive species list 2026",
-    "category": "NYBG invasive species list 2026",
-    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
-   },
-   "forest_plan": {
-    "common_name": "Norway maple",
-    "family": "Sapindaceae",
-    "plan_section": "Invasive Plants of Immediate Concern",
-    "summary": "Norway maple is a wind-dispersed, shade-tolerant tree that has become one of the most widespread and destructive invasive exotic species in eastern forests (Emmerich, 1999). It produces allelopathic chemicals that inhibit the growth of native species.",
-    "native_range": "Europe",
-    "first_record": "1897 (N.L. Britton, 1898)",
-    "threat": "Norway maple is present in small numbers in the Forest but will certainly increase over time. This shade-tolerant species inhibits the regeneration of native plants and can lead to erosion by reducing the herbaceous layer.",
-    "control": "Seedlings and saplings can be removed by hand or with a weed-wrench. Mature specimens can be girdled or cut and treated with glyphosate. Cut stumps should be monitored for resprouting and recut and treated with herbicide if necessary. Injection with glyphosate has proven ineffective."
-   },
-   "completeness": 1
-  },
-  {
-   "id": "acer-pseudoplatanus",
-   "scientific_name": "Acer pseudoplatanus",
-   "names": [
-    "Acer pseudoplatanus"
-   ],
-   "synonyms": [],
-   "common_names": [
-    "sycamore maple",
-    "planetree maple",
-    "great maple",
-    "false planetree",
-    "gray harewood",
-    "english harewood",
-    "scottish plane",
-    "scottish maple"
-   ],
-   "category": 1,
-   "list_sources": [
-    "NYS/LH PRISM Tier 1-4",
-    "NYS 575",
-    "PGSIP",
-    "RegionalProhibited"
-   ],
-   "kind": "plant",
-   "provenance": {
-    "names": "NYBG invasive species list 2026",
-    "category": "NYBG invasive species list 2026",
-    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
-   },
-   "forest_plan": {
-    "common_name": "Sycamore maple",
-    "family": "Sapindaceae",
-    "plan_section": "Invasive Plants of Potential Concern in the Future",
-    "summary": "This wind-dispersed, shade tolerant tree inhibits the growth of native species.",
-    "native_range": "Europe",
-    "first_record": "1896 accession record",
-    "threat": "Sycamore maple is present in small numbers in the Forest but has the potential of increasing over time. This shade-tolerant species inhibits the regeneration of native plants and can lead to erosion by reducing the herbaceous layer.",
-    "control": "Seedlings and saplings can be removed by hand or with a weed-wrench. Mature specimens can be girdled or cut. Cut stumps should be monitored for resprouting and cut again or treated with herbicide as necessary. Injection with glyphosate is not an effective method of control."
-   },
    "completeness": 1
   },
   {
@@ -865,67 +1075,6 @@
    "completeness": 1
   },
   {
-   "id": "ampelopsis-glandulosa",
-   "scientific_name": "Ampelopsis glandulosa",
-   "names": [
-    "Ampelopsis glandulosa",
-    "Ampelopsis glandulosa var. brevipedunculata"
-   ],
-   "synonyms": [],
-   "common_names": [
-    "porcelain-berry"
-   ],
-   "category": 1,
-   "list_sources": [
-    "NYS/LH PRISM Tier 1-4",
-    "NYS 575",
-    "PGSIP",
-    "RegionalProhibited"
-   ],
-   "kind": "plant",
-   "provenance": {
-    "names": "NYBG invasive species list 2026",
-    "category": "NYBG invasive species list 2026",
-    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-    "public": [
-     "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 118-119 (U.S. government work, public domain)"
-    ]
-   },
-   "forest_plan": {
-    "common_name": "porcelain-berry",
-    "family": "Vitaceae",
-    "plan_section": "Invasive Plants of Immediate Concern",
-    "summary": "Porcelain-berry is a fast-growing, bird-dispersed woody vine that thrives along forest edges and in canopy gaps where it damages saplings and tree crowns. Seeds remain viable in the soil for two years (Emmerich, 1999).",
-    "native_range": "China, Korea, Japan, and the Russian Far East",
-    "first_record": "unknown, has spread substantially since 1999",
-    "threat": "Porcelain-berry engulfs seedlings and saplings of native trees, damages crowns of mature plants, and shades out herbaceous plants.",
-    "control": "Physical removal of mature plants is potentially damaging to surrounding native plants. Cut climbing vines, remove from native vegetation, if possible, and grub roots or apply herbicide to cut stump. Most porcelain-berry present in the Forest are seedlings and young saplings that can be mechanically removed."
-   },
-   "public": {
-    "checklist": {
-     "items": [
-      "Plant: deciduous, woody, perennial vine that resembles grape and climbs by non-adhesive tendrils at the base of each leaf",
-      "Leaves: alternate, simple, 3-5 lobed to highly dissected with heart-shaped base and coarsely toothed margins, shiny underneath with hairs on veins.",
-      "Flowers, fruits and seeds: tiny, greenish-white flowers with petals separate at their tips occur in flat-topped clusters opposite the leaves; appear in summer (June through August); fruit is a speckled berry in colors ranging from aqua to pink to purple; each berry carries 2-4 seeds.",
-      "Look-alikes: native species of grape (Vitis) and peppervine (Ampelopsis) including heartleaf peppervine (Ampelopsis cordata) which is native to the Southeast and has unlobed leaves and smooth (hairless) stems; other native Ampelopsis have compound leaves."
-     ],
-     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 118-119 (U.S. government work, public domain)"
-    },
-    "seasons": [
-     {
-      "months": [
-       6,
-       7,
-       8
-      ],
-      "look": "Flowers, fruits and seeds: tiny, greenish-white flowers with petals separate at their tips occur in flat-topped clusters opposite the leaves; appear in summer (June through August); fruit is a speckled berry in colors ranging from aqua to pink to purple; each berry carries 2-4 seeds.",
-      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 118-119 (U.S. government work, public domain)"
-     }
-    ]
-   },
-   "completeness": 1
-  },
-  {
    "id": "anoplophora-glabripennis",
    "scientific_name": "Anoplophora glabripennis",
    "names": [
@@ -985,117 +1134,6 @@
     "first_record": "unknown",
     "threat": "Distributions of wild chervil have increased in recent years north of the Garden along the Bronx River corridor. It has the potential of invading the banks of the Bronx River, Forest edges, and outlying areas of the Garden. Once established it will quickly form a monoculture. For these reasons, wild chervil is an early detection and rapid response species.",
     "control": "Mechanical management by removing individuals and mowing patches before they go to seed in June has proven to be successful. Caution should be taken when handling this plant—its sap causes phytophototoxicity."
-   },
-   "completeness": 1
-  },
-  {
-   "id": "aralia-elata",
-   "scientific_name": "Aralia elata",
-   "names": [
-    "Aralia elata"
-   ],
-   "synonyms": [],
-   "common_names": [
-    "Japanese angelica tree",
-    "angelica tree",
-    "Japanese aralia"
-   ],
-   "category": 1,
-   "list_sources": [
-    "NYS/LH PRISM Tier 1-4",
-    "NYS 575",
-    "RegionalProhibited"
-   ],
-   "kind": "plant",
-   "provenance": {
-    "names": "NYBG invasive species list 2026",
-    "category": "NYBG invasive species list 2026",
-    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-    "public": [
-     "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 137-138 (U.S. government work, public domain)"
-    ]
-   },
-   "forest_plan": {
-    "common_name": "Japanese angelica tree",
-    "family": "Araliaceae",
-    "plan_section": "Invasive Plants of Immediate Concern",
-    "summary": "Japanese angelica tree is a spiny, colony-forming tree that spreads by root suckers and forms large clumps in disturbed or open areas throughout our region.",
-    "native_range": "Japan, Korea, Manchuria, and Russian Far East",
-    "first_record": "1901 accession record",
-    "threat": "A vigorous grower that outcompetes native trees and shrubs. This is by far the most threatening woody invasive plant species currently growing in the Forest. Its seeds are more abundant in the Forest soil seedbank than any other species. Previous mechanical management and recent natural disturbances have resulted in an exponential spread of this species over the past five years.",
-    "control": "First- and second-year seedlings are carefully weeded using a weed fork to remove all parts of the root system. Saplings less than one meter tall are treated with a 50% Rodeo® mixture applied with a foam brush to leaves and stems. Young trees larger than one meter tall are cut with a handsaw by 1/3 diameter and the fresh cut is treated with 50% Rodeo® mixture. Wounding the trees but not felling them results in greater uptake and better control. Based on inventory data, Forest staff target priority areas throughout the growing season and remove all flowering individuals in July to reduce additional seed production in August. All treated areas are monitored for three to four weeks after an application. Follow-up treatments are necessary for at least two years."
-   },
-   "public": {
-    "checklist": {
-     "items": [
-      "It can grow to 30 ft. in height.",
-      "It has prickly stems and large compound leaves that are 2 or 3 times pinnate.",
-      "Flowers are small and white and emerge from tips of stems in broad umbels 1-2 ft. across that lack a central stalk.",
-      "Fruits are black and about 1/10 in. across."
-     ],
-     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 137-138 (U.S. government work, public domain)"
-    },
-    "seasons": [
-     {
-      "months": [
-       7,
-       8,
-       9
-      ],
-      "look": "Flowering occurs late July through August and fruits mature in August and September.",
-      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 137-138 (U.S. government work, public domain)"
-     }
-    ]
-   },
-   "completeness": 1
-  },
-  {
-   "id": "celastrus-orbiculatus",
-   "scientific_name": "Celastrus orbiculatus",
-   "names": [
-    "Celastrus orbiculatus"
-   ],
-   "synonyms": [],
-   "common_names": [
-    "Asian bittersweet",
-    "Japanese bittersweet",
-    "Oriental bittersweet"
-   ],
-   "category": 1,
-   "list_sources": [
-    "NYS/LH PRISM Tier 1-4",
-    "NYS 575",
-    "RegionalProhibited"
-   ],
-   "kind": "plant",
-   "provenance": {
-    "names": "NYBG invasive species list 2026",
-    "category": "NYBG invasive species list 2026",
-    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-    "public": [
-     "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 115-116 (U.S. government work, public domain)"
-    ]
-   },
-   "forest_plan": {
-    "common_name": "Asian bittersweet",
-    "family": "Celastraceae",
-    "plan_section": "Invasive Plants of Immediate Concern",
-    "summary": "Bittersweet is a bird-and animal-dispersed, aggressive woody vine that colonizes forest edges produces copious quantities of fruit. Its seeds have a high germination rate. Once established it is very difficult to remove.",
-    "native_range": "Japan and China",
-    "first_record": "unknown",
-    "threat": "Bittersweet can choke out native trees, shrubs, and herbs. Aggressive climbing stems pull down saplings and damage tree crowns. Bittersweet is a problem in disturbed areas along edges and in canopy gaps.",
-    "control": "Physical removal of mature plants is difficult and often damages surrounding native plants. Seedlings and young plants should be pulled as soon as they are seen."
-   },
-   "public": {
-    "checklist": {
-     "items": [
-      "Plant: deciduous, woody, twining vine, sometimes occurring as a trailing shrub; stems of older plants can reach 4 in. in diameter.",
-      "Leaves: alternate, glossy and rounded with finely toothed margins.",
-      "Flowers, fruits and seeds: abundant clusters of small greenish flowers emerge from most leaf axils; globular, green to yellow fruits split open at maturity to reveal fleshy red-orange arils that cover the seeds",
-      "Look-alikes: is easily confused with the native American bittersweet (Celastrus scandens), which produces flowers just at the terminal ends (stem tips) rather than from multiple leaf axils as in the exotic invasive."
-     ],
-     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 115-116 (U.S. government work, public domain)"
-    }
    },
    "completeness": 1
   },
@@ -1192,73 +1230,6 @@
    "completeness": 1
   },
   {
-   "id": "ficaria-verna",
-   "scientific_name": "Ficaria verna",
-   "names": [
-    "Ficaria verna"
-   ],
-   "synonyms": [
-    "Ranunculus ficaria"
-   ],
-   "common_names": [
-    "lesser celandine",
-    "fig buttercup",
-    "ranunculus",
-    "Ficaria"
-   ],
-   "category": 1,
-   "list_sources": [
-    "NYS/LH PRISM Tier 1-4",
-    "NYS 575",
-    "RegionalProhibited"
-   ],
-   "kind": "plant",
-   "provenance": {
-    "names": "NYBG invasive species list 2026",
-    "category": "NYBG invasive species list 2026",
-    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-    "public": [
-     "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 44-45 (U.S. government work, public domain)"
-    ]
-   },
-   "forest_plan": {
-    "common_name": "lesser celandine",
-    "family": "Ranunculaceae",
-    "plan_section": "Invasive Plants of Immediate Concern",
-    "summary": "Lesser celandine is a spring ephemeral that grows from belowground tubers, bulbils, and seed. It leafs out in early spring, flowers in March-April, and goes dormant by early summer. It thrives in disturbed areas, spreads easily, and forms dense monocultures that inhibit the growth of native species.",
-    "native_range": "Europe",
-    "first_record": "1900 accession record",
-    "threat": "Lesser celandine has spread across the Garden landscape and region in the past decade, primarily invading river banks, streams, and roadsides, but also invading upland forests. Water plays a role in spreading this species’ seeds and bulbils. Lawn mowers, string trimmers, and other garden tools also spread lesser celandine across the landscape.",
-    "control": "This species is extremely difficult to control. Hand weeding smaller upland patches in the Forest has been successful with 80% control per season. All bulbils and tubers must be removed completely and discarded plant material kept separate from regular compost and monitored closely. Herbicide treatment with a 33% Rodeo® mixture before the plants flower can be effective if the conditions for uptake are perfect."
-   },
-   "public": {
-    "checklist": {
-     "items": [
-      "Plant: perennial herbaceous spring ephemeral plant with thick tuberous roots and bulblets.",
-      "Leaves: shiny, dark green, kidney-shaped, and stalked.",
-      "Flowers, fruits and seeds: glossy, butter-yellow flowers appear in March and April supported on delicate stalks above the leaves. Aboveground portions of lesser celandine die back by early June.",
-      "Look-alikes: marsh marigold (Caltha palustris), a native relative in the buttercup family, wood or celandine poppy (Stylophorum diphyllum) and greater celandine (Chelidonium majus), native and non-native members of the poppy family, respectively."
-     ],
-     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 44-45 (U.S. government work, public domain)"
-    },
-    "seasons": [
-     {
-      "months": [
-       3,
-       4
-      ],
-      "look": "Flowers, fruits and seeds: glossy, butter-yellow flowers appear in March and April supported on delicate stalks above the leaves. Aboveground portions of lesser celandine die back by early June.",
-      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 44-45 (U.S. government work, public domain)"
-     }
-    ],
-    "natives": {
-     "text": "Wood poppy (Stylophorum canadense) and marsh marigold (Caltha palustris) are two good native alternatives available depending on the conditions of the planting site.",
-     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 44-45 (U.S. government work, public domain)"
-    }
-   },
-   "completeness": 1
-  },
-  {
    "id": "fiorinia-externa",
    "scientific_name": "Fiorinia externa",
    "names": [
@@ -1321,67 +1292,6 @@
     "first_record": "1964 accession record",
     "threat": "Smooth buckthorn has only recently become established in the Forest and its population is growing. It still may be possible to eradicate.",
     "control": "Mechanical removal is an effective method of control."
-   },
-   "completeness": 1
-  },
-  {
-   "id": "hedera-helix",
-   "scientific_name": "Hedera helix",
-   "names": [
-    "Hedera helix",
-    "Hedera helix ssp. helix"
-   ],
-   "synonyms": [],
-   "common_names": [
-    "English ivy",
-    "common ivy"
-   ],
-   "category": 1,
-   "list_sources": [
-    "PGSIP",
-    "RegionalProhibited",
-    "NYS/LH PRISM Tier 1-4"
-   ],
-   "kind": "plant",
-   "provenance": {
-    "names": "NYBG invasive species list 2026",
-    "category": "NYBG invasive species list 2026",
-    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-    "public": [
-     "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 105-106 (U.S. government work, public domain)"
-    ]
-   },
-   "forest_plan": {
-    "common_name": "English ivy",
-    "family": "Araliaceae",
-    "plan_section": "Invasive Plants of Immediate Concern",
-    "summary": "English ivy is a shade-tolerant, evergreen vine, commonly used as a groundcover in cultivation, which spreads vegetatively or by bird-dispersed seeds.",
-    "native_range": "Europe",
-    "first_record": "unknown",
-    "threat": "English ivy forms a dense groundcover that overwhelms native species. Forest staff have been removing all fruiting specimens across the grounds over the past decade, reducing the amount of propagule pressure within the landscape and Forest.",
-    "control": "English ivy is effectively managed by mechanical removal in late fall or early winter when native plants are dormant."
-   },
-   "public": {
-    "checklist": {
-     "items": [
-      "Plant: evergreen perennial climbing vine that attaches to bark of trees, brickwork and other surfaces by root-like structures that exude a glue-like substance to aid in adherence.",
-      "Leaves: alternate, dark green, waxy, somewhat leathery; extremely variable leaf forms, from unlobed to 3-5 lobed; typically green with whitish veins.",
-      "Flowers, fruits and seeds: flowering occurs in late summer to early fall, typically under full sun conditions; flowers are small, greenish-yellow and occur in globular starburst type inflorescences at tips of flowering stems; fruits are black with a fleshy outer layer and stone-like seeds.",
-      "Poison ivy (Toxicodendron radicans) may sometimes be confused with English ivy because of its hairy stems but because it is deciduous, it will lack leaves in the winter."
-     ],
-     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 105-106 (U.S. government work, public domain)"
-    },
-    "seasons": [
-     {
-      "months": [
-       8,
-       9,
-       10
-      ],
-      "look": "Flowers, fruits and seeds: flowering occurs in late summer to early fall, typically under full sun conditions; flowers are small, greenish-yellow and occur in globular starburst type inflorescences at tips of flowering stems; fruits are black with a fleshy outer layer and stone-like seeds.",
-      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 105-106 (U.S. government work, public domain)"
-     }
-    ]
    },
    "completeness": 1
   },
@@ -1494,6 +1404,94 @@
    "completeness": 1
   },
   {
+   "id": "lythrum-salicaria",
+   "scientific_name": "Lythrum salicaria",
+   "names": [
+    "Lythrum salicaria"
+   ],
+   "synonyms": [],
+   "common_names": [
+    "purple loosestrife"
+   ],
+   "category": 1,
+   "list_sources": [
+    "NYS/LH PRISM Tier 1-4",
+    "NYS 575",
+    "RegionalProhibited"
+   ],
+   "kind": "plant",
+   "provenance": {
+    "names": "NYBG invasive species list 2026",
+    "category": "NYBG invasive species list 2026",
+    "info_page": "Invasive Species Reference Guide (ENV 221), slide 1",
+    "public": [
+     "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 51-52 (U.S. government work, public domain)"
+    ]
+   },
+   "info_page": {
+    "origin_line": "INVASIVE: native to Europe and Asia",
+    "native_range": "Europe and Asia",
+    "impact": "Outcompetes native wetland vegetation by forming dense, impenetrable stands that choke native flora. A single mature plant produces over 2 million seeds annually, spreading rapidly through water systems and severely reducing marsh biodiversity.",
+    "impact_source": "https://www.lhprism.org/species/lythrum-salicaria",
+    "photo": null,
+    "photo_credit": null,
+    "alternatives": [
+     {
+      "name": "Blue vervain",
+      "photo": "public/verbena-hastata.jpg",
+      "credit": "Photo: Cbaile19, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Verbena_hastata,_Robin_Hill_Park,_2024-08-01.jpg)"
+     },
+     {
+      "name": "Dense blazing star",
+      "photo": "public/liatris-spicata.jpg",
+      "credit": "Photo: Drew Avery, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Dense_Blazing_Star_-_liatris_spicata_(4347689892).jpg)"
+     },
+     {
+      "name": "Obedient plant",
+      "photo": "public/physostegia-virginiana.jpg",
+      "credit": "Photo: Agnieszka Kwiecień, Nova, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Physostegia_virginiana_Od%C4%99tka_wirginijska_2023-07-30_01.jpg)"
+     },
+     {
+      "name": "Swamp milkweed",
+      "photo": "public/asclepias-incarnata.jpg",
+      "credit": "Photo: Jasper Shide, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Asclepias_incarnata_-_Swamp_Milkweed_(7-15-24)_01.jpg)"
+     }
+    ]
+   },
+   "public": {
+    "summary": {
+     "text": "Purple loosestrife was introduced to the northeastern United States and Canada in the 1800s for ornamental and medicinal uses. It is still widely sold as an ornamental, except in states such as Minnesota, Wisconsin and Illinois where regulations now prohibit its sale, purchase and distribution. Purple loosestrife adapts readily to natural and disturbed wetlands.",
+     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 51-52 (U.S. government work, public domain)"
+    },
+    "checklist": {
+     "items": [
+      "Plant: erect perennial herb with a square, woody stem usually covered by downy hair; 4-10 ft. high, depending upon conditions.",
+      "Leaves: lance-shaped, stalk-less and rounded to heart-shaped at the base; arranged in pairs or whorls around the stem.",
+      "Flowers, fruits and seeds: produces a showy display of magenta-colored flower spikes throughout much of the summer. Individual flowers have five to seven petals.",
+      "Look-alikes: from a distance, purple loosestrife may be confused with blue vervain (Verbena hastata), blazing star (Liatris aspera and L. spicata), Canada germander (Teucrium canadense), swamp milkweed (Asclepias incarnata), and fireweed (Chamaenerion angustifolium), which is native to the northern U.S. and Canada."
+     ],
+     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 51-52 (U.S. government work, public domain)"
+    },
+    "seasons": [
+     {
+      "months": [
+       6,
+       7,
+       8,
+       9
+      ],
+      "look": "The flowering season extends from June to September; flowers require pollination by insects, for which they supply an abundant source of nectar.",
+      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 51-52 (U.S. government work, public domain)"
+     }
+    ],
+    "photo": {
+     "file": "public/lythrum-salicaria.jpg",
+     "credit": "Photo: Ivar Leidus, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lythrum_salicaria_flowers_-_Kulna.jpg)"
+    }
+   },
+   "completeness": 1
+  },
+  {
    "id": "magnolia-kobus",
    "scientific_name": "Magnolia kobus",
    "names": [
@@ -1522,6 +1520,83 @@
     "first_record": "1918 accession record",
     "threat": "Kobus magnolia has naturalized in the Forest from the Magnolia Collection and should continue to be monitored.",
     "control": "No control is necessary at this time. Mechanical control methods such as girdling or removal may be effective if control is necessary in the future."
+   },
+   "completeness": 1
+  },
+  {
+   "id": "microstegium-vimineum",
+   "scientific_name": "Microstegium vimineum",
+   "names": [
+    "Microstegium vimineum"
+   ],
+   "synonyms": [],
+   "common_names": [
+    "Japanese stilt grass",
+    "Chinese packing grass",
+    "flexible sea grass",
+    "Nepal grass",
+    "Nepalese browntop"
+   ],
+   "category": 1,
+   "list_sources": [
+    "NYS/LH PRISM Tier 1-4",
+    "NYS 575",
+    "RegionalProhibited"
+   ],
+   "kind": "plant",
+   "provenance": {
+    "names": "NYBG invasive species list 2026",
+    "category": "NYBG invasive species list 2026",
+    "forest_plan": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+    "public": [
+     "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 28-29 (U.S. government work, public domain)"
+    ]
+   },
+   "forest_plan": {
+    "common_name": "Japanese stiltgrass",
+    "family": "Poaceae",
+    "plan_section": "Invasive Plants of Immediate Concern",
+    "summary": "Stiltgrass is a mammal- and water-dispersed annual grass that thrives in a variety of habitats. It spreads vegetatively or by seed and has formed dense monocultures in forests throughout the mid-Atlantic and southern New England.",
+    "native_range": "Asia",
+    "first_record": "1991 field inventory",
+    "threat": "Stiltgrass is regularly found growing along Forest trails and in the turnaround oval of the Waterfall Walk. We believe it is brought in on the shoes or clothing of visitors.",
+    "control": "Stiltgrass is an early detection and rapid response species that Forest staff monitors for and removes immediately. This method of control has been successful to date."
+   },
+   "public": {
+    "impact": {
+     "text": "Stiltgrass threatens native understory vegetation in full sun to deep shade. It readily invades disturbed shaded areas, like floodplains that are prone to natural scouring, and areas subject to mowing, tilling and other soil-disturbing activities including white-tailed deer traffic. It spreads opportunistically following disturbance to form dense patches, displacing native wetland and forest vegetation as the patch expands.",
+     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 28-29 (U.S. government work, public domain)"
+    },
+    "checklist": {
+     "items": [
+      "Look for asymmetrical leaves with a shiny midrib and the stilt-like growth form.",
+      "Plant: annual grass resembling a small, delicate bamboo; mature plants grow to 2-3 ft. in height.",
+      "Leaves: pale green, lance-shaped, asymmetrical, about 3 in. in length, with a shiny midrib.",
+      "Flowers, fruits and seeds: hidden (cleistogamous), self-fertilizing flowers in axils and/or exposed (chasmogamous) flowers in terminal racemes of paired, hairy spikelets that open and are wind-pollinated; fruits awned and bristly; late summer to fall.",
+      "Look-alikes: Virginia cutgrass (Leersia virginica), hairy jointgrass or small carpetgrass (Arthraxon hispidus), and possibly other delicate grasses and wildflowers like Pennsylvania knotweed (Polygonum persicaria)."
+     ],
+     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 28-29 (U.S. government work, public domain)"
+    },
+    "seasons": [
+     {
+      "months": [
+       8,
+       9,
+       10,
+       11
+      ],
+      "look": "Flowers, fruits and seeds: hidden (cleistogamous), self-fertilizing flowers in axils and/or exposed (chasmogamous) flowers in terminal racemes of paired, hairy spikelets that open and are wind-pollinated; fruits awned and bristly; late summer to fall.",
+      "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 28-29 (U.S. government work, public domain)"
+     }
+    ],
+    "natives": {
+     "text": "Following disturbance to an area susceptible to stiltgrass, stabilize with native vegetation suitable to site conditions.",
+     "source": "Swearingen, Slattery, Reshetiloff & Zwicker 2010, Plant Invaders of Mid-Atlantic Natural Areas, 4th ed., National Park Service & U.S. Fish and Wildlife Service, p. 28-29 (U.S. government work, public domain)"
+    },
+    "photo": {
+     "file": "public/microstegium-vimineum.jpg",
+     "credit": "Photo: Theresa Yednock, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Microstegium_vimineum_NPS.jpg)"
+    }
    },
    "completeness": 1
   },
@@ -2254,61 +2329,6 @@
     "names": "NYBG invasive species list 2026",
     "category": "NYBG invasive species list 2026"
    },
-   "completeness": 0
-  },
-  {
-   "id": "artemisia-vulgaris",
-   "scientific_name": "Artemisia vulgaris",
-   "names": [
-    "Artemisia vulgaris"
-   ],
-   "synonyms": [],
-   "common_names": [
-    "mugwort",
-    "common wormwood",
-    "green-ginger"
-   ],
-   "category": 1,
-   "list_sources": [
-    "NYS/LH PRISM Tier 1-4",
-    "NYS 575",
-    "RegionalProhibited"
-   ],
-   "kind": "plant",
-   "provenance": {
-    "names": "NYBG invasive species list 2026",
-    "category": "NYBG invasive species list 2026",
-    "voices": [
-     "Melissa Ozawa, \"Ask the Experts: How Do You Reduce Invasive Plants Without Using Herbicides?\", Perfect Earth Project, May 16, 2025",
-     "Leslie Coleman, NYBG Plant Information Service, \"How can I get rid of mugwort?\", NYBG LibAnswers (updated Oct 7, 2026)"
-    ]
-   },
-   "voices": [
-    {
-     "title": "Steaming the Native Plant Garden",
-     "source": "Melissa Ozawa, \"Ask the Experts: How Do You Reduce Invasive Plants Without Using Herbicides?\", Perfect Earth Project, May 16, 2025",
-     "speaker": "Michael Hagen, curator of the Rock Garden and Native Plant Garden",
-     "text": [
-      "The beautiful Native Plant Garden opened in 2013, but by 2021 the meadow had succumbed to mugwort pressures.",
-      "They decided to try to steam away the mugwort in the fall.",
-      "They then seeded with a native Virginia wild rye cover crop to prevent any seeds setting in over the winter.",
-      "In the spring, they replanted with native perennial plugs like Monarda fistulosa, Heliopsis, and a mix of native asters."
-     ],
-     "quote": "It's an ongoing process, but one that is exciting",
-     "url": "https://perfectearthproject.org/managing-invasive-plants/"
-    },
-    {
-     "title": "In your own garden",
-     "source": "Leslie Coleman, NYBG Plant Information Service, \"How can I get rid of mugwort?\", NYBG LibAnswers (updated Oct 7, 2026)",
-     "speaker": "Leslie Coleman, NYBG Plant Information Service",
-     "text": [
-      "Mugwort (Artemisia vulgaris) is a terribly difficult to manage weed and there is no technique or control that has been developed yet that will eradicate it in your yard.",
-      "It is considered a prohibited invasive species in the states of New York, New Jersey and Connecticut.",
-      "Sticking with the repeated treatments is important for maximum impact."
-     ],
-     "url": "https://libanswers.nybg.org/faq/433380"
-    }
-   ],
    "completeness": 0
   },
   {

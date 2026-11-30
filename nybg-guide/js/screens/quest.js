@@ -33,7 +33,8 @@
             : h('span', { class: 'q-num', 'aria-hidden': 'true' }, String(s.n)),
           h('span', { class: 'q-text' },
             h('a', { class: 'q-name', href: '#/stop/' + s.n }, h('span', { class: 'sr-only' }, 'Stop ' + s.n + ': '), name),
-            h('span', { class: 'q-place' }, s.place)),
+            h('span', { class: 'q-place' }, s.place),
+            (function () { var t = S.stopTag(s); return t ? h('span', { class: 'stop-tag is-' + t.cls }, t.label) : null; })()),
           btn);
       });
 

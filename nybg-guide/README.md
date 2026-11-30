@@ -24,9 +24,9 @@ Pages you can link to directly (add these after `index.html`):
 |---|---|
 | `#/` | Home (landing page: the map first, then the invaders, "Why it matters") |
 | `#/map`, `#/map/4` | Garden map (with stop 4 previewed) |
-| `#/stop/4` | Stop 4 (phones: the stop page; wide screens: map + stop side by side) |
+| `#/stop/4` | Stop 4 (phones: the stop page; wide screens: map + stop side by side). Stops 2–8 are NYBG's high-risk invasives; 9–11 are invasives in the living collection |
 | `#/species/alliaria-petiolata` | Any species page (ids are in `guide-build-kit/build/species.json`) |
-| `#/lookup?q=knotweed&filter=tour` | Species lookup (filters: `all`, `tour`, `full`, `c1`, `c2`, `pests`) |
+| `#/lookup?q=knotweed&filter=tour` | Species lookup (filters: `all`, `tour`, `full`, `c1`, `c2`, `pests`, `living`) |
 | `#/layers/reynoutria-japonica` | Forest layers for a tour species |
 | `#/quest` | Garden Escape Quest |
 | `#/hub` | Take it home (with "Why this matters at home" and Cornell's native alternatives) |
@@ -86,6 +86,22 @@ Everything in `nybg-guide/` and `guide-build-kit/` is public. It holds facts and
   names the file, its coordinate box (`viewBox`, the PDF's 846 × 576 points; north is to the left) and the credit.
   For a new NYBG map: render the PDF the same way, update `map`, and move the stops' x/y (read a place's
   position with `pdftotext -bbox`).
+- **The scavenger hunt's species (December 2026)**: NYBG's seven high-risk invasives (Japanese angelica tree,
+  Asian bittersweet, porcelain-berry, lesser celandine, mugwort, English ivy, Japanese knotweed; `"high_risk": true`
+  in `tour.json`), plus the earlier tour species that NYBG still grows in its living collection (yellow flag iris,
+  common periwinkle, Amur corktree). High-risk stops sit where iNaturalist observers most often record the species
+  inside the Garden; living-collection stops sit at the plant's position on NYBG Plant Tracker. Garlic mustard,
+  Japanese stilt grass, purple loosestrife and hemlock woolly adelgid left the hunt (no living plants in the
+  collection) but keep their species pages and forest-layers webs (`former_webs` in `tour.json`). Map positions came
+  from a fit between NYBG's named garden areas and the Garden Map's labels (about 2% of the map's width), so every
+  new stop is marked "Spot to confirm".
+- **Living collection**: `guide-build-kit/tools/fetch_plant_tracker.py` asks the public map service behind
+  [NYBG Plant Tracker](https://planttracker.nybg.org/map) which invasive species have living plants in the collection
+  (`build/living_collection.json`). Species pages show where to see them, with a Plant Tracker link, and the lookup
+  has an "In the living collection" filter.
+- **Without the NYBG list workbook**: `guide-build-kit/tools/refresh_species.py` redoes the parts of
+  `build/species.json` that come from `content/` (NYBG staff passages and tour stops), so those two files can be
+  changed and the site rebuilt with `refresh_species.py`, `make_webs.py` and `bundle_site_data.py` alone.
 - **New or moved tour stop**: edit `guide-build-kit/content/tour.json` (number, stage, place, map x/y,
   species id, `verify`) and rerun. Pins, the dashed route, the Quest list, stop pages and forest-layers
   webs all follow from it. If the route between two stops should curve, give the later stop a
@@ -189,45 +205,50 @@ This list is rewritten by `python guide-build-kit/tools/build_data.py` each time
 <!-- GAPS:START -->
 ### Stops to confirm with Eve ("Spot to confirm")
 
-- Stop 2: yellow flag, Twin Lakes (map position x=58, y=230)
-- Stop 3: common periwinkle, Native Plant Garden (map position x=368, y=305)
-- Stop 4: garlic mustard, Forest edge by the Rock Garden (map position x=292, y=268)
-- Stop 5: Amur corktree, Thain Forest interior (map position x=300, y=200)
-- Stop 7: purple loosestrife, Bronx River by the Stone Mill (map position x=583, y=212)
-- Stop 8: hemlock woolly adelgid, Hemlocks south of Hester Bridge (map position x=640, y=205)
-- Stop 9: Japanese knotweed, Bronx River floodplain (map position x=700, y=222)
-- Stop 10: Take it home, Conservatory Gate (map position x=248, y=508)
+- Stop 2: mugwort, Twin Lakes, west shore (map position x=78, y=262)
+- Stop 3: porcelain-berry, Twin Lakes, north end (map position x=54, y=237)
+- Stop 4: Asian bittersweet, Woods between Twin Lakes and the Bronx River (map position x=97, y=182)
+- Stop 5: Japanese knotweed, Bronx River bank above Twin Lakes (map position x=135, y=171)
+- Stop 6: lesser celandine, Bronx River floodplain, seen from the Magnolia Way bridge (map position x=200, y=160)
+- Stop 7: Japanese angelica tree, Thain Forest, north edge by the Bronx River (map position x=354, y=112)
+- Stop 8: English ivy, Thain Forest, near the Waterfall (map position x=460, y=183)
+- Stop 9: common periwinkle, Stone Mill, Waterfall Trail (map position x=610, y=186)
+- Stop 10: yellow flag, Conservatory Hardy Pool (map position x=316, y=493)
+- Stop 11: Amur corktree, Ross Conifer Arboretum (spruces) (map position x=186, y=455)
+- Stop 12: Take it home, Conservatory Gate (map position x=248, y=508)
 
 ### Tour species: what is still missing from their pages
 
 Sections with no source are left off the page; a missing photo, checklist or natives list shows a dashed placeholder.
 
-- **Stop 2, yellow flag** (`iris-pseudacorus`): Forest Plan text: Threat to the Thain Forest / How NYBG manages it (not in Appendix 3); "Below the surface" and "At the Garden" (a <name>-cascade.html page)
-- **Stop 3, common periwinkle** (`vinca-minor`): Forest Plan text: Threat to the Thain Forest / How NYBG manages it (not in Appendix 3); "Below the surface" and "At the Garden" (a <name>-cascade.html page)
-- **Stop 4, garlic mustard** (`alliaria-petiolata`): nothing missing
-- **Stop 5, Amur corktree** (`phellodendron-amurense`): "Plant these instead" natives (its info-page slide); "Below the surface" and "At the Garden" (a <name>-cascade.html page)
-- **Stop 6, Japanese stilt grass** (`microstegium-vimineum`): "Below the surface" and "At the Garden" (a <name>-cascade.html page)
-- **Stop 7, purple loosestrife** (`lythrum-salicaria`): Forest Plan text: Threat to the Thain Forest / How NYBG manages it (not in Appendix 3); "Below the surface" and "At the Garden" (a <name>-cascade.html page)
-- **Stop 8, hemlock woolly adelgid** (`adelges-tsugae`): "Below the surface" and "At the Garden" (a <name>-cascade.html page)
-- **Stop 9, Japanese knotweed** (`reynoutria-japonica`): "Plant these instead" natives (its info-page slide); "Below the surface" and "At the Garden" (a <name>-cascade.html page)
+- **Stop 2, mugwort** (`artemisia-vulgaris`): spot-it checklist (guide-build-kit/content/id-checklists.json); seasonal "Right now" notes (seasons in guide-build-kit/content/id-checklists.json); "Plant these instead" natives (its info-page slide); native range; Forest Plan text: Threat to the Thain Forest / How NYBG manages it (not in Appendix 3); "Why it matters" (its info-page slide); "Below the surface" and "At the Garden" (a <name>-cascade.html page)
+- **Stop 3, porcelain-berry** (`ampelopsis-glandulosa`): "Plant these instead" natives (its info-page slide); "Why it matters" (its info-page slide); "Below the surface" and "At the Garden" (a <name>-cascade.html page)
+- **Stop 4, Asian bittersweet** (`celastrus-orbiculatus`): seasonal "Right now" notes (seasons in guide-build-kit/content/id-checklists.json); "Plant these instead" natives (its info-page slide); "Why it matters" (its info-page slide); "Below the surface" and "At the Garden" (a <name>-cascade.html page)
+- **Stop 5, Japanese knotweed** (`reynoutria-japonica`): "Plant these instead" natives (its info-page slide); "Below the surface" and "At the Garden" (a <name>-cascade.html page)
+- **Stop 6, lesser celandine** (`ficaria-verna`): "Why it matters" (its info-page slide); "Below the surface" and "At the Garden" (a <name>-cascade.html page)
+- **Stop 7, Japanese angelica tree** (`aralia-elata`): "Plant these instead" natives (its info-page slide); "Why it matters" (its info-page slide); "Below the surface" and "At the Garden" (a <name>-cascade.html page)
+- **Stop 8, English ivy** (`hedera-helix`): "Plant these instead" natives (its info-page slide); "Why it matters" (its info-page slide); "Below the surface" and "At the Garden" (a <name>-cascade.html page)
+- **Stop 9, common periwinkle** (`vinca-minor`): Forest Plan text: Threat to the Thain Forest / How NYBG manages it (not in Appendix 3); "Below the surface" and "At the Garden" (a <name>-cascade.html page)
+- **Stop 10, yellow flag** (`iris-pseudacorus`): Forest Plan text: Threat to the Thain Forest / How NYBG manages it (not in Appendix 3); "Below the surface" and "At the Garden" (a <name>-cascade.html page)
+- **Stop 11, Amur corktree** (`phellodendron-amurense`): "Plant these instead" natives (its info-page slide); "Below the surface" and "At the Garden" (a <name>-cascade.html page)
 
 ### Filled from public sources (please review)
 
 Copied word for word from U.S. government publications in guide-build-kit/sources/public/ (listed in content/public-sources.json); photos from Wikimedia Commons with their licenses.
 
-- yellow flag (`iris-pseudacorus`): What it is, spot-it checklist, "Right now" notes
-- common periwinkle (`vinca-minor`): What it is, spot-it checklist, "Right now" notes, photo
-- garlic mustard (`alliaria-petiolata`): Why it matters, photo
-- Amur corktree (`phellodendron-amurense`): Why it matters, spot-it checklist, "Right now" notes, photo
-- Japanese stilt grass (`microstegium-vimineum`): Why it matters, spot-it checklist, "Right now" notes, Plant these instead, photo
-- purple loosestrife (`lythrum-salicaria`): What it is, spot-it checklist, "Right now" notes, photo
-- hemlock woolly adelgid (`adelges-tsugae`): Why it matters, spot-it checklist, "Right now" notes, photo
-- Japanese knotweed (`reynoutria-japonica`): Why it matters, spot-it checklist, "Right now" notes, photo
 - porcelain-berry (`ampelopsis-glandulosa`): spot-it checklist, "Right now" notes
-- Japanese angelica tree (`aralia-elata`): spot-it checklist, "Right now" notes
 - Asian bittersweet (`celastrus-orbiculatus`): spot-it checklist
+- Japanese knotweed (`reynoutria-japonica`): Why it matters, spot-it checklist, "Right now" notes, photo
 - lesser celandine (`ficaria-verna`): spot-it checklist, "Right now" notes, Plant these instead
+- Japanese angelica tree (`aralia-elata`): spot-it checklist, "Right now" notes
 - English ivy (`hedera-helix`): spot-it checklist, "Right now" notes
+- common periwinkle (`vinca-minor`): What it is, spot-it checklist, "Right now" notes, photo
+- yellow flag (`iris-pseudacorus`): What it is, spot-it checklist, "Right now" notes
+- Amur corktree (`phellodendron-amurense`): Why it matters, spot-it checklist, "Right now" notes, photo
+- garlic mustard (`alliaria-petiolata`): Why it matters, photo
+- hemlock woolly adelgid (`adelges-tsugae`): Why it matters, spot-it checklist, "Right now" notes, photo
+- purple loosestrife (`lythrum-salicaria`): What it is, spot-it checklist, "Right now" notes, photo
+- Japanese stilt grass (`microstegium-vimineum`): Why it matters, spot-it checklist, "Right now" notes, Plant these instead, photo
 - beech leaf disease (`litylenchus-crenatae`): What it is, Why it matters, spot-it checklist, "Right now" notes
 
 ### Placeholders elsewhere on the site

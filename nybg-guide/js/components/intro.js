@@ -39,7 +39,7 @@
         h('h2', { class: 'intro-title', id: 'intro-h' }, intro.title),
         h('p', { class: 'intro-text', id: 'intro-p' }, intro.text),
         h('ul', { class: 'intro-steps' },
-          h('li', null, NYBG.icon('map', 20), h('span', null, h('b', null, 'Walk the map'), ' to 10 stops and find the invaders')),
+          h('li', null, NYBG.icon('map', 20), h('span', null, h('b', null, 'Walk the map'), ' to ' + S.stops().length + ' stops and find ' + S.speciesStops().length + ' invaders')),
           h('li', null, NYBG.icon('species', 20), h('span', null, h('b', null, 'Look up'), ' any of the ' + S.count() + ' species on NYBG’s list')),
           h('li', null, NYBG.icon('hub', 20), h('span', null, h('b', null, 'Plant natives'), ' at home instead'))),
         h('div', { class: 'intro-acts' },

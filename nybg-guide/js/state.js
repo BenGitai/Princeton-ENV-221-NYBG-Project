@@ -21,10 +21,11 @@
 
   NYBG.state = {
     /* Quest: found[stopNumber] = true */
-    found: function () { return read('quest', {}); },
-    isFound: function (n) { return !!read('quest', {})[n]; },
+    /* 'quest2': stop numbers changed with the December 2026 tour, so finds from the old tour are not carried over. */
+    found: function () { return read('quest2', {}); },
+    isFound: function (n) { return !!read('quest2', {})[n]; },
     setFound: function (n, on) {
-      var q = read('quest', {}); if (on) q[n] = true; else delete q[n]; write('quest', q);
+      var q = read('quest2', {}); if (on) q[n] = true; else delete q[n]; write('quest2', q);
       /* Every view that shows found stops (map pins, home hunt, quest) listens for this. */
       try { window.dispatchEvent(new CustomEvent('nybg:found', { detail: { n: n, on: !!on } })); } catch (e) { /* old browsers */ }
     },

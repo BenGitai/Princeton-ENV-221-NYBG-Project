@@ -206,6 +206,8 @@ def main(kit, site):
     plant_photos = pub.get("plant_photos") or pub.get("swap_photos") or {}
     inat_path = os.path.join(kit, "build", "inat.json")
     inat = load(inat_path) if os.path.exists(inat_path) else {}
+    lpath = os.path.join(kit, "build", "living_collection.json")
+    living = load(lpath) if os.path.exists(lpath) else {}
     data = {
         "generated_from": species.get("generated_from"),
         "species": species["species"],
@@ -217,6 +219,9 @@ def main(kit, site):
                     if os.path.exists(os.path.join(kit, "content", "landing.json")) else {}),
         "plant_photos": plant_photos,
         "inat": inat,
+        "living": living,
+        "living_checked": (__import__("time").strftime("%B %Y", __import__("time").localtime(os.path.getmtime(lpath)))
+                           if os.path.exists(lpath) else ""),
         "cornell": cornell(kit, species["species"]),
         "assets": copy_assets(kit, site, used_photos(species["species"], plant_photos)),
     }

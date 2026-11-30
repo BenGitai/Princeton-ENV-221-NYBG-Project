@@ -196,6 +196,29 @@
       }
     },
     {
+      /* NYBG Plant Tracker: where this species grows in the living collection (build/living_collection.json). */
+      id: 'living', slot: 'side',
+      when: function (sp) { return !!S.living(sp); },
+      render: function (sp) {
+        var L = S.living(sp), pub = L.plants.filter(function (p) { return p.public; });
+        var places = [];
+        pub.forEach(function (p) { if (places.indexOf(p.location) < 0) places.push(p.location); });
+        var hidden = L.plants.length - pub.length;
+        return h('section', { class: 'living', 'aria-label': 'In NYBG’s living collection' },
+          h('div', { class: 'living-head' },
+            h('span', { class: 'living-ic', 'aria-hidden': 'true' }, NYBG.icon('herbarium', 22)),
+            h('h3', { class: 'h3', 'data-read': '' }, 'In NYBG’s living collection')),
+          h('p', { class: 'living-text', 'data-read': '' }, 'NYBG’s records list ' + L.plants.length + ' living plant' + (L.plants.length === 1 ? '' : 's') +
+            ' of this species' + (L.plants.some(function (p) { return p.name !== sp.scientific_name; }) ? ' (including garden varieties)' : '') + '.' +
+            (places.length ? ' Where to see ' + (L.plants.length === 1 ? 'it' : 'them') + ':' : '')),
+          places.length ? h('ul', { class: 'living-list' }, places.slice(0, 6).map(function (pl) { return h('li', { 'data-read': '' }, pl); })) : null,
+          hidden > 0 ? h('p', { class: 'living-note' }, hidden + ' more in greenhouses or areas closed to visitors.') : null,
+          h('a', { class: 'living-link', href: L.url, target: '_blank', rel: 'noopener' }, 'See ' + (L.plants.length === 1 ? 'it' : 'them') + ' on Plant Tracker', NYBG.icon('external', 16),
+            h('span', { class: 'sr-only' }, '(opens in a new tab)')),
+          C.sourceLine('NYBG Plant Tracker, living plants' + (S.livingChecked() ? ' (checked ' + S.livingChecked() + ')' : '')));
+      }
+    },
+    {
       id: 'inaturalist', slot: 'side',
       when: function () { return true; },
       render: function (sp) { return C.inatLink(sp); }

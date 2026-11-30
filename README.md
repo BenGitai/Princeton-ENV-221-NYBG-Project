@@ -33,7 +33,10 @@ its source, and the site cites the source under each section.
   *Pest Alert: Hemlock Woolly Adelgid*; USDA Forest Service 2024, *Pest Alert: Beech Leaf Disease*;
   Stone 2009, *Iris pseudacorus*, Fire Effects Information System (USDA Forest Service). Copies are in `guide-build-kit/sources/public/`.
 - **NYBG staff quoted on published pages:** short passages, each linked to its page, in
-  `guide-build-kit/content/nybg-voices.json` (for example, Michael Hagen on steaming mugwort in the Native Plant Garden).
+  `guide-build-kit/content/nybg-voices.json` (for example, Michael Hagen on steaming mugwort in the Native Plant Garden,
+  and Robert Naczi on lesser celandine on the Bronx River floodplain).
+- **NYBG Plant Tracker:** which invasive species are planted in the living collection, and where
+  (`guide-build-kit/tools/fetch_plant_tracker.py`), linked to Plant Tracker on each species page.
 - **Photos:** only openly licensed photos (CC0, public domain, CC BY or CC BY-SA), each credited on the
   site. They come from Wikimedia Commons (`guide-build-kit/photos/public/credits.json`), plus one info-page
   photo whose slide credits its Commons license. Species that had no photo now show an iNaturalist photo

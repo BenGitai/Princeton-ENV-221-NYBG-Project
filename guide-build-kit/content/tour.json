@@ -1,30 +1,202 @@
 {
-  "_about": "Tour layout only: where each stop is and which species it shows. Species facts live in species.json and are never written here. x,y are in the coordinates of the base map (\"map\": PDF points of NYBG's Garden Map 2025, viewBox 0 0 846 576; north is to the left). verify=true means the spot is approximate and needs confirming with NYBG / Plant Tracker. The dashed route on the map is drawn from these stops in order: a straight line into each stop, or the SVG path commands in route_in when the path curves.",
-  "map": {"file": "garden-map-2025.png", "viewBox": [0, 0, 846, 576], "source_pdf": "guide-build-kit/sources/nybg/Garden-Map-2025.pdf",
-          "credit": "Map: New York Botanical Garden, Garden Map 2025", "url": "https://www.nybg.org/content/uploads/2025/10/Garden-Map-2025.pdf"},
-  "stages": [
-    {"n": 1, "name": "Arrival"}, {"n": 2, "name": "Forest edge"}, {"n": 3, "name": "Forest & river"}, {"n": 4, "name": "Take it home"}
+ "_about": "Tour layout only: where each stop is and which species it shows. Species facts live in species.json and are never written here. x,y are in the coordinates of the base map (\"map\": PDF points of NYBG's Garden Map 2025, viewBox 0 0 846 576; north is to the left). verify=true means the spot is approximate and needs confirming with NYBG / Plant Tracker. The dashed route on the map is drawn from these stops in order: a straight line into each stop, or the SVG path commands in route_in when the path curves. Species stops (2026-12 revision): the seven high-risk invasives NYBG named, placed where iNaturalist observers record them most inside the Garden (tools: guide-build-kit/tools/fetch_inat.py data, see 'located_by'), plus the earlier tour species that are planted in NYBG's living collection (build/living_collection.json, from Plant Tracker), placed at their Plant Tracker position. 'high_risk': true marks NYBG's high-risk list. 'former_webs' keeps the forest-layers webs of species that left the tour.",
+ "map": {
+  "file": "garden-map-2025.png",
+  "viewBox": [
+   0,
+   0,
+   846,
+   576
   ],
-  "stops": [
-    {"n": 1, "stage": 1, "place": "Leon Levy Visitor Center", "x": 425, "y": 384, "kind": "intro",
-     "quotes": [
-       {"text": "Many priority invasives entered North America as prized ornamental plants valued for vivid colors and rapid growth.", "source": "NYBG Invasive Species Immersive Experience Guide, slide 3"}
-     ]},
-    {"n": 2, "stage": 2, "place": "Twin Lakes", "x": 58, "y": 230, "species": "iris-pseudacorus", "verify": true},
-    {"n": 3, "stage": 2, "place": "Native Plant Garden", "x": 368, "y": 305, "species": "vinca-minor", "verify": true},
-    {"n": 4, "stage": 2, "place": "Forest edge by the Rock Garden", "x": 292, "y": 268, "species": "alliaria-petiolata", "verify": true},
-    {"n": 5, "stage": 3, "place": "Thain Forest interior", "x": 300, "y": 200, "species": "phellodendron-amurense", "verify": true},
-    {"n": 6, "stage": 3, "place": "Waterfall Walk", "x": 425, "y": 160, "species": "microstegium-vimineum"},
-    {"n": 7, "stage": 3, "place": "Bronx River by the Stone Mill", "x": 583, "y": 212, "species": "lythrum-salicaria", "verify": true},
-    {"n": 8, "stage": 3, "place": "Hemlocks south of Hester Bridge", "x": 640, "y": 205, "species": "adelges-tsugae", "verify": true},
-    {"n": 9, "stage": 3, "place": "Bronx River floodplain", "x": 700, "y": 222, "species": "reynoutria-japonica", "verify": true},
-    {"n": 10, "stage": 4, "place": "Conservatory Gate", "x": 248, "y": 508, "kind": "hub", "verify": true,
-     "swaps_source": "NYBG Invasive Species Immersive Experience Guide, slide 8 (Native Swaps for Home Gardeners)",
-     "swaps": [
-       {"invasive": "Yellow Iris", "value": "Vivid spring water bloom", "native": "Northern Blue Flag", "benefit": "Protects aquatic ecosystems"},
-       {"invasive": "Purple Loosestrife", "value": "Showy purple spikes", "native": "Dense Blazing Star", "benefit": "Monarch-friendly nectar"},
-       {"invasive": "Common Periwinkle", "value": "Low blue groundcover", "native": "Wild Blue Phlox", "benefit": "Native bee forage"},
-       {"invasive": "Japanese Barberry", "value": "Red winter berries", "native": "Winterberry", "benefit": "Essential bird food source"}
-     ]}
-  ]
+  "source_pdf": "guide-build-kit/sources/nybg/Garden-Map-2025.pdf",
+  "credit": "Map: New York Botanical Garden, Garden Map 2025",
+  "url": "https://www.nybg.org/content/uploads/2025/10/Garden-Map-2025.pdf"
+ },
+ "stages": [
+  {
+   "n": 1,
+   "name": "Arrival"
+  },
+  {
+   "n": 2,
+   "name": "Twin Lakes & Bronx River"
+  },
+  {
+   "n": 3,
+   "name": "Forest & Stone Mill"
+  },
+  {
+   "n": 4,
+   "name": "Living collection"
+  },
+  {
+   "n": 5,
+   "name": "Take it home"
+  }
+ ],
+ "stops": [
+  {
+   "n": 1,
+   "stage": 1,
+   "place": "Leon Levy Visitor Center",
+   "x": 425,
+   "y": 384,
+   "kind": "intro",
+   "quotes": [
+    {
+     "text": "Many priority invasives entered North America as prized ornamental plants valued for vivid colors and rapid growth.",
+     "source": "NYBG Invasive Species Immersive Experience Guide, slide 3"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "stage": 2,
+   "place": "Twin Lakes, west shore",
+   "x": 78,
+   "y": 262,
+   "species": "artemisia-vulgaris",
+   "high_risk": true,
+   "verify": true,
+   "located_by": "iNaturalist research-grade sightings in the Garden (busiest spot)"
+  },
+  {
+   "n": 3,
+   "stage": 2,
+   "place": "Twin Lakes, north end",
+   "x": 54,
+   "y": 237,
+   "species": "ampelopsis-glandulosa",
+   "high_risk": true,
+   "verify": true,
+   "located_by": "iNaturalist research-grade sightings in the Garden (busiest spot)"
+  },
+  {
+   "n": 4,
+   "stage": 2,
+   "place": "Woods between Twin Lakes and the Bronx River",
+   "x": 97,
+   "y": 182,
+   "species": "celastrus-orbiculatus",
+   "high_risk": true,
+   "verify": true,
+   "located_by": "iNaturalist research-grade sightings in the Garden (busiest spot)"
+  },
+  {
+   "n": 5,
+   "stage": 2,
+   "place": "Bronx River bank above Twin Lakes",
+   "x": 135,
+   "y": 171,
+   "species": "reynoutria-japonica",
+   "high_risk": true,
+   "verify": true,
+   "located_by": "iNaturalist research-grade sightings in the Garden (busiest spot)"
+  },
+  {
+   "n": 6,
+   "stage": 2,
+   "place": "Bronx River floodplain, seen from the Magnolia Way bridge",
+   "x": 200,
+   "y": 160,
+   "species": "ficaria-verna",
+   "high_risk": true,
+   "verify": true,
+   "located_by": "NYBG Plant Talk (Naczi 2009) and iNaturalist sightings"
+  },
+  {
+   "n": 7,
+   "stage": 3,
+   "place": "Thain Forest, north edge by the Bronx River",
+   "x": 354,
+   "y": 112,
+   "species": "aralia-elata",
+   "high_risk": true,
+   "verify": true,
+   "located_by": "iNaturalist research-grade sightings in the Garden (busiest spot)"
+  },
+  {
+   "n": 8,
+   "stage": 3,
+   "place": "Thain Forest, near the Waterfall",
+   "x": 460,
+   "y": 183,
+   "species": "hedera-helix",
+   "high_risk": true,
+   "verify": true,
+   "located_by": "iNaturalist research-grade sightings in the Garden (busiest spot)"
+  },
+  {
+   "n": 9,
+   "stage": 3,
+   "place": "Stone Mill, Waterfall Trail",
+   "x": 610,
+   "y": 186,
+   "species": "vinca-minor",
+   "verify": true,
+   "located_by": "NYBG Plant Tracker (living collection)"
+  },
+  {
+   "n": 10,
+   "stage": 4,
+   "place": "Conservatory Hardy Pool",
+   "x": 316,
+   "y": 493,
+   "species": "iris-pseudacorus",
+   "verify": true,
+   "located_by": "NYBG Plant Tracker (living collection)"
+  },
+  {
+   "n": 11,
+   "stage": 4,
+   "place": "Ross Conifer Arboretum (spruces)",
+   "x": 186,
+   "y": 455,
+   "species": "phellodendron-amurense",
+   "verify": true,
+   "located_by": "NYBG Plant Tracker (living collection)"
+  },
+  {
+   "n": 12,
+   "stage": 5,
+   "place": "Conservatory Gate",
+   "x": 248,
+   "y": 508,
+   "kind": "hub",
+   "verify": true,
+   "swaps_source": "NYBG Invasive Species Immersive Experience Guide, slide 8 (Native Swaps for Home Gardeners)",
+   "swaps": [
+    {
+     "invasive": "Yellow Iris",
+     "value": "Vivid spring water bloom",
+     "native": "Northern Blue Flag",
+     "benefit": "Protects aquatic ecosystems"
+    },
+    {
+     "invasive": "Purple Loosestrife",
+     "value": "Showy purple spikes",
+     "native": "Dense Blazing Star",
+     "benefit": "Monarch-friendly nectar"
+    },
+    {
+     "invasive": "Common Periwinkle",
+     "value": "Low blue groundcover",
+     "native": "Wild Blue Phlox",
+     "benefit": "Native bee forage"
+    },
+    {
+     "invasive": "Japanese Barberry",
+     "value": "Red winter berries",
+     "native": "Winterberry",
+     "benefit": "Essential bird food source"
+    }
+   ]
+  }
+ ],
+ "former_webs": [
+  "alliaria-petiolata",
+  "microstegium-vimineum",
+  "lythrum-salicaria",
+  "adelges-tsugae"
+ ]
 }

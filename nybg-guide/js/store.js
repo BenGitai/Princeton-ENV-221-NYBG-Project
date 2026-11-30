@@ -27,7 +27,8 @@
     { id: 'full', label: 'Has a full page', test: function (e) { return e.completeness > 0; } },
     { id: 'c1', label: 'Category 1', test: function (e) { return e.category === 1; } },
     { id: 'c2', label: 'Category 2', test: function (e) { return e.category === 2; } },
-    { id: 'pests', label: 'Pests & diseases', test: function (e) { return e.kind !== 'plant'; } }
+    { id: 'pests', label: 'Pests & diseases', test: function (e) { return e.kind !== 'plant'; } },
+    { id: 'living', label: 'In the living collection', test: function (e) { return !!(D.living || {})[e.id]; } }
   ];
 
   var S = {
@@ -59,12 +60,14 @@
     range: function (e) { return (e.info_page || {}).native_range || (e.forest_plan || {}).native_range || ''; },
     badges: function (e) {
       var b = [];
+      if (S.highRisk(e)) b.push('NYBG high-risk invasive');
       if (e.category === 1) b.push('NYBG Category 1 · invasive locally');
       if (e.category === 2) b.push('NYBG Category 2 · do not buy');
       if ((e.list_sources || []).some(function (s) { return s.indexOf('NYS 575') >= 0; })) b.push('NY State regulated (Part 575)');
       if ((e.list_sources || []).some(function (s) { return s.indexOf('PRISM') >= 0; })) b.push('LH PRISM priority');
       var fr = (e.forest_plan || {}).first_record;
       if (fr && fr.toLowerCase().indexOf('unknown') !== 0) b.push('First at the Garden: ' + fr);
+      if ((D.living || {})[e.id]) b.push('In NYBG’s living collection');
       return b;
     },
     source: function (e, key) { return (e.provenance || {})[key] || ''; },
@@ -99,6 +102,19 @@
       return { label: mine.cornell_label, items: mine.alternatives, source: c.source, url: c.url };
     },
     cornellAll: function () { return D.cornell || null; },
+    /* NYBG Plant Tracker (build/living_collection.json): living plants of this species in the collection. */
+    living: function (e) { return (D.living || {})[e.id] || null; },
+    livingChecked: function () { return D.living_checked || ''; },
+    /* On NYBG's high-risk list (tour.json "high_risk"). */
+    highRisk: function (e) { var st = S.stopForSpecies(e.id); return !!(st && st.high_risk); },
+    /* Why a stop is on the hunt: a short tag for cards and lists. */
+    stopTag: function (st) {
+      if (!st || !st.species) return null;
+      if (st.high_risk) return { cls: 'risk', label: 'High risk' };
+      var sp = byId[st.species];
+      if (sp && (D.living || {})[sp.id]) return { cls: 'living', label: 'Living collection' };
+      return null;
+    },
     /* A sourced text field: the project's own sources first, then public sources (U.S. government works). */
     summary: function (e) {
       var fp = e.forest_plan || {}, pub = (e.public || {}).summary;

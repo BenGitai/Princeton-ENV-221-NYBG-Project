@@ -653,3 +653,16 @@
 .ly-help { flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 12px; border-radius: var(--r-pill); font-weight: 700; font-size: 14px; color: var(--moss); text-decoration: none; border: 1px solid var(--rule); background: var(--white); }
 .ly-help:hover { background: var(--paper-2); }
 @container (max-width: 420px) { .ly-help span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .ly-help { padding: 0 10px; } }
+
+/* =================== High-risk / living-collection tour (2026-12) =================== */
+.stop-tag { align-self: flex-start; display: inline-flex; align-items: center; margin: 4px 4px 0; padding: 2px 8px; border-radius: var(--r-pill); font: 800 11px var(--font-body); letter-spacing: .05em; text-transform: uppercase; }
+.stop-tag.is-risk { background: var(--banner); color: var(--banner-ink); }
+.stop-tag.is-living { background: var(--plant-bg); color: var(--moss-dark); }
+.q-text .stop-tag { margin: 2px 0 0; }
+.living { display: flex; flex-direction: column; gap: 8px; padding: 14px; border-radius: var(--r-2xl); background: var(--plant-bg); }
+.living-head { display: flex; align-items: center; gap: 10px; }
+.living-ic { flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--white); color: var(--moss); display: flex; align-items: center; justify-content: center; }
+.living-text { font-size: 16px; line-height: 1.45; color: var(--ink-2); }
+.living-list { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 3px; font-size: 15px; font-weight: 700; color: var(--moss-dark); }
+.living-note { font-size: 14px; color: var(--ink-soft); }
+.living-link { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; font-weight: 800; font-size: 15px; }

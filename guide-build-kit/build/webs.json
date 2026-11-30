@@ -1,34 +1,715 @@
 {
  "shared_nodes": {
-  "water": [
-   "iris-pseudacorus",
+  "nybg-forest-team": [
+   "artemisia-vulgaris",
+   "ampelopsis-glandulosa",
+   "celastrus-orbiculatus",
+   "reynoutria-japonica",
+   "ficaria-verna",
+   "aralia-elata",
+   "hedera-helix",
+   "phellodendron-amurense",
    "microstegium-vimineum",
-   "lythrum-salicaria",
-   "reynoutria-japonica"
-  ],
-  "native-plants": [
-   "iris-pseudacorus",
-   "microstegium-vimineum",
-   "reynoutria-japonica"
+   "adelges-tsugae"
   ],
   "native-tree-seedlings": [
+   "ampelopsis-glandulosa",
+   "celastrus-orbiculatus",
+   "aralia-elata",
    "vinca-minor",
-   "alliaria-petiolata",
-   "phellodendron-amurense"
+   "phellodendron-amurense",
+   "alliaria-petiolata"
+  ],
+  "water": [
+   "reynoutria-japonica",
+   "iris-pseudacorus",
+   "microstegium-vimineum",
+   "lythrum-salicaria"
+  ],
+  "native-plants": [
+   "reynoutria-japonica",
+   "ficaria-verna",
+   "hedera-helix",
+   "iris-pseudacorus",
+   "microstegium-vimineum"
   ],
   "native-wildflowers": [
    "vinca-minor",
    "alliaria-petiolata",
    "alliaria-petiolata"
-  ],
-  "nybg-forest-team": [
-   "phellodendron-amurense",
-   "microstegium-vimineum",
-   "adelges-tsugae",
-   "reynoutria-japonica"
   ]
  },
  "webs": [
+  {
+   "id": "artemisia-vulgaris",
+   "title": "Mugwort",
+   "generated_from": "content/web-rules.json",
+   "nodes": [
+    {
+     "id": "invader",
+     "name": "Mugwort",
+     "short": "Mugwort",
+     "group": "invader",
+     "x": 196,
+     "y": 300,
+     "quote": "The beautiful Native Plant Garden opened in 2013, but by 2021 the meadow had succumbed to mugwort pressures.",
+     "source": "Melissa Ozawa, \"Ask the Experts: How Do You Reduce Invasive Plants Without Using Herbicides?\", Perfect Earth Project, May 16, 2025",
+     "species": "artemisia-vulgaris",
+     "step": "The invader"
+    },
+    {
+     "id": "manager",
+     "name": "NYBG gardeners",
+     "short": "NYBG gardeners",
+     "group": "people",
+     "x": 196,
+     "y": 470,
+     "quote": "They decided to try to steam away the mugwort in the fall.",
+     "source": "Melissa Ozawa, \"Ask the Experts: How Do You Reduce Invasive Plants Without Using Herbicides?\", Perfect Earth Project, May 16, 2025",
+     "shared": "nybg-forest-team",
+     "step": "Holds it back"
+    }
+   ],
+   "edges": [
+    {
+     "from": "manager",
+     "to": "invader",
+     "sign": "harm",
+     "label": "removes it",
+     "source": "Melissa Ozawa, \"Ask the Experts: How Do You Reduce Invasive Plants Without Using Herbicides?\", Perfect Earth Project, May 16, 2025"
+    }
+   ]
+  },
+  {
+   "id": "ampelopsis-glandulosa",
+   "title": "Porcelain-berry",
+   "generated_from": "content/web-rules.json",
+   "nodes": [
+    {
+     "id": "invader",
+     "name": "Porcelain-berry",
+     "short": "Porcelain-berry",
+     "group": "invader",
+     "x": 196,
+     "y": 300,
+     "quote": "Porcelain-berry is a fast-growing, bird-dispersed woody vine that thrives along forest edges and in canopy gaps where it damages saplings and tree crowns.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "species": "ampelopsis-glandulosa",
+     "step": "The invader"
+    },
+    {
+     "id": "birds",
+     "name": "Birds",
+     "short": "Birds",
+     "group": "bird",
+     "x": 72,
+     "y": 110,
+     "quote": "Porcelain-berry is a fast-growing, bird-dispersed woody vine that thrives along forest edges and in canopy gaps where it damages saplings and tree crowns.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "step": "Helps it spread"
+    },
+    {
+     "id": "trees",
+     "name": "Native tree seedlings",
+     "short": "Native tree seedlings",
+     "group": "tree",
+     "x": 318,
+     "y": 225,
+     "quote": "Porcelain-berry engulfs seedlings and saplings of native trees, damages crowns of mature plants, and shades out herbaceous plants.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "step": "Harmed",
+     "shared": "native-tree-seedlings"
+    },
+    {
+     "id": "edges",
+     "name": "Forest edges and gaps",
+     "short": "Forest edges and gaps",
+     "group": "tree",
+     "x": 318,
+     "y": 325,
+     "quote": "Porcelain-berry is a fast-growing, bird-dispersed woody vine that thrives along forest edges and in canopy gaps where it damages saplings and tree crowns.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "step": "Harmed"
+    },
+    {
+     "id": "manager",
+     "name": "NYBG forest team",
+     "short": "NYBG forest team",
+     "group": "people",
+     "x": 196,
+     "y": 470,
+     "quote": "Physical removal of mature plants is potentially damaging to surrounding native plants.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "shared": "nybg-forest-team",
+     "step": "Holds it back"
+    }
+   ],
+   "edges": [
+    {
+     "from": "birds",
+     "to": "invader",
+     "sign": "help",
+     "label": "carry its seeds",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    },
+    {
+     "from": "invader",
+     "to": "trees",
+     "sign": "harm",
+     "label": "crowds them out",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    },
+    {
+     "from": "invader",
+     "to": "edges",
+     "sign": "harm",
+     "label": "invades",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    },
+    {
+     "from": "manager",
+     "to": "invader",
+     "sign": "harm",
+     "label": "removes it",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    }
+   ]
+  },
+  {
+   "id": "celastrus-orbiculatus",
+   "title": "Asian bittersweet",
+   "generated_from": "content/web-rules.json",
+   "nodes": [
+    {
+     "id": "invader",
+     "name": "Asian bittersweet",
+     "short": "Asian bittersweet",
+     "group": "invader",
+     "x": 196,
+     "y": 300,
+     "quote": "Bittersweet is a bird-and animal-dispersed, aggressive woody vine that colonizes forest edges produces copious quantities of fruit.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "species": "celastrus-orbiculatus",
+     "step": "The invader"
+    },
+    {
+     "id": "birds",
+     "name": "Birds",
+     "short": "Birds",
+     "group": "bird",
+     "x": 72,
+     "y": 110,
+     "quote": "Bittersweet is a bird-and animal-dispersed, aggressive woody vine that colonizes forest edges produces copious quantities of fruit.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "step": "Helps it spread"
+    },
+    {
+     "id": "trees",
+     "name": "Native tree seedlings",
+     "short": "Native tree seedlings",
+     "group": "tree",
+     "x": 318,
+     "y": 225,
+     "quote": "Bittersweet can choke out native trees, shrubs, and herbs.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "step": "Harmed",
+     "shared": "native-tree-seedlings"
+    },
+    {
+     "id": "edges",
+     "name": "Forest edges and gaps",
+     "short": "Forest edges and gaps",
+     "group": "tree",
+     "x": 318,
+     "y": 325,
+     "quote": "Bittersweet is a bird-and animal-dispersed, aggressive woody vine that colonizes forest edges produces copious quantities of fruit.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "step": "Harmed"
+    },
+    {
+     "id": "manager",
+     "name": "NYBG forest team",
+     "short": "NYBG forest team",
+     "group": "people",
+     "x": 196,
+     "y": 470,
+     "quote": "Physical removal of mature plants is difficult and often damages surrounding native plants.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "shared": "nybg-forest-team",
+     "step": "Holds it back"
+    }
+   ],
+   "edges": [
+    {
+     "from": "birds",
+     "to": "invader",
+     "sign": "help",
+     "label": "carry its seeds",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    },
+    {
+     "from": "invader",
+     "to": "trees",
+     "sign": "harm",
+     "label": "crowds them out",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    },
+    {
+     "from": "invader",
+     "to": "edges",
+     "sign": "harm",
+     "label": "invades",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    },
+    {
+     "from": "manager",
+     "to": "invader",
+     "sign": "harm",
+     "label": "removes it",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    }
+   ]
+  },
+  {
+   "id": "reynoutria-japonica",
+   "title": "Japanese knotweed",
+   "generated_from": "content/web-rules.json",
+   "nodes": [
+    {
+     "id": "invader",
+     "name": "Japanese knotweed",
+     "short": "Japanese knotweed",
+     "group": "invader",
+     "x": 196,
+     "y": 300,
+     "quote": "Knotweed is a wind-or water-dispersed, sun-loving, perennial that grows from nearly impenetrable mats of rhizomes.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "species": "reynoutria-japonica",
+     "step": "The invader"
+    },
+    {
+     "id": "wind",
+     "name": "Wind",
+     "short": "Wind",
+     "group": "wind",
+     "x": 72,
+     "y": 110,
+     "quote": "Knotweed is a wind-or water-dispersed, sun-loving, perennial that grows from nearly impenetrable mats of rhizomes.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "step": "Helps it spread"
+    },
+    {
+     "id": "water",
+     "name": "Water",
+     "short": "Water",
+     "group": "water",
+     "x": 72,
+     "y": 320,
+     "quote": "Knotweed is a wind-or water-dispersed, sun-loving, perennial that grows from nearly impenetrable mats of rhizomes.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "step": "Helps it spread",
+     "shared": "water"
+    },
+    {
+     "id": "roots",
+     "name": "Spreading roots",
+     "short": "Spreading roots",
+     "group": "seed",
+     "x": 72,
+     "y": 465,
+     "quote": "Knotweed is a wind-or water-dispersed, sun-loving, perennial that grows from nearly impenetrable mats of rhizomes.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "step": "Helps it spread"
+    },
+    {
+     "id": "natives",
+     "name": "Native plants",
+     "short": "Native plants",
+     "group": "plant",
+     "x": 318,
+     "y": 320,
+     "quote": "Once established, it forms a monoculture that prevents the growth of native plants.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "step": "Harmed",
+     "shared": "native-plants"
+    },
+    {
+     "id": "edges",
+     "name": "Forest edges and gaps",
+     "short": "Forest edges and gaps",
+     "group": "tree",
+     "x": 318,
+     "y": 225,
+     "quote": "Knotweed has colonized large areas of the Bronx River floodplain and is invading the upland forest along edges and in gaps.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "step": "Harmed"
+    },
+    {
+     "id": "manager",
+     "name": "NYBG forest team",
+     "short": "NYBG forest team",
+     "group": "people",
+     "x": 196,
+     "y": 470,
+     "quote": "Small populations can be treated with a 33% Rodeo® mixture, applied with a foam paint brush to all leaves and stem surfaces.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "shared": "nybg-forest-team",
+     "step": "Holds it back"
+    }
+   ],
+   "edges": [
+    {
+     "from": "wind",
+     "to": "invader",
+     "sign": "help",
+     "label": "carries it",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    },
+    {
+     "from": "water",
+     "to": "invader",
+     "sign": "help",
+     "label": "carries it downstream",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    },
+    {
+     "from": "roots",
+     "to": "invader",
+     "sign": "help",
+     "label": "spread it underground",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    },
+    {
+     "from": "invader",
+     "to": "natives",
+     "sign": "harm",
+     "label": "displaces them",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    },
+    {
+     "from": "invader",
+     "to": "edges",
+     "sign": "harm",
+     "label": "invades",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    },
+    {
+     "from": "manager",
+     "to": "invader",
+     "sign": "harm",
+     "label": "removes it",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    }
+   ]
+  },
+  {
+   "id": "ficaria-verna",
+   "title": "Lesser celandine",
+   "generated_from": "content/web-rules.json",
+   "nodes": [
+    {
+     "id": "invader",
+     "name": "Lesser celandine",
+     "short": "Lesser celandine",
+     "group": "invader",
+     "x": 196,
+     "y": 300,
+     "quote": "Lesser celandine is a spring ephemeral that grows from belowground tubers, bulbils, and seed.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "species": "ficaria-verna",
+     "step": "The invader"
+    },
+    {
+     "id": "natives",
+     "name": "Native plants",
+     "short": "Native plants",
+     "group": "plant",
+     "x": 318,
+     "y": 320,
+     "quote": "It thrives in disturbed areas, spreads easily, and forms dense monocultures that inhibit the growth of native species.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "step": "Harmed",
+     "shared": "native-plants"
+    },
+    {
+     "id": "manager",
+     "name": "NYBG forest team",
+     "short": "NYBG forest team",
+     "group": "people",
+     "x": 196,
+     "y": 470,
+     "quote": "This species is extremely difficult to control.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "shared": "nybg-forest-team",
+     "step": "Holds it back"
+    }
+   ],
+   "edges": [
+    {
+     "from": "invader",
+     "to": "natives",
+     "sign": "harm",
+     "label": "displaces them",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    },
+    {
+     "from": "manager",
+     "to": "invader",
+     "sign": "harm",
+     "label": "removes it",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    }
+   ]
+  },
+  {
+   "id": "aralia-elata",
+   "title": "Japanese angelica tree",
+   "generated_from": "content/web-rules.json",
+   "nodes": [
+    {
+     "id": "invader",
+     "name": "Japanese angelica tree",
+     "short": "Japanese angelica tree",
+     "group": "invader",
+     "x": 196,
+     "y": 300,
+     "quote": "Japanese angelica tree is a spiny, colony-forming tree that spreads by root suckers and forms large clumps in disturbed or open areas throughout our region.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "species": "aralia-elata",
+     "step": "The invader"
+    },
+    {
+     "id": "seedbank",
+     "name": "Seeds in the soil",
+     "short": "Seeds in the soil",
+     "group": "seed",
+     "x": 72,
+     "y": 465,
+     "quote": "Its seeds are more abundant in the Forest soil seedbank than any other species.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "step": "Helps it spread"
+    },
+    {
+     "id": "roots",
+     "name": "Spreading roots",
+     "short": "Spreading roots",
+     "group": "seed",
+     "x": 72,
+     "y": 365,
+     "quote": "Japanese angelica tree is a spiny, colony-forming tree that spreads by root suckers and forms large clumps in disturbed or open areas throughout our region.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "step": "Helps it spread"
+    },
+    {
+     "id": "trees",
+     "name": "Native tree seedlings",
+     "short": "Native tree seedlings",
+     "group": "tree",
+     "x": 318,
+     "y": 225,
+     "quote": "A vigorous grower that outcompetes native trees and shrubs.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "step": "Harmed",
+     "shared": "native-tree-seedlings"
+    },
+    {
+     "id": "manager",
+     "name": "NYBG forest team",
+     "short": "NYBG forest team",
+     "group": "people",
+     "x": 196,
+     "y": 470,
+     "quote": "First- and second-year seedlings are carefully weeded using a weed fork to remove all parts of the root system.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "shared": "nybg-forest-team",
+     "step": "Holds it back"
+    }
+   ],
+   "edges": [
+    {
+     "from": "seedbank",
+     "to": "invader",
+     "sign": "help",
+     "label": "keep it coming back",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    },
+    {
+     "from": "roots",
+     "to": "invader",
+     "sign": "help",
+     "label": "spread it underground",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    },
+    {
+     "from": "invader",
+     "to": "trees",
+     "sign": "harm",
+     "label": "crowds them out",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    },
+    {
+     "from": "manager",
+     "to": "invader",
+     "sign": "harm",
+     "label": "removes it",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    }
+   ]
+  },
+  {
+   "id": "hedera-helix",
+   "title": "English ivy",
+   "generated_from": "content/web-rules.json",
+   "nodes": [
+    {
+     "id": "invader",
+     "name": "English ivy",
+     "short": "English ivy",
+     "group": "invader",
+     "x": 196,
+     "y": 300,
+     "quote": "English ivy is a shade-tolerant, evergreen vine, commonly used as a groundcover in cultivation, which spreads vegetatively or by bird-dispersed seeds.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "species": "hedera-helix",
+     "step": "The invader"
+    },
+    {
+     "id": "birds",
+     "name": "Birds",
+     "short": "Birds",
+     "group": "bird",
+     "x": 72,
+     "y": 110,
+     "quote": "English ivy is a shade-tolerant, evergreen vine, commonly used as a groundcover in cultivation, which spreads vegetatively or by bird-dispersed seeds.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "step": "Helps it spread"
+    },
+    {
+     "id": "natives",
+     "name": "Native plants",
+     "short": "Native plants",
+     "group": "plant",
+     "x": 318,
+     "y": 320,
+     "quote": "English ivy forms a dense groundcover that overwhelms native species.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "step": "Harmed",
+     "shared": "native-plants"
+    },
+    {
+     "id": "manager",
+     "name": "NYBG forest team",
+     "short": "NYBG forest team",
+     "group": "people",
+     "x": 196,
+     "y": 470,
+     "quote": "English ivy is effectively managed by mechanical removal in late fall or early winter when native plants are dormant.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "shared": "nybg-forest-team",
+     "step": "Holds it back"
+    }
+   ],
+   "edges": [
+    {
+     "from": "birds",
+     "to": "invader",
+     "sign": "help",
+     "label": "carry its seeds",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    },
+    {
+     "from": "invader",
+     "to": "natives",
+     "sign": "harm",
+     "label": "displaces them",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    },
+    {
+     "from": "manager",
+     "to": "invader",
+     "sign": "harm",
+     "label": "removes it",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    }
+   ]
+  },
+  {
+   "id": "vinca-minor",
+   "title": "Common periwinkle",
+   "generated_from": "content/web-rules.json",
+   "nodes": [
+    {
+     "id": "invader",
+     "name": "Common periwinkle",
+     "short": "Common periwinkle",
+     "group": "invader",
+     "x": 196,
+     "y": 300,
+     "quote": "Forms dense, evergreen groundcover mats in forest understories, choking out native spring wildflowers and tree seedlings.",
+     "source": "Invasive Species Reference Guide (ENV 221), slide 2",
+     "species": "vinca-minor",
+     "step": "The invader"
+    },
+    {
+     "id": "roots",
+     "name": "Spreading roots",
+     "short": "Spreading roots",
+     "group": "seed",
+     "x": 72,
+     "y": 465,
+     "quote": "Its creeping stems root easily at nodes, making manual removal difficult once established in woods.",
+     "source": "Invasive Species Reference Guide (ENV 221), slide 2",
+     "step": "Helps it spread"
+    },
+    {
+     "id": "trees",
+     "name": "Native tree seedlings",
+     "short": "Native tree seedlings",
+     "group": "tree",
+     "x": 318,
+     "y": 225,
+     "quote": "Forms dense, evergreen groundcover mats in forest understories, choking out native spring wildflowers and tree seedlings.",
+     "source": "Invasive Species Reference Guide (ENV 221), slide 2",
+     "step": "Harmed",
+     "shared": "native-tree-seedlings"
+    },
+    {
+     "id": "wildflowers",
+     "name": "Native wildflowers",
+     "short": "Native wildflowers",
+     "group": "plant",
+     "x": 318,
+     "y": 320,
+     "quote": "Forms dense, evergreen groundcover mats in forest understories, choking out native spring wildflowers and tree seedlings.",
+     "source": "Invasive Species Reference Guide (ENV 221), slide 2",
+     "step": "Harmed",
+     "shared": "native-wildflowers"
+    }
+   ],
+   "edges": [
+    {
+     "from": "roots",
+     "to": "invader",
+     "sign": "help",
+     "label": "spread it underground",
+     "source": "Invasive Species Reference Guide (ENV 221), slide 2"
+    },
+    {
+     "from": "invader",
+     "to": "trees",
+     "sign": "harm",
+     "label": "crowds them out",
+     "source": "Invasive Species Reference Guide (ENV 221), slide 2"
+    },
+    {
+     "from": "invader",
+     "to": "wildflowers",
+     "sign": "harm",
+     "label": "chokes them out",
+     "source": "Invasive Species Reference Guide (ENV 221), slide 2"
+    }
+   ]
+  },
   {
    "id": "iris-pseudacorus",
    "title": "Yellow flag",
@@ -107,31 +788,42 @@
    ]
   },
   {
-   "id": "vinca-minor",
-   "title": "Common periwinkle",
+   "id": "phellodendron-amurense",
+   "title": "Amur corktree",
    "generated_from": "content/web-rules.json",
    "nodes": [
     {
      "id": "invader",
-     "name": "Common periwinkle",
-     "short": "Common periwinkle",
+     "name": "Amur corktree",
+     "short": "Amur corktree",
      "group": "invader",
      "x": 196,
      "y": 300,
-     "quote": "Forms dense, evergreen groundcover mats in forest understories, choking out native spring wildflowers and tree seedlings.",
-     "source": "Invasive Species Reference Guide (ENV 221), slide 2",
-     "species": "vinca-minor",
+     "quote": "Amur corktree has the qualities of the perfect invasive: it is bird-dispersed, shade and drought-tolerant, and long lived.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "species": "phellodendron-amurense",
      "step": "The invader"
     },
     {
-     "id": "roots",
-     "name": "Spreading roots",
-     "short": "Spreading roots",
+     "id": "birds",
+     "name": "Birds",
+     "short": "Birds",
+     "group": "bird",
+     "x": 72,
+     "y": 110,
+     "quote": "Amur corktree has the qualities of the perfect invasive: it is bird-dispersed, shade and drought-tolerant, and long lived.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "step": "Helps it spread"
+    },
+    {
+     "id": "seedbank",
+     "name": "Seeds in the soil",
+     "short": "Seeds in the soil",
      "group": "seed",
      "x": 72,
      "y": 465,
-     "quote": "Its creeping stems root easily at nodes, making manual removal difficult once established in woods.",
-     "source": "Invasive Species Reference Guide (ENV 221), slide 2",
+     "quote": "Amur corktree is abundant in the Forest soil seedbank and a continual threat to the future of the Forest.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
      "step": "Helps it spread"
     },
     {
@@ -141,45 +833,70 @@
      "group": "tree",
      "x": 318,
      "y": 225,
-     "quote": "Forms dense, evergreen groundcover mats in forest understories, choking out native spring wildflowers and tree seedlings.",
-     "source": "Invasive Species Reference Guide (ENV 221), slide 2",
+     "quote": "Since it is shade-tolerant, Amur corktree competes with the regeneration of native tree species throughout the Forest.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
      "step": "Harmed",
      "shared": "native-tree-seedlings"
     },
     {
-     "id": "wildflowers",
-     "name": "Native wildflowers",
-     "short": "Native wildflowers",
-     "group": "plant",
+     "id": "named-trees",
+     "name": "Tulip tree and sweetgum",
+     "short": "Tulip tree and sweetgum",
+     "group": "tree",
      "x": 318,
-     "y": 320,
-     "quote": "Forms dense, evergreen groundcover mats in forest understories, choking out native spring wildflowers and tree seedlings.",
-     "source": "Invasive Species Reference Guide (ENV 221), slide 2",
-     "step": "Harmed",
-     "shared": "native-wildflowers"
+     "y": 325,
+     "quote": "Amur corktree thrives on good soils and competes with tulip tree and sweetgum on the best sites.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "step": "Harmed"
+    },
+    {
+     "id": "manager",
+     "name": "NYBG forest team",
+     "short": "NYBG forest team",
+     "group": "people",
+     "x": 196,
+     "y": 470,
+     "quote": "Seedlings and saplings can be removed by hand or with a weed-wrench.",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
+     "shared": "nybg-forest-team",
+     "step": "Holds it back"
     }
    ],
    "edges": [
     {
-     "from": "roots",
+     "from": "birds",
      "to": "invader",
      "sign": "help",
-     "label": "spread it underground",
-     "source": "Invasive Species Reference Guide (ENV 221), slide 2"
+     "label": "carry its seeds",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    },
+    {
+     "from": "seedbank",
+     "to": "invader",
+     "sign": "help",
+     "label": "keep it coming back",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
     },
     {
      "from": "invader",
      "to": "trees",
      "sign": "harm",
      "label": "crowds them out",
-     "source": "Invasive Species Reference Guide (ENV 221), slide 2"
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
     },
     {
      "from": "invader",
-     "to": "wildflowers",
+     "to": "named-trees",
      "sign": "harm",
-     "label": "chokes them out",
-     "source": "Invasive Species Reference Guide (ENV 221), slide 2"
+     "label": "competes with them",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
+    },
+    {
+     "from": "manager",
+     "to": "invader",
+     "sign": "harm",
+     "label": "removes it",
+     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
     }
    ]
   },
@@ -355,119 +1072,6 @@
      "sign": "harm",
      "label": "browse it",
      "source": "garlic-mustard-cascade.html"
-    }
-   ]
-  },
-  {
-   "id": "phellodendron-amurense",
-   "title": "Amur corktree",
-   "generated_from": "content/web-rules.json",
-   "nodes": [
-    {
-     "id": "invader",
-     "name": "Amur corktree",
-     "short": "Amur corktree",
-     "group": "invader",
-     "x": 196,
-     "y": 300,
-     "quote": "Amur corktree has the qualities of the perfect invasive: it is bird-dispersed, shade and drought-tolerant, and long lived.",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-     "species": "phellodendron-amurense",
-     "step": "The invader"
-    },
-    {
-     "id": "birds",
-     "name": "Birds",
-     "short": "Birds",
-     "group": "bird",
-     "x": 72,
-     "y": 110,
-     "quote": "Amur corktree has the qualities of the perfect invasive: it is bird-dispersed, shade and drought-tolerant, and long lived.",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-     "step": "Helps it spread"
-    },
-    {
-     "id": "seedbank",
-     "name": "Seeds in the soil",
-     "short": "Seeds in the soil",
-     "group": "seed",
-     "x": 72,
-     "y": 465,
-     "quote": "Amur corktree is abundant in the Forest soil seedbank and a continual threat to the future of the Forest.",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-     "step": "Helps it spread"
-    },
-    {
-     "id": "trees",
-     "name": "Native tree seedlings",
-     "short": "Native tree seedlings",
-     "group": "tree",
-     "x": 318,
-     "y": 225,
-     "quote": "Since it is shade-tolerant, Amur corktree competes with the regeneration of native tree species throughout the Forest.",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-     "step": "Harmed",
-     "shared": "native-tree-seedlings"
-    },
-    {
-     "id": "named-trees",
-     "name": "Tulip tree and sweetgum",
-     "short": "Tulip tree and sweetgum",
-     "group": "tree",
-     "x": 318,
-     "y": 325,
-     "quote": "Amur corktree thrives on good soils and competes with tulip tree and sweetgum on the best sites.",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-     "step": "Harmed"
-    },
-    {
-     "id": "manager",
-     "name": "NYBG forest team",
-     "short": "NYBG forest team",
-     "group": "people",
-     "x": 196,
-     "y": 470,
-     "quote": "Seedlings and saplings can be removed by hand or with a weed-wrench.",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-     "shared": "nybg-forest-team",
-     "step": "Holds it back"
-    }
-   ],
-   "edges": [
-    {
-     "from": "birds",
-     "to": "invader",
-     "sign": "help",
-     "label": "carry its seeds",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
-    },
-    {
-     "from": "seedbank",
-     "to": "invader",
-     "sign": "help",
-     "label": "keep it coming back",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
-    },
-    {
-     "from": "invader",
-     "to": "trees",
-     "sign": "harm",
-     "label": "crowds them out",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
-    },
-    {
-     "from": "invader",
-     "to": "named-trees",
-     "sign": "harm",
-     "label": "competes with them",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
-    },
-    {
-     "from": "manager",
-     "to": "invader",
-     "sign": "harm",
-     "label": "removes it",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
     }
    ]
   },
@@ -754,138 +1358,6 @@
      "to": "invader",
      "sign": "link",
      "label": "named together",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
-    }
-   ]
-  },
-  {
-   "id": "reynoutria-japonica",
-   "title": "Japanese knotweed",
-   "generated_from": "content/web-rules.json",
-   "nodes": [
-    {
-     "id": "invader",
-     "name": "Japanese knotweed",
-     "short": "Japanese knotweed",
-     "group": "invader",
-     "x": 196,
-     "y": 300,
-     "quote": "Knotweed is a wind-or water-dispersed, sun-loving, perennial that grows from nearly impenetrable mats of rhizomes.",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-     "species": "reynoutria-japonica",
-     "step": "The invader"
-    },
-    {
-     "id": "wind",
-     "name": "Wind",
-     "short": "Wind",
-     "group": "wind",
-     "x": 72,
-     "y": 110,
-     "quote": "Knotweed is a wind-or water-dispersed, sun-loving, perennial that grows from nearly impenetrable mats of rhizomes.",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-     "step": "Helps it spread"
-    },
-    {
-     "id": "water",
-     "name": "Water",
-     "short": "Water",
-     "group": "water",
-     "x": 72,
-     "y": 320,
-     "quote": "Knotweed is a wind-or water-dispersed, sun-loving, perennial that grows from nearly impenetrable mats of rhizomes.",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-     "step": "Helps it spread",
-     "shared": "water"
-    },
-    {
-     "id": "roots",
-     "name": "Spreading roots",
-     "short": "Spreading roots",
-     "group": "seed",
-     "x": 72,
-     "y": 465,
-     "quote": "Knotweed is a wind-or water-dispersed, sun-loving, perennial that grows from nearly impenetrable mats of rhizomes.",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-     "step": "Helps it spread"
-    },
-    {
-     "id": "natives",
-     "name": "Native plants",
-     "short": "Native plants",
-     "group": "plant",
-     "x": 318,
-     "y": 320,
-     "quote": "Once established, it forms a monoculture that prevents the growth of native plants.",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-     "step": "Harmed",
-     "shared": "native-plants"
-    },
-    {
-     "id": "edges",
-     "name": "Forest edges and gaps",
-     "short": "Forest edges and gaps",
-     "group": "tree",
-     "x": 318,
-     "y": 225,
-     "quote": "Knotweed has colonized large areas of the Bronx River floodplain and is invading the upland forest along edges and in gaps.",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-     "step": "Harmed"
-    },
-    {
-     "id": "manager",
-     "name": "NYBG forest team",
-     "short": "NYBG forest team",
-     "group": "people",
-     "x": 196,
-     "y": 470,
-     "quote": "Small populations can be treated with a 33% Rodeo® mixture, applied with a foam paint brush to all leaves and stem surfaces.",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3",
-     "shared": "nybg-forest-team",
-     "step": "Holds it back"
-    }
-   ],
-   "edges": [
-    {
-     "from": "wind",
-     "to": "invader",
-     "sign": "help",
-     "label": "carries it",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
-    },
-    {
-     "from": "water",
-     "to": "invader",
-     "sign": "help",
-     "label": "carries it downstream",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
-    },
-    {
-     "from": "roots",
-     "to": "invader",
-     "sign": "help",
-     "label": "spread it underground",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
-    },
-    {
-     "from": "invader",
-     "to": "natives",
-     "sign": "harm",
-     "label": "displaces them",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
-    },
-    {
-     "from": "invader",
-     "to": "edges",
-     "sign": "harm",
-     "label": "invades",
-     "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
-    },
-    {
-     "from": "manager",
-     "to": "invader",
-     "sign": "harm",
-     "label": "removes it",
      "source": "Thain Family Forest Plan (NYBG, 2016), Appendix 3"
     }
    ]

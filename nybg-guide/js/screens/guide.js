@@ -78,7 +78,7 @@
 
           part('species', 'species', 'Species & stop pages',
             'Every stop on the walk opens that invader’s species page. The same page layout is used for all ' + S.count() + ' species, so once you know one you know them all. From top to bottom:',
-            null, [['See an example: garlic mustard', '#/stop/4']]),
+            null, [['See an example: ' + (S.speciesStops()[0] ? S.stopName(S.speciesStops()[0]).toLowerCase() : 'a stop'), '#/stop/' + ((S.speciesStops()[0] || {}).n || 2)]]),
           anatomy(),
           h('p', { class: 'gd-note' }, 'A dashed box in [brackets] marks something our sources do not cover yet, and names the file that would fill it.'),
 
@@ -100,7 +100,9 @@
 
           part('quest', 'quest', 'Garden Escape Quest',
             'Your scavenger-hunt log. It lists the ' + tourCount + ' invaders on the walk and which ones you have found.',
-            [['Mark finds', 'here, on the map, or by ticking 3 features on a stop’s spot-it checklist.'],
+            [['“High risk”', 'stops are the species NYBG names as its highest-risk invaders, placed where people most often record them growing wild in the Garden.'],
+             ['“Living collection”', 'stops are invasive plants NYBG still grows in its collections, placed at the plant’s spot on NYBG’s Plant Tracker.'],
+             ['Mark finds', 'here, on the map, or by ticking 3 features on a stop’s spot-it checklist.'],
              ['Share sightings', 'with scientists through NYBG’s iNaturalist project (link on the Quest page).']],
             [['Open the Quest', '#/quest']]),
 

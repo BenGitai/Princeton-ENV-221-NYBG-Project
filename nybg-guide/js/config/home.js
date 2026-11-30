@@ -3,7 +3,7 @@ window.NYBG = window.NYBG || {};
 NYBG.config = NYBG.config || {};
 NYBG.config.home = {
   tiles: [
-    { href: '#/map', title: 'Garden map', sub: 'The walk: 10 numbered stops', color: '--moss', icon: 'map' },
+    { href: '#/map', title: 'Garden map', sub: 'The walk, stop by stop', color: '--moss', icon: 'map' },
     { href: '#/layers', title: 'Forest layers', sub: 'Who each invader harms, from canopy trees to soil', color: '--moss', icon: 'layers' },
     { href: '#/quest', title: 'Escape Quest', sub: 'Your scavenger-hunt log', color: '--invader', icon: 'quest' },
     { href: '#/hub', title: 'Plant at home', sub: 'Native plants to grow instead', color: '--moss', icon: 'house' }

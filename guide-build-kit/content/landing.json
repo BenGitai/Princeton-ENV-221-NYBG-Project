@@ -1,5 +1,5 @@
 {
- "_about": "Home page 'Why it matters'. Every 'text' is copied word for word from the NYBG page or guide named in 'source' (checked 2026-11-03); do not shorten or reword it here. 'label' is a short UI heading, not a fact. 'key_species.ids' lists more species to show as cards in the home page hunt, after the tour stops (ids from guide-build-kit/build/species.json; ones already on the tour are skipped). Order = order on the page. 'intro' is the welcome pop-up shown on a visitor's first visit (project framing written by the ENV 221 team from NYBG's mission statement, not a quote). 'home_why' feeds 'Why this matters' on the At home page: quotes copied word for word, each with its source.",
+ "_about": "Home page 'Why it matters'. Every 'text' is copied word for word from the NYBG page or guide named in 'source' (checked 2026-11-03); do not shorten or reword it here. 'label' is a short UI heading, not a fact. 'key_species.ids' lists more species to show as cards in the home page hunt, after the tour stops (empty since the 2026-12 tour: NYBG's high-risk species are now tour stops themselves) (ids from guide-build-kit/build/species.json; ones already on the tour are skipped). Order = order on the page. 'intro' is the welcome pop-up shown on a visitor's first visit (project framing written by the ENV 221 team from NYBG's mission statement, not a quote). 'home_why' feeds 'Why this matters' on the At home page: quotes copied word for word, each with its source.",
  "why": [
   {
    "label": "The forest",
@@ -30,15 +30,7 @@
   }
  ],
  "key_species": {
-  "ids": [
-   "aralia-elata",
-   "celastrus-orbiculatus",
-   "ampelopsis-glandulosa",
-   "ficaria-verna",
-   "artemisia-vulgaris",
-   "hedera-helix",
-   "reynoutria-japonica"
-  ]
+  "ids": []
  },
  "more": {
   "label": "How NYBG restores the Forest",

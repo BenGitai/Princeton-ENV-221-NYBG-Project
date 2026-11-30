@@ -60,6 +60,16 @@
     };
   }
 
+  /* "High risk" stops grow wild in the Garden; "Living collection" stops are planted (Plant Tracker). */
+  function huntLede() {
+    var st = S.speciesStops(), risk = st.filter(function (s) { return s.high_risk; }).length;
+    var living = st.filter(function (s) { var t = S.stopTag(s); return t && t.cls === 'living'; }).length;
+    var parts = [];
+    if (risk) parts.push(risk + ' are NYBG’s highest-risk invaders, growing wild in the Garden');
+    if (living) parts.push(living + ' are invasive plants NYBG still grows in its living collection');
+    return 'Every card is a numbered stop on the walk. ' + (parts.length ? 'Of the ' + st.length + ', ' + parts.join('; ') + '.' : '');
+  }
+
   /* One "wanted" card per species stop. */
   function wanted(item) {
     var st = item.stop;
@@ -71,6 +81,7 @@
         stamp),
       h('span', { class: 'wanted-name' }, item.name),
       h('span', { class: 'wanted-place' }, st.place),
+      (function () { var t = S.stopTag(st); return t ? h('span', { class: 'stop-tag is-' + t.cls }, t.label) : null; })(),
       h('span', { class: 'sr-only wanted-sr' }));
     a.nybgPaint = function () {
       var f = NYBG.state.isFound(st.n);
@@ -147,7 +158,7 @@
           h('div', { class: 'wrap home-hero-in' },
             h('div', { class: 'home-hero-text' },
               h('h1', { class: 'home-title' }, 'Garden Escapes'),
-              h('p', { class: 'home-lede' }, 'Find ' + total + ' invasive species hiding in the New York Botanical Garden, and learn what to plant instead.')),
+              h('p', { class: 'home-lede' }, 'Find ' + total + ' invasive species in the New York Botanical Garden, from NYBG’s highest-risk invaders to the ones still grown in its collections, and learn what to plant instead.')),
             h('div', { class: 'home-ctas' },
               h('a', { class: 'ghost', href: '#/guide' }, NYBG.icon('help', 18), 'How to use this guide'),
               h('button', { type: 'button', class: 'ghost', onClick: function () { C.intro.open(); } }, 'Why this guide?')))),
@@ -178,7 +189,7 @@
             h('div', { class: 'head-row' },
               h('h2', { class: 'h2', id: 'inv-h' }, 'Meet the invaders'),
               h('a', { class: 'head-link', href: '#/lookup' }, 'All ' + S.count() + ' species', NYBG.icon('arrowRight', 16))),
-            h('p', { class: 'sec-lede' }, 'Numbered cards are stops on the walk. The others are more key invaders to watch for; their letters show the months when they are easiest to spot.'),
+            h('p', { class: 'sec-lede' }, huntLede()),
             h('ul', { class: 'wanted-list', 'aria-label': 'Invaders to find' }, cards.concat(extras).map(function (c) { return h('li', null, c); }))),
           why(),
           h('nav', { class: 'pad tiles', 'aria-label': 'Explore' }, cfg.tiles.map(C.card.tile)),
