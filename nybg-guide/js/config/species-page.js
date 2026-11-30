@@ -23,14 +23,18 @@
       when: function (sp) { return !!S.heroPhoto(sp); },
       render: function (sp) {
         var p = S.heroPhoto(sp);
-        return h('figure', null,
-          h('img', { src: p.src, alt: 'Photo of ' + S.name(sp) + ' (' + sp.scientific_name + ')' }),
-          p.credit ? h('figcaption', null, p.credit) : null);
+        var fig = h('figure', null,
+          h('img', { src: p.src, alt: 'Photo of ' + S.name(sp) + ' (' + sp.scientific_name + ')',
+            // iNaturalist photos load from the web; offline, fall back to the "no photo" box.
+            onError: p.remote ? function () { fig.replaceWith(NYBG.config.speciesPage[0].placeholder(sp, true)); } : null }),
+          p.where ? h('span', { class: 'hero-where' }, NYBG.icon('pin', 14), p.where) : null,
+          p.credit ? h('figcaption', null, p.url ? h('a', { href: p.url, target: '_blank', rel: 'noopener' }, p.credit) : p.credit) : null);
+        return fig;
       },
-      placeholder: function () {
+      placeholder: function (sp, offline) {
         return h('div', { class: 'ph-photo' },
           NYBG.icon('photo', 30),
-          h('span', { class: 'ph-photo-title' }, '[No photo in our sources yet]'),
+          h('span', { class: 'ph-photo-title' }, offline ? '[Photo needs an internet connection]' : '[No openly licensed photo found yet]'),
           // To add one: a CC-licensed photo with credit on the info-page slide (content/info-pages/*.pptx), then rerun build_data.py.
           null);
       }
@@ -76,6 +80,13 @@
       id: 'read-aloud', slot: 'head',
       when: function () { return true; },
       render: function () { return C.readAloud(); }
+    },
+    {
+      id: 'page-help', slot: 'head',
+      when: function () { return true; },
+      render: function () {
+        return h('a', { class: 'page-help', href: '#/guide/species' }, NYBG.icon('help', 18), 'What’s on this page?');
+      }
     },
 
     /* ---------- main column: sourced text ---------- */
@@ -150,9 +161,19 @@
       render: function (sp) { return C.checklist(sp); }
     },
     {
+      /* Months to look: iNaturalist flowering months in NY, plus the months the ID notes name. */
+      id: 'calendar', slot: 'side',
+      when: function (sp) { var c = S.calendar(sp); return !!(c.inat || c.noted.length); },
+      render: function (sp) { return C.monthCal(sp); }
+    },
+    {
       id: 'natives', slot: 'side',
-      when: function (sp) { var a = S.alternatives(sp); return a.items.length > 0 || !!a.text; },
-      render: function (sp) { return C.nativeGrid(S.alternatives(sp)); },
+      when: function (sp) { var a = S.alternatives(sp); return a.items.length > 0 || !!a.text || !!S.cornell(sp); },
+      render: function (sp) {
+        var a = S.alternatives(sp), c = S.cornell(sp);
+        if (a.items.length || a.text) return C.nativeGrid(a, c);
+        return h('section', { class: 'natives', 'aria-label': 'Plant these instead' }, C.cornellNatives(c, true));
+      },
       placeholder: function (sp) {
         if (!onTour(sp) || sp.kind !== 'plant') return null; // natives only make sense for plants
         return h('section', { class: 'natives', 'aria-label': 'Plant these instead' },
@@ -168,14 +189,21 @@
         return h('a', { class: 'layers-card', href: '#/layers/' + sp.id },
           C.webView.thumb(S.web(sp.id)),
           h('span', { class: 'layers-card-text' },
+            h('span', { class: 'layers-card-kicker' }, 'Explore the ripple effects'),
             h('span', { class: 'layers-card-title' }, S.name(sp) + ': forest layers'),
-            h('span', { class: 'layers-card-sub' }, 'Canopy to soil')));
+            h('span', { class: 'layers-card-sub' }, 'A diagram of who this invader harms and helps, from canopy trees down to soil fungi. Tap any species in it to read how they are linked.')),
+          NYBG.icon('arrowRight', 20, { style: 'flex: none; color: var(--moss-light)' }));
       }
     },
     {
       id: 'inaturalist', slot: 'side',
       when: function () { return true; },
       render: function (sp) { return C.inatLink(sp); }
+    },
+    {
+      id: 'herbarium', slot: 'side',
+      when: function (sp) { return sp.kind === 'plant' && !!S.herbarium(sp); },
+      render: function (sp) { return C.herbLink(sp); }
     },
     {
       id: 'provenance', slot: 'side',

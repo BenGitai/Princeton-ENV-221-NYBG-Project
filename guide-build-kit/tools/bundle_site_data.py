@@ -76,7 +76,7 @@ def gaps(data):
         ip, fp, cs, ck = e.get("info_page") or {}, e.get("forest_plan") or {}, e.get("cascade") or {}, e.get("checklist") or {}
         pub = e.get("public") or {}
         missing = []
-        if not (ip.get("photo") or pub.get("photo")):
+        if not (ip.get("photo") or pub.get("photo") or (data.get("inat", {}).get(e["id"]) or {}).get("photo")):
             missing.append("photo (add an openly licensed Wikimedia Commons photo under \"photo\" in guide-build-kit/content/public-sources.json)")
         if not (cs.get("id_checklist") or ck.get("items") or (pub.get("checklist") or {}).get("items")):
             missing.append("spot-it checklist (guide-build-kit/content/id-checklists.json)")
@@ -116,6 +116,17 @@ def gaps(data):
             for side in ("invasive", "native"):
                 if not (find_photo(data, sw[side]) or sw[side].lower() in {k.lower() for k in data.get("plant_photos", {})}):
                     lines.append(f"- Take it home, native swap photo: {sw[side]} (add it under plant_photos in content/public-sources.json)")
+    inat = data.get("inat") or {}
+    if inat:
+        no_photo = [e for e in data["species"] if not (e.get("info_page") or {}).get("photo")
+                    and not (e.get("public") or {}).get("photo") and not (inat.get(e["id"]) or {}).get("photo")]
+        no_cal = [e for e in data["species"] if not (inat.get(e["id"]) or {}).get("months")]
+        lines.append(f"\n### iNaturalist photos and \"When to look\" months (build/inat.json)\n")
+        lines.append(f"- {len(data['species']) - len(no_photo)} of {len(data['species'])} species have a photo; "
+                     f"{len(data['species']) - len(no_cal)} have a month calendar. Photos are openly licensed iNaturalist "
+                     "photos, chosen from observations inside the Garden first, then New York State; please spot-check them.")
+        if no_photo:
+            lines.append("- No openly licensed photo found: " + ", ".join(f"*{e['scientific_name']}*" for e in sorted(no_photo, key=lambda e: e["scientific_name"])))
     thin = sorted((e for e in data["species"] if not e.get("completeness") and not e.get("public") and not e.get("voices")),
                   key=lambda e: e["scientific_name"])
     if not thin:
@@ -145,6 +156,34 @@ def find_photo(data, name):
     return ""
 
 
+def cornell(kit, species):
+    """Cornell IPM native alternatives (content/cornell-alternatives.json): natives only (** NY, * US), and never a
+    plant that NYBG's own invasive species list names. Photos come from build/inat_natives.json when fetched."""
+    path = os.path.join(kit, "content", "cornell-alternatives.json")
+    if not os.path.exists(path):
+        return {}
+    c = load(path)
+    listed = {e["scientific_name"].lower() for e in species}
+    for e in species:
+        listed.update(n.lower() for n in e.get("synonyms") or [])
+    npath = os.path.join(kit, "build", "inat_natives.json")
+    photos = load(npath) if os.path.exists(npath) else {}
+    out = {"source": c["source"], "url": c["url"], "species": {}}
+    for sid, entry in c["species"].items():
+        alts = []
+        for a in entry["alternatives"]:
+            if not a.get("native") or a["sci"].lower() in listed:
+                continue
+            a = dict(a)
+            ph = (photos.get(a["sci"]) or {}).get("photo")
+            if ph:
+                a["photo"] = ph
+            alts.append(a)
+        if alts:
+            out["species"][sid] = {"cornell_label": entry["cornell_label"], "alternatives": alts}
+    return out
+
+
 def update_readme(site, text):
     path = os.path.join(site, "README.md")
     if not os.path.exists(path):
@@ -165,6 +204,8 @@ def main(kit, site):
     pub_path = os.path.join(kit, "build", "public_sources.json")
     pub = load(pub_path) if os.path.exists(pub_path) else {}
     plant_photos = pub.get("plant_photos") or pub.get("swap_photos") or {}
+    inat_path = os.path.join(kit, "build", "inat.json")
+    inat = load(inat_path) if os.path.exists(inat_path) else {}
     data = {
         "generated_from": species.get("generated_from"),
         "species": species["species"],
@@ -175,6 +216,8 @@ def main(kit, site):
         "landing": (load(os.path.join(kit, "content", "landing.json"))
                     if os.path.exists(os.path.join(kit, "content", "landing.json")) else {}),
         "plant_photos": plant_photos,
+        "inat": inat,
+        "cornell": cornell(kit, species["species"]),
         "assets": copy_assets(kit, site, used_photos(species["species"], plant_photos)),
     }
     os.makedirs(os.path.join(site, "data"), exist_ok=True)

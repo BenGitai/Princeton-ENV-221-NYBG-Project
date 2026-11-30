@@ -1,25 +1,70 @@
 {
-  "_about": "Home page 'Why it matters'. Every 'text' is copied word for word from the NYBG page or guide named in 'source' (checked 2026-11-03); do not shorten or reword it here. 'label' is a short UI heading, not a fact. 'key_species.ids' lists more species to show as cards in the home page hunt, after the tour stops (ids from guide-build-kit/build/species.json; ones already on the tour are skipped). Order = order on the page.",
-  "why": [
-    {"label": "The forest", "icon": "tree",
-     "text": "Today this is the largest uncut expanse of New York's original wooded landscape.",
-     "source": "NYBG, “Forest” (nybg.org/garden/forest)",
-     "url": "https://www.nybg.org/garden/forest/"},
-    {"label": "The problem", "icon": "invader",
-     "text": "Escaping cultivated boundaries, these species outcompete native flora in the 50-acre Thain Family Forest.",
-     "source": "NYBG Invasive Species Immersive Experience Guide, slide 3"},
-    {"label": "The work", "icon": "hands",
-     "text": "Management of invasive plant species is carried out by staff with the help of thousands of volunteers including corporate and community groups.",
-     "source": "NYBG, “Restoring the Thain Family Forest” (nybg.org)",
-     "url": "https://www.nybg.org/about/sustainability/protect-restore/restoring-the-tff/"},
-    {"label": "The result", "icon": "seedling",
-     "text": "Areas managed are then planted with native plants grown from seed collected in the Forest.",
-     "source": "NYBG, “Restoring the Thain Family Forest” (nybg.org)",
-     "url": "https://www.nybg.org/about/sustainability/protect-restore/restoring-the-tff/"}
-  ],
-  "key_species": {
-    "ids": ["aralia-elata", "celastrus-orbiculatus", "ampelopsis-glandulosa", "ficaria-verna",
-            "artemisia-vulgaris", "hedera-helix", "reynoutria-japonica"]
+ "_about": "Home page 'Why it matters'. Every 'text' is copied word for word from the NYBG page or guide named in 'source' (checked 2026-11-03); do not shorten or reword it here. 'label' is a short UI heading, not a fact. 'key_species.ids' lists more species to show as cards in the home page hunt, after the tour stops (ids from guide-build-kit/build/species.json; ones already on the tour are skipped). Order = order on the page. 'intro' is the welcome pop-up shown on a visitor's first visit (project framing written by the ENV 221 team from NYBG's mission statement, not a quote). 'home_why' feeds 'Why this matters' on the At home page: quotes copied word for word, each with its source.",
+ "why": [
+  {
+   "label": "The forest",
+   "icon": "tree",
+   "text": "Today this is the largest uncut expanse of New York's original wooded landscape.",
+   "source": "NYBG, “Forest” (nybg.org/garden/forest)",
+   "url": "https://www.nybg.org/garden/forest/"
   },
-  "more": {"label": "How NYBG restores the Forest", "url": "https://www.nybg.org/about/sustainability/protect-restore/restoring-the-tff/"}
+  {
+   "label": "The problem",
+   "icon": "invader",
+   "text": "Escaping cultivated boundaries, these species outcompete native flora in the 50-acre Thain Family Forest.",
+   "source": "NYBG Invasive Species Immersive Experience Guide, slide 3"
+  },
+  {
+   "label": "The work",
+   "icon": "hands",
+   "text": "Management of invasive plant species is carried out by staff with the help of thousands of volunteers including corporate and community groups.",
+   "source": "NYBG, “Restoring the Thain Family Forest” (nybg.org)",
+   "url": "https://www.nybg.org/about/sustainability/protect-restore/restoring-the-tff/"
+  },
+  {
+   "label": "The result",
+   "icon": "seedling",
+   "text": "Areas managed are then planted with native plants grown from seed collected in the Forest.",
+   "source": "NYBG, “Restoring the Thain Family Forest” (nybg.org)",
+   "url": "https://www.nybg.org/about/sustainability/protect-restore/restoring-the-tff/"
+  }
+ ],
+ "key_species": {
+  "ids": [
+   "aralia-elata",
+   "celastrus-orbiculatus",
+   "ampelopsis-glandulosa",
+   "ficaria-verna",
+   "artemisia-vulgaris",
+   "hedera-helix",
+   "reynoutria-japonica"
+  ]
+ },
+ "more": {
+  "label": "How NYBG restores the Forest",
+  "url": "https://www.nybg.org/about/sustainability/protect-restore/restoring-the-tff/"
+ },
+ "intro": {
+  "title": "Welcome to Garden Escapes",
+  "text": "The New York Botanical Garden exists to teach people of all ages about the importance of plant biodiversity, and part of that story is the small subset of plants that, once moved by people outside their native range, become invasive: their spread harms local biodiversity, economies, and sometimes human health. This guide helps you find those invaders in the Garden, see how they affect the Thain Family Forest, and choose native plants for your own garden instead.",
+  "credit": "Adapted from the project team's framing of NYBG's mission"
+ },
+ "home_why": [
+  {
+   "label": "How they got here",
+   "text": "Many priority invasives entered North America as prized ornamental plants valued for vivid colors and rapid growth.",
+   "source": "NYBG Invasive Species Immersive Experience Guide, slide 3"
+  },
+  {
+   "label": "Where they go",
+   "text": "Escaping cultivated boundaries, these species outcompete native flora in the 50-acre Thain Family Forest.",
+   "source": "NYBG Invasive Species Immersive Experience Guide, slide 3"
+  },
+  {
+   "label": "What you can do",
+   "text": "Choose native-friendly ornamental plants instead of invasive species.",
+   "source": "Cornell IPM, “Invasive Ornamental Plant Alternatives”",
+   "url": "https://cals.cornell.edu/integrated-pest-management/eco-resilience/invasive-species/invasive-ornamental-plant-alternatives"
+  }
+ ]
 }

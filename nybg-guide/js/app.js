@@ -9,6 +9,7 @@
     }
     NYBG.components.navBar.mount(document.getElementById('app-top'), document.getElementById('app-tabs'));
     NYBG.router.start();
+    if (NYBG.components.intro) NYBG.components.intro.maybeOpen();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();

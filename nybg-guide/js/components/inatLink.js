@@ -43,4 +43,17 @@
     setTimeout(function () { liveCount(sp, i.placeId, sub); }, 700);
     return el;
   };
+
+  /* herbLink: NYBG's own C. V. Starr Virtual Herbarium, its pressed specimens of this species. */
+  NYBG.components.herbLink = function (sp) {
+    var url = S.herbarium(sp);
+    if (!url) return null;
+    return h('a', { class: 'inat is-herb', href: url, target: '_blank', rel: 'noopener' },
+      NYBG.icon('herbarium', 26, { style: 'flex: none; color: var(--moss)' }),
+      h('span', { class: 'inat-text' },
+        h('span', { class: 'inat-title' }, 'Specimens in NYBG’s herbarium'),
+        h('span', { class: 'inat-sub' }, 'Pressed and dated plants in the C. V. Starr Virtual Herbarium')),
+      NYBG.icon('external', 18, { style: 'flex: none' }),
+      h('span', { class: 'sr-only' }, '(opens in a new tab)'));
+  };
 })();

@@ -32,7 +32,8 @@
       var main = h('div', { class: 'ly-main' }, stage, card);
       var root = h('div', { class: 'scr' },
         h('header', { class: 'ly-head' }, back,
-          h('div', { style: 'display: flex; flex-direction: column; min-width: 0' }, h('h1', { class: 'ly-title' }, 'Forest layers'), sub)),
+          h('div', { style: 'display: flex; flex-direction: column; min-width: 0; flex: 1' }, h('h1', { class: 'ly-title' }, 'Forest layers'), sub),
+          h('a', { class: 'ly-help', href: '#/guide/layers' }, NYBG.icon('help', 18), h('span', null, 'How to read this'))),
         h('div', { class: 'ly-chips' }, chips.el),
         legend(),
         main);
@@ -81,7 +82,7 @@
         links = S.webLinks(id);
         chips.set(id);
         var sp = S.species(id), stop = S.stopForSpecies(id);
-        sub.textContent = 'Tap a species';
+        sub.textContent = 'Who it harms and helps, canopy to soil. Tap a species.';
         back.setAttribute('href', stop ? '#/stop/' + stop.n : '#/species/' + id);
         back.setAttribute('aria-label', 'Back to the ' + (sp ? S.name(sp) : web.title) + ' page');
         view = C.webView.create(web, { onPick: function (i) { select(i, false); } });

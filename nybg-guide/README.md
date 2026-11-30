@@ -22,14 +22,18 @@ Pages you can link to directly (add these after `index.html`):
 
 | Link | Page |
 |---|---|
-| `#/` | Home (landing page: the hunt, a live map, "Why it matters") |
+| `#/` | Home (landing page: the map first, then the invaders, "Why it matters") |
 | `#/map`, `#/map/4` | Garden map (with stop 4 previewed) |
 | `#/stop/4` | Stop 4 (phones: the stop page; wide screens: map + stop side by side) |
 | `#/species/alliaria-petiolata` | Any species page (ids are in `guide-build-kit/build/species.json`) |
 | `#/lookup?q=knotweed&filter=tour` | Species lookup (filters: `all`, `tour`, `full`, `c1`, `c2`, `pests`) |
 | `#/layers/reynoutria-japonica` | Forest layers for a tour species |
 | `#/quest` | Garden Escape Quest |
-| `#/hub` | Take it home |
+| `#/hub` | Take it home (with "Why this matters at home" and Cornell's native alternatives) |
+| `#/guide`, `#/guide/layers` | How to use this guide (sections: about, map, species, lookup, layers, quest, hub, tips) |
+
+On a first visit a short welcome pop-up explains why the guide exists (text: `landing.json` → `intro`); it is
+remembered in the browser and can be reopened from Home ("Why this guide?") or the guide page.
 
 `debug.html` prints what the data store returns, which helps when checking a content change.
 
@@ -111,6 +115,22 @@ Everything in `nybg-guide/` and `guide-build-kit/` is public. It holds facts and
   share one saved list in the visitor's browser.
 - **iNaturalist links**: `guide-build-kit/content/links.json` (one place id, one species URL template,
   one project link).
+- **NYBG herbarium link**: `links.json` → `herbarium` (a search of NYBG's C. V. Starr Virtual Herbarium by
+  scientific name; shown on every plant page).
+- **Photos for species without one, and "When to look"**: `guide-build-kit/tools/fetch_inat.py` asks the
+  iNaturalist API, for every species, for the nearest openly licensed (Creative Commons / CC0) photo, trying
+  observations inside the Garden first, then New York State, then the taxon page; and for the months it is
+  in flower in New York State (research-grade observations annotated "flowering"; pests and diseases use all
+  observations). Results go to `build/inat.json`; photos are linked from iNaturalist's open-data store with
+  the photographer's own credit line, not copied into the repository, so they need a connection. Rerun with
+  `--refresh` to fetch everything again. Project photos (info pages, Wikimedia Commons) always come first.
+- **Native alternatives from Cornell**: `guide-build-kit/content/cornell-alternatives.json`, transcribed from
+  Cornell IPM's [Invasive Ornamental Plant Alternatives](https://cals.cornell.edu/integrated-pest-management/eco-resilience/invasive-species/invasive-ornamental-plant-alternatives).
+  Only plants Cornell marks as native (to New York or the U.S.) are shown, and any that appear on NYBG's own
+  invasive list are dropped automatically. Their photos come from `fetch_inat.py --natives`.
+- **"Why this matters at home"** (At home page): `landing.json` → `home_why`, quotes copied word for word
+  with their sources. The policy document mentioned in feedback is not in the repository; passages from it
+  can be added here once it is public.
 
 ### Windows notes
 
@@ -140,8 +160,8 @@ js/config/nav.js        the one list behind the top bar and the tab bar
 js/config/home.js       home tiles
 js/config/species-page.js  the species page SECTION REGISTRY (add an entry -> it appears on every page)
 js/components/          navBar chip card bottomSheet sourceLine placeholder checklist nativeGrid
-                        inatLink provenanceList readAloud webView mapView
-js/screens/             home map stop species lookup layers quest hub
+                        inatLink (+ herbLink) provenanceList readAloud webView mapView monthCal intro
+js/screens/             home map stop species lookup layers quest hub guide
 ```
 
 **Layout by width, not by device.** Each screen is a CSS container. At 900px and up it uses the top
@@ -216,6 +236,11 @@ Copied word for word from U.S. government publications in guide-build-kit/source
 - Home, "Look for it this month": shows a placeholder in any month that no tour species has a seasonal note for
 - Quest, "Visitor impact this week": `[###] sightings` (needs a live count from the NYBG iNaturalist project)
 - Take it home: the nurseries in `nybg-guide/data/nurseries.js` are placeholders ("Nursery data source to decide with NYBG")
+
+### iNaturalist photos and "When to look" months (build/inat.json)
+
+- 116 of 421 species have a photo; 78 have a month calendar. Photos are openly licensed iNaturalist photos, chosen from observations inside the Garden first, then New York State; please spot-check them.
+- No openly licensed photo found: *Cenchrus purpurascens*, *Centaurea gabrieljanae*, *Ceratocystis fagacaerum*, *Crotalaria spectabilis*, *Crupina vulgaris*, *Cryptotaenia japonica*, *Cyperus difformis*, *Cyperus mutisii*, *Cyperus nipponicus*, *Cytisus scoparius*, *Datura stramonium*, *Daucus carota*, *Deutzia scabra*, *Digitalis grandiflora*, *Digitaria abyssinica*, *Digitaria scalarum*, *Digitaria velutina*, *Dinebra chinensis*, *Dioscorea polystachya*, *Dipsacus fullonum*, *Dipsacus laciniatus*, *Dittrichia graveolens*, *Drymaria arenarioides*, *Echinochloa crus-galli*, *Ehrharta erecta*, *Elaeagnus angustifolia*, *Elaeagnus umbellata*, *Eleutherococcus sieboldianus*, *Elodea densa*, *Elsholtzia ciliata*, *Elymus repens*, *Epilobium hirsutum*, *Epipactis helleborine*, *Eragrostis curvula*, *Eranthis hyemalis*, *Erigeron bonariensis*, *Eucommia ulmoides*, *Euonymus alatus*, *Euonymus fortunei*, *Euonymus hamiltonianus*, *Euphorbia cyparissias*, *Euphorbia esula*, *Euphorbia virgata*, *Fallopia baldschuanica*, *Fatoua villosa*, *Festuca filiformis*, *Filipendula ulmaria*, *Froelichia gracilis*, *Galega officinalis*, *Galinsoga parviflora*, *Galium aparine*, *Galium odoratum*, *Glaucium flavum*, *Glechoma hederacea*, *Glossostigma cleistanthum*, *Glyceria maxima*, *Gomphocarpus physocarpus*, *Gymnocoronis spilanthoides*, *Helleborus x hybridus*, *Hemarthria altissima*, *Hemerocallis fulva*, *Heracleum mantegazzianum*, *Hesperis matronalis*, *Hibiscus tiliaceus*, *Hippophae rhamnoides*, *Hottonia palustris*, *Houttuynia cordata*, *Hyacinthoides hispanica*, *Hydrangea paniculata*, *Hydrilla verticillata*, *Hydrocharis morsus-ranae*, *Hygrophila polysperma*, *Hypericum perforatum*, *Hypochaeris glabra*, *Ilex crenata*, *Impatiens glandulifera*, *Imperata brasiliensis*, *Imperata cylindrica*, *Ipomoea aquatica*, *Iris domestica*, *Ischaemum rugosum*, *Jacobaea vulgaris*, *Kalopanax septemlobus*, *Koelreuteria paniculata*, *Kolkwitzia amabilis*, *Lactuca muralis*, *Lactuca serriola*, *Lagarosiphon major*, *Lagerstroemia indica*, *Lamium amplexicaule*, *Lamium galeobdolon*, *Lamium purpureum*, *Lepidium latifolium*, *Lespedeza cuneata*, *Leucanthemum vulgare*, *Ligustrum japonicum*, *Ligustrum obtusifolium*, *Ligustrum ovalifolium*, *Ligustrum sinense*, *Ligustrum vulgare*, *Limnophila sessiliflora*, *Limonium binervosum*, *Linaria vulgaris*, *Liriope muscari*, *Liriope spicata*, *Litylenchus crenatae mccannii*, *Lonicera morrowii*, *Lonicera tatarica*, *Lonicera x bella*, *Lonicera xylosteum*, *Ludwigia adscendens*, *Ludwigia hexapetala*, *Ludwigia peploides*, *Lupinus polyphyllus*, *Lycium ferocissimum*, *Lysimachia arvensis*, *Lysimachia nummularia*, *Lysimachia vulgaris*, *Lythrum alatum*, *Lythrum portula*, *Lythrum virgatum*, *Macleaya cordata*, *Malus hupehensis*, *Malus spp.*, *Malus toringo*, *Malva neglecta*, *Marsilea quadrifolia*, *Medicago lupulina*, *Melaleuca quinquenervia*, *Melasma melampyroides*, *Melastoma malabathricum*, *Mikania cordata*, *Mikania micrantha*, *Mimosa diplotricha*, *Mimosa invisa*, *Mimosa pigra*, *Miscanthus sacchariflorus*, *Miscanthus sinensis*, *Morus alba*, *Mosla dianthera*, *Murdannia keisak*, *Myosotis scorpioides*, *Myriophyllum aquaticum*, *Myriophyllum heterophyllum*, *Myriophyllum spicatum*, *Najas minor*, *Nandina domestica*, *Nassella trichotoma*, *Nasturtium microphyllum*, *Nasturtium officinale*, *Neltuma pallida*, *Neltuma velutina*, *Nelumbo lutea*, *Nelumbo nucifera*, *Nitellopsis obtusa*, *Nothoscordum gracile*, *Nymphoides hydrophylla*, *Nymphoides peltata*, *Ocimum x africanum*, *Oenanthe javanica*, *Onopordum acanthium*, *Oplismenus hirtellus*, *Oplismenus undulatifolius*, *Ornithogalum nutans*, *Ornithogalum umbellatum*, *Oryza longistaminata*, *Oryza punctata*, *Oryza rufipogon*, *Osmanthus heterophyllus*, *Ottelia alismoides*, *Pachysandra terminalis*, *Paspalum scrobiculatum*, *Pastinaca sativa*, *Perilla frutescens*, *Persicaria acuminata*, *Persicaria cespitosa*, *Persicaria spp.*, *Petasites japonicus*, *Phalaris arundinacea*, *Phragmites australis*, *Phyllanthus tenellus*, *Phyllanthus urinaria*, *Phyllostachys aurea*, *Phyllostachys aureosulcata*, *Phyllostachys dulcis*, *Phyllostachys nuda*, *Pilosella caespitosa*, *Pinellia ternata*, *Pinus thunbergii*, *Pistia stratiotes*, *Plantago lanceolata*, *Plantago major*, *Poa compressa*, *Pohlia filum*, *Polypogon viridis*, *Pontederia crassipes*, *Populus alba*, *Portulaca oleracea*, *Potamogeton crispus*, *Potentilla indica*, *Pourthiaea villosa*, *Primula japonica*, *Prunus avium*, *Prunus padus*, *Prunus sargentii*, *Prunus spp. (avium, subhirtella, × yedoensis, sargentii, incisa)*, *Prunus x subhirtella*, *Prunus x yedoensis*, *Pueraria montana*, *Pyrus calleryana*, *Ranunculus lingua*, *Ranunculus repens*, *Reynoutria sachalinensis*, *Reynoutria x bohemica*, *Rhamnus cathartica*, *Rhamnus davurica*, *Rhodotypos scandens*, *Robinia pseudoacacia*, *Rorippa amphibia*, *Rosa multiflora*, *Rosa rugosa*, *Rosa wichuriana*, *Rottboellia cochinchinensis*, *Rubus bifrons*, *Rubus caesius*, *Rubus discolor*, *Rubus fruticosus*, *Rubus moluccanus*, *Rubus nemoralis*, *Rubus parvifolius*, *Rumex acetosella*, *Rumex crispus*, *Rumex hypogaeus*, *Rumex obtusifolius*, *Rumex spinosus*, *Saccharum spontaneum*, *Sagina japonica*, *Sagittaria sagittifolia*, *Salix atrocinerea*, *Salix cinerea*, *Salsola vermiculata*, *Salvia glutinosa*, *Salvia nemorosa*, *Salvinia auriculata*, *Salvinia biloba*, *Salvinia minima*, *Salvinia molesta*, *Schoenoplectiella mucronata*, *Scilla siberica*, *Sesbania punicea*, *Setaria pumila*, *Silene flos-cuculi*, *Silphium perfoliatum*, *Solanum dulcamara*, *Solanum nigrum*, *Solanum tampicense*, *Solanum torvum*, *Solanum viarum*, *Sonchus oleraceus*, *Sorbaria sorbifolia*, *Sorbus aucuparia*, *Sorghum bicolor*, *Sorghum halepense*, *Sparganium erectum*, *Spermacoce alata*, *Spiraea japonica*, *Stellaria media*, *Stratiotes aloides*, *Strombocarpa reptans*, *Strombocarpa strombulifera*, *Styphnolobium japonicum*, *Styrax japonicus*, *Symplocos paniculata*, *Syringa reticulata*, *Tamarix chinensis*, *Taraxacum officinale*, *Tetradium daniellii*, *Torilis japonica*, *Trapa natans*, *Trapeliopsis granulosa*, *Triadica sebifera*, *Tridax procumbens*, *Trifolium repens*, *Tripidium ravennae*, *Tussilago farfara*, *Typha laxmannii*, *Typha minima*, *Ulmus pumila*, *Urochloa panicoides*, *Urtica dioica*, *Valeriana officinalis*, *Verbascum thapsus*, *Viburnum opulus*, *Viburnum plicatum*, *Viburnum sieboldii*, *Vicia cracca*, *Vinca major*, *Vincetoxicum hirundinaria*, *Vincetoxicum nigrum*, *Vincetoxicum rossicum*, *Vitex rotundifolia*, *Wisteria floribunda*, *Wisteria sinensis*, *Zanthoxylum simulans*, *Zelkova serrata*
 
 ### Species with list data only (381 of 421)
 

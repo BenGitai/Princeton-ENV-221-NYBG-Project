@@ -72,8 +72,33 @@
       var ip = e.info_page || {}, pub = (e.public || {}).photo;
       if (ip.photo && S.photo(ip.photo)) return { src: S.photo(ip.photo), credit: ip.photo_credit || '' };
       if (pub && S.photo(pub.file)) return { src: S.photo(pub.file), credit: pub.credit || '' };
+      var ip2 = (S.inatData(e) || {}).photo;
+      if (ip2) return { src: ip2.src, credit: ip2.credit, url: ip2.url, remote: true,
+        where: ip2.where === 'garden' ? 'Observed at the Garden' + (ip2.observed ? ' (' + ip2.observed + ')' : '') : ip2.where === 'new-york' ? 'Observed in New York' + (ip2.observed ? ' (' + ip2.observed + ')' : '') : '' };
       return null;
     },
+    /* iNaturalist extras (build/inat.json via fetch_inat.py): the nearest openly licensed photo and the months it is in flower in NY. */
+    inatData: function (e) { return (D.inat || {})[e.id] || null; },
+    /* "When to look": the months the sources name (checklist seasons), and the iNaturalist flowering months. */
+    calendar: function (e) {
+      var seasons = S.checklist(e).seasons || [];
+      var noted = [];
+      seasons.forEach(function (x) { x.months.forEach(function (m) { if (noted.indexOf(m) < 0) noted.push(m); }); });
+      var im = (S.inatData(e) || {}).months || null;
+      return { noted: noted.sort(function (a, b) { return a - b; }), seasons: seasons, inat: im };
+    },
+    /* NYBG's C. V. Starr Virtual Herbarium: its specimens of this species. */
+    herbarium: function (e) {
+      var t = ((D.links || {}).herbarium || {}).species_url_template || '';
+      return t ? t.replace('{scientific_name}', encodeURIComponent(e.scientific_name)) : '';
+    },
+    /* Native alternatives from Cornell IPM (content/cornell-alternatives.json), natives only, none on NYBG's list. */
+    cornell: function (e) {
+      var c = D.cornell || {}, mine = (c.species || {})[e.id];
+      if (!mine || !mine.alternatives.length) return null;
+      return { label: mine.cornell_label, items: mine.alternatives, source: c.source, url: c.url };
+    },
+    cornellAll: function () { return D.cornell || null; },
     /* A sourced text field: the project's own sources first, then public sources (U.S. government works). */
     summary: function (e) {
       var fp = e.forest_plan || {}, pub = (e.public || {}).summary;
@@ -249,6 +274,8 @@
       return ((S.landing().key_species || {}).ids || []).map(S.species).filter(Boolean).map(function (sp) {
         var months = [];
         S.checklist(sp).seasons.forEach(function (x) { x.months.forEach(function (m) { if (months.indexOf(m) < 0) months.push(m); }); });
+        var im = (S.inatData(sp) || {}).months;
+        if (!months.length && im) months = im.months.slice();
         return { species: sp, name: S.name(sp), photo: S.heroPhoto(sp), months: months.sort(function (a, b) { return a - b; }) };
       });
     },

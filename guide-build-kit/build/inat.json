@@ -1,0 +1,2109 @@
+{
+"iris-pseudacorus": {
+"taxon_id": 47779,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/7755350/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/7755350/square.jpg",
+"credit": "Photo: © bkmertz, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/6181519",
+"observed": "The New York Botanical Garden, New York, NY, US, 2017-05-12"
+},
+"months": {
+"months": [
+5,
+6
+],
+"basis": "flowering",
+"n": 187
+}
+},
+"vinca-minor": {
+"taxon_id": 55844,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/38485420/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/38485420/square.jpg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/24880554",
+"observed": "3100 Lewiston Rd, Niagara Falls, NY, US, 2019-05-08"
+},
+"months": {
+"months": [
+3,
+4,
+5
+],
+"basis": "flowering",
+"n": 705
+}
+},
+"alliaria-petiolata": {
+"taxon_id": 56061,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/124384778/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/124384778/square.jpeg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/76032421",
+"observed": "Bronx, New York, United States, 2021-04-30"
+},
+"months": {
+"months": [
+4,
+5
+],
+"basis": "flowering",
+"n": 1374
+}
+},
+"phellodendron-amurense": {
+"taxon_id": 166636,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/125638623/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/125638623/square.jpeg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/76836641",
+"observed": "The Bronx, NY, USA, 2021-05-02"
+},
+"months": {
+"months": [
+4,
+5,
+6,
+7,
+8,
+9,
+10
+],
+"basis": "observed",
+"n": 327
+}
+},
+"microstegium-vimineum": {
+"taxon_id": 116710,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/44490134/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/44490134/square.jpg",
+"credit": "Photo: © Jessica Arcate Schuler, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/28535831",
+"observed": "The New York Botanical Garden, New York, NY, US, 2019-07-09"
+},
+"months": {
+"months": [
+8,
+9,
+10
+],
+"basis": "flowering",
+"n": 12
+}
+},
+"lythrum-salicaria": {
+"taxon_id": 61321,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/214259841/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/214259841/square.jpg",
+"credit": "Photo: © Sandy Wolkenberg, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/126286777",
+"observed": "New York Botanical Garden, New York, NY, US, 2022-07-14"
+},
+"months": {
+"months": [
+7,
+8,
+9
+],
+"basis": "flowering",
+"n": 1044
+}
+},
+"adelges-tsugae": {
+"taxon_id": 61513,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/125646919/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/125646919/square.jpeg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/76837039",
+"observed": "The Bronx, NY, USA, 2021-05-02"
+},
+"months": {
+"months": [
+3,
+4,
+5,
+7,
+11,
+12
+],
+"basis": "observed",
+"n": 1151
+}
+},
+"reynoutria-japonica": {
+"taxon_id": 914922,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/537667625/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/537667625/square.jpg",
+"credit": "Photo: © Pinguicula 'Florian', some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/298491367",
+"observed": "New York Botanical Garden, New York, NY, US, 2025-07-16"
+},
+"months": {
+"months": [
+8,
+9,
+10
+],
+"basis": "flowering",
+"n": 184
+}
+},
+"acer-platanoides": {
+"taxon_id": 54763,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/124332633/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/124332633/square.jpeg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/75987547",
+"observed": "The Bronx, NY, USA, 2021-04-30"
+},
+"months": {
+"months": [
+4,
+5
+],
+"basis": "flowering",
+"n": 213
+}
+},
+"acer-pseudoplatanus": {
+"taxon_id": 1466281,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/55849701/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/55849701/square.jpg",
+"credit": "Photo: © Sandy Wolkenberg, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/35419885",
+"observed": "New York Botanical Garden Holiday Train Show, New York, NY, US, 2019-11-07"
+},
+"months": {
+"months": [
+4,
+5
+],
+"basis": "flowering",
+"n": 37
+}
+},
+"agrilus-planipennis": {
+"taxon_id": 70057,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/192488296/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/192488296/square.jpg",
+"credit": "Photo: © Sandy Wolkenberg, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/113964761",
+"observed": "New York Botanical Garden, New York, NY, US, 2022-04-30"
+},
+"months": {
+"months": [
+1,
+3,
+6,
+7
+],
+"basis": "observed",
+"n": 514
+}
+},
+"ailanthus-altissima": {
+"taxon_id": 57278,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/51848257/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/51848257/square.jpg",
+"credit": "Photo: © Sandy Wolkenberg, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/33032772",
+"observed": "The New York Botanical Garden, New York, NY, US, 2019-09-19"
+},
+"months": {
+"months": [
+6
+],
+"basis": "flowering",
+"n": 42
+}
+},
+"ampelopsis-glandulosa": {
+"taxon_id": 204237,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/10152927/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/10152927/square.jpg",
+"credit": "Photo: © laura622, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/7736527",
+"observed": "The New York Botanical Garden, New York, NY, US, 2017-08-29"
+},
+"months": {
+"months": [
+7,
+8,
+9
+],
+"basis": "flowering",
+"n": 198
+}
+},
+"anoplophora-glabripennis": {
+"taxon_id": 128525,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/136549382/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/136549382/square.jpg",
+"credit": "Photo: © Observações Naturalistas | Bruno Uehara, some rights reserved (CC BY-NC), uploaded by Observações Naturalistas | Bruno Uehara, via iNaturalist",
+"license": "cc-by-nc",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/136549382"
+}
+},
+"anthriscus-sylvestris": {
+"taxon_id": 124544,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/124394274/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/124394274/square.jpeg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/76032991",
+"observed": "Bronx, New York, United States, 2021-04-30"
+},
+"months": {
+"months": [
+4,
+5,
+6
+],
+"basis": "flowering",
+"n": 154
+}
+},
+"aralia-elata": {
+"taxon_id": 158549,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/252455797/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/252455797/square.jpeg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/146791923",
+"observed": "The Bronx, NY 10467, USA, 2023-01-17"
+},
+"months": {
+"months": [
+8,
+9
+],
+"basis": "flowering",
+"n": 45
+}
+},
+"celastrus-orbiculatus": {
+"taxon_id": 64540,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/28798069/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/28798069/square.jpg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/18800842",
+"observed": "The New York Botanical Garden, New York, NY, US, 2018-12-03"
+},
+"months": {
+"months": [
+5,
+6
+],
+"basis": "flowering",
+"n": 120
+}
+},
+"ceratocystis-fagacaerum": {
+"taxon_id": null
+},
+"commelina-communis": {
+"taxon_id": 52927,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/8685054/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/8685054/square.jpeg",
+"credit": "Photo: © Bob Finkelstein, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/6822540",
+"observed": "Bronx, NY, 2017-06-27"
+},
+"months": {
+"months": [
+6,
+7,
+8,
+9,
+10
+],
+"basis": "flowering",
+"n": 742
+}
+},
+"corydalis-incisa": {
+"taxon_id": 447077,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/125617059/medium.png",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/125617059/square.png",
+"credit": "Photo: © glyptostrob0ides, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/76808727",
+"observed": "Bronx, New York, United States, 2021-05-02"
+},
+"months": {
+"months": [
+4,
+5
+],
+"basis": "flowering",
+"n": 66
+}
+},
+"ficaria-verna": {
+"taxon_id": 1619104,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/57873722/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/57873722/square.jpg",
+"credit": "Photo: © Sandy Wolkenberg, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/36598744",
+"observed": "New York Botanical Garden, New York, NY, US, 2019-12-12"
+},
+"months": {
+"months": [
+3,
+4
+],
+"basis": "flowering",
+"n": 2711
+}
+},
+"fiorinia-externa": {
+"taxon_id": 447063,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/32492604/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/32492604/square.jpeg",
+"credit": "Photo: © arianeg, some rights reserved (CC BY-NC-ND), via iNaturalist",
+"license": "cc-by-nc-nd",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/21034378",
+"observed": "Ulster County, NY, USA, 2019-03-07"
+},
+"months": {
+"months": [
+2,
+3,
+4
+],
+"basis": "observed",
+"n": 90
+}
+},
+"frangula-alnus": {
+"taxon_id": 55972,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/56706999/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/56706999/square.jpg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/35921150",
+"observed": "New York Botanical Garden Holiday Train Show, New York, NY, US, 2019-11-21"
+},
+"months": {
+"months": [
+5,
+6,
+7
+],
+"basis": "flowering",
+"n": 130
+}
+},
+"hedera-helix": {
+"taxon_id": 1719371,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/61648136/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/61648136/square.jpg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/38756942",
+"observed": "New York Botanical Garden, New York, NY, US, 2020-02-17"
+},
+"months": {
+"months": [
+2,
+4,
+11
+],
+"basis": "observed",
+"n": 5075
+}
+},
+"humulus-scandens": {
+"taxon_id": 474366,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/124395003/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/124395003/square.jpeg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/76033041",
+"observed": "The Bronx, NY, USA, 2021-04-30"
+},
+"months": {
+"months": [
+6,
+7,
+8,
+9,
+10,
+11
+],
+"basis": "observed",
+"n": 568
+}
+},
+"lonicera-japonica": {
+"taxon_id": 77835,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/57519693/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/57519693/square.jpg",
+"credit": "Photo: © Sandy Wolkenberg, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/36390876",
+"observed": "New York Botanical Garden Holiday Train Show, New York, NY, US, 2019-12-05"
+},
+"months": {
+"months": [
+6
+],
+"basis": "flowering",
+"n": 314
+}
+},
+"lonicera-maackii": {
+"taxon_id": 82342,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/165188032/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/165188032/square.jpg",
+"credit": "Photo: © Sandy Wolkenberg, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/99130435",
+"observed": "New York Botanical Garden, New York, NY, US, 2021-10-23"
+},
+"months": {
+"months": [
+4,
+5
+],
+"basis": "flowering",
+"n": 160
+}
+},
+"magnolia-kobus": {
+"taxon_id": 143787,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/27788441/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/27788441/square.jpg",
+"credit": "Photo: © Zihao Wang, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/18180571",
+"observed": "Bronx, NY, USA, 2018-11-02"
+}
+},
+"ophiostoma-novo-ulmi": {
+"taxon_id": 1571559,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/427251538/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/427251538/square.jpeg",
+"credit": "Photo: © Chuck Thomas, some rights reserved (CC BY-NC), uploaded by Chuck Thomas, via iNaturalist",
+"license": "cc-by-nc",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/427251538"
+}
+},
+"paulownia-tomentosa": {
+"taxon_id": 119792,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/124349664/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/124349664/square.jpeg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/76011217",
+"observed": "The Bronx, NY, USA, 2021-04-30"
+},
+"months": {
+"months": [
+5
+],
+"basis": "flowering",
+"n": 99
+}
+},
+"persicaria-perfoliata": {
+"taxon_id": 131249,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/40082093/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/40082093/square.jpg",
+"credit": "Photo: © Andrew Garn, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/25849222",
+"observed": "Pelham Bay Park, New York, NY, US, 2019-05-25"
+},
+"months": {
+"months": [
+6,
+7,
+8,
+9,
+10
+],
+"basis": "observed",
+"n": 1768
+}
+},
+"persicaria-spp": {
+"taxon_id": null
+},
+"phytophthora-ramorum": {
+"taxon_id": 48802,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/2547943/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/2547943/square.jpg",
+"credit": "Photo: © Di, some rights reserved (CC BY-NC), uploaded by Di, via iNaturalist",
+"license": "cc-by-nc",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/2547943"
+}
+},
+"prunus-spp": {
+"taxon_id": null
+},
+"pyrrhalta-viburni": {
+"taxon_id": 121329,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/212038909/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/212038909/square.jpeg",
+"credit": "Photo: © Corey Farwell, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/125057245",
+"observed": "The Bronx, NY 10458, USA, 2022-07-06"
+},
+"months": {
+"months": [
+5,
+6,
+7,
+8
+],
+"basis": "observed",
+"n": 107
+}
+},
+"rubus-phoenicolasius": {
+"taxon_id": 84227,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/126049546/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/126049546/square.jpg",
+"credit": "Photo: © glyptostrob0ides, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/77079298",
+"observed": "Bronx River, New York, NY, US, 2021-05-03"
+},
+"months": {
+"months": [
+6,
+7
+],
+"basis": "flowering",
+"n": 53
+}
+},
+"ulmus-parvifolia": {
+"taxon_id": 79462,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/40929565/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/40929565/square.jpeg",
+"credit": "Photo: © Sequoia Janirella Wrens, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/26363209",
+"observed": "New York, US, 2019-06-03"
+},
+"months": {
+"months": [
+8,
+10,
+11
+],
+"basis": "observed",
+"n": 14
+}
+},
+"viburnum-dilatatum": {
+"taxon_id": 170200,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/169403112/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/169403112/square.jpg",
+"credit": "Photo: © Sandy Wolkenberg, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/101434998",
+"observed": "New York Botanical Garden, New York, NY, US, 2021-11-18"
+},
+"months": {
+"months": [
+5,
+6
+],
+"basis": "flowering",
+"n": 30
+}
+},
+"acer-palmatum": {
+"taxon_id": 1466300,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/551528519/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/551528519/square.jpg",
+"credit": "Photo: © pixbob, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/305866105",
+"observed": "Suffolk County, US-NY, US, 2025-08-12"
+},
+"months": {
+"months": [
+4,
+5,
+6
+],
+"basis": "observed",
+"n": 343
+}
+},
+"acer-tataricum": {
+"taxon_id": 143780,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/90234535/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/90234535/square.jpg",
+"credit": "Photo: © jeffstrawberry, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/56615351",
+"observed": "Cranes Hollow Rd, Amsterdam, NY, US, 2020-08-16"
+}
+},
+"achyranthes-bidentata": {
+"taxon_id": 474181,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/2411349/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/2411349/square.jpg",
+"credit": "Photo: © harum.koh, some rights reserved (CC BY-SA), uploaded by harum.koh, via iNaturalist",
+"license": "cc-by-sa",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/2411349"
+}
+},
+"actinidia-arguta": {
+"taxon_id": 158005,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/710472541/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/710472541/square.jpg",
+"credit": "Photo: © tsriker, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/387957013",
+"observed": "Slaterville Springs, NY, USA, 2026-08-03"
+},
+"months": {
+"months": [
+5,
+6,
+7,
+8
+],
+"basis": "observed",
+"n": 21
+}
+},
+"actinidia-polygama": {
+"taxon_id": 447065,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/31360374/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/31360374/square.jpg",
+"credit": "Photo: © V.S. Volkotrub, some rights reserved (CC BY-NC), uploaded by V.S. Volkotrub, via iNaturalist",
+"license": "cc-by-nc",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/31360374"
+}
+},
+"aegopodium-podagraria": {
+"taxon_id": 51741,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/125594843/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/125594843/square.jpeg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/76812296",
+"observed": "The Bronx, NY, USA, 2021-05-02"
+},
+"months": {
+"months": [
+5,
+6
+],
+"basis": "flowering",
+"n": 117
+}
+},
+"ageratina-adenophora": {
+"taxon_id": 64114,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/12846182/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/12846182/square.jpg",
+"credit": "Photo: © Ixitixel, some rights reserved (CC BY-SA), via iNaturalist",
+"license": "cc-by-sa",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/12846182"
+}
+},
+"akebia-quinata": {
+"taxon_id": 126249,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/330982018/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/330982018/square.jpeg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/189009028",
+"observed": "Marble Hill, New York, NY, USA, 2023-10-26"
+},
+"months": {
+"months": [
+4,
+5
+],
+"basis": "flowering",
+"n": 34
+}
+},
+"albizia-julibrissin": {
+"taxon_id": 47443,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/312438872/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/312438872/square.jpg",
+"credit": "Photo: © Sandy Wolkenberg, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/179460103",
+"observed": "New York Botanical Garden, New York, NY, US, 2023-08-20"
+},
+"months": {
+"months": [
+6,
+7,
+8
+],
+"basis": "flowering",
+"n": 59
+}
+},
+"aldrovanda-vesiculosa": {
+"taxon_id": 123278,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/77773/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/77773/square.jpg",
+"credit": "Photo: © Arthur Chapman, some rights reserved (CC BY-NC-SA), via iNaturalist",
+"license": "cc-by-nc-sa",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/77773"
+}
+},
+"allium-vineale": {
+"taxon_id": 1480453,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/15926569/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/15926569/square.jpg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/11224760",
+"observed": "The New York Botanical Garden, New York, NY, US, 2018-04-20"
+},
+"months": {
+"months": [
+6,
+7
+],
+"basis": "flowering",
+"n": 16
+}
+},
+"alnus-glutinosa": {
+"taxon_id": 966205,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/125586512/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/125586512/square.jpeg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/76811856",
+"observed": "Bronx, New York, United States, 2021-05-02"
+},
+"months": {
+"months": [
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11
+],
+"basis": "observed",
+"n": 258
+}
+},
+"alternanthera-philoxeroides": {
+"taxon_id": 75386,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/8552798/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/8552798/square.jpg",
+"credit": "Photo: © Bryan, some rights reserved (CC BY-NC), uploaded by Bryan, via iNaturalist",
+"license": "cc-by-nc",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/8552798"
+}
+},
+"amaranthus-palmeri": {
+"taxon_id": 75397,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/585316327/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/585316327/square.jpg",
+"credit": "Photo: © Nathan Aaron, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/323478089",
+"observed": "Manhattan, New York, NY, US, 2025-10-26"
+}
+},
+"amaranthus-tuberculatus": {
+"taxon_id": 75400,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/578285295/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/578285295/square.jpg",
+"credit": "Photo: © Sandy Wolkenberg, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/319882181",
+"observed": "Empire Blvd, Webster, NY, US, 2025-10-09"
+}
+},
+"angelica-sylvestris": {
+"taxon_id": 158380,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/221779099/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/221779099/square.jpeg",
+"credit": "Photo: © sabine-g, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/221779099"
+}
+},
+"araujia-sericifera": {
+"taxon_id": 75499,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/460531248/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/460531248/square.jpg",
+"credit": "Photo: © wabisabilife, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/460531248"
+}
+},
+"arctium-minus": {
+"taxon_id": 1625233,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/9924704/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/9924704/square.jpeg",
+"credit": "Photo: © dottiew, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/7596456",
+"observed": "E Fordham Rd, Bronx, NY 10460, USA, 2017-08-17"
+},
+"months": {
+"months": [
+6,
+7,
+8
+],
+"basis": "flowering",
+"n": 160
+}
+},
+"artemisia-vulgaris": {
+"taxon_id": 52856,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/99694075/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/99694075/square.jpeg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/62240069",
+"observed": "Bronx, New York, United States, 2020-10-10"
+},
+"months": {
+"months": [
+9,
+10
+],
+"basis": "flowering",
+"n": 87
+}
+},
+"arthraxon-hispidus": {
+"taxon_id": 158727,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/735214082/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/735214082/square.jpg",
+"credit": "Photo: © Zihao Wang, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/400624281",
+"observed": "Midland Beach, Staten Island, NY, USA, 2026-09-15"
+},
+"months": {
+"months": [
+8,
+9,
+10
+],
+"basis": "observed",
+"n": 15
+}
+},
+"arum-italicum": {
+"taxon_id": 61168,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/6385861/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/6385861/square.jpeg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/5178004",
+"observed": "Bronx, NY, USA, 2017-02-24"
+},
+"months": {
+"months": [
+3,
+4
+],
+"basis": "observed",
+"n": 1198
+}
+},
+"arundo-donax": {
+"taxon_id": 64017,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/93483441/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/93483441/square.jpeg",
+"credit": "Photo: © Dylan Friedman, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/58548876",
+"observed": "Merrick, NY, USA, 2020-09-04"
+}
+},
+"avena-sterilis": {
+"taxon_id": 75722,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/61366361/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/61366361/square.jpg",
+"credit": "Photo: © Javier Peralta de Andrés, some rights reserved (CC BY-NC), uploaded by Javier Peralta de Andrés, via iNaturalist",
+"license": "cc-by-nc",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/61366361"
+}
+},
+"azolla-pinnata": {
+"taxon_id": 199418,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/438856506/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/438856506/square.jpeg",
+"credit": "Photo: © Auradyme, some rights reserved (CC BY), uploaded by Auradyme, via iNaturalist",
+"license": "cc-by",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/438856506"
+}
+},
+"bassia-scoparia": {
+"taxon_id": 159194,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/24056884/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/24056884/square.jpg",
+"credit": "Photo: © Susan J. Hewitt, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/16065583",
+"observed": "Central Rd, New York, NY, US, 2018-08-31"
+},
+"months": {
+"months": [
+7,
+8,
+9,
+10,
+11
+],
+"basis": "observed",
+"n": 105
+}
+},
+"berberis-bealei": {
+"taxon_id": 277657,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/274354010/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/274354010/square.jpg",
+"credit": "Photo: © narayan07, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/158776460",
+"observed": "New York Botanical Garden, New York, NY, US, 2023-04-22"
+},
+"months": {
+"months": [
+4,
+5,
+6
+],
+"basis": "observed",
+"n": 299
+}
+},
+"berberis-julianae": {
+"taxon_id": 437555,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/367007833/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/367007833/square.jpeg",
+"credit": "Photo: © morisaur, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/207484043",
+"observed": "Brooklyn, NY 11226, USA, 2024-04-15"
+},
+"months": {
+"months": [
+4
+],
+"basis": "flowering",
+"n": 29
+}
+},
+"berberis-thunbergii": {
+"taxon_id": 58727,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/125656093/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/125656093/square.jpeg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/76837467",
+"observed": "The Bronx, NY, USA, 2021-05-02"
+},
+"months": {
+"months": [
+4,
+5
+],
+"basis": "flowering",
+"n": 138
+}
+},
+"berberis-vulgaris": {
+"taxon_id": 75758,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/508003708/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/508003708/square.jpg",
+"credit": "Photo: © corrinmees, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/282743910",
+"observed": "Green Lakes Park Terr, Fayetteville, NY, US, 2025-05-20"
+},
+"months": {
+"months": [
+5,
+6
+],
+"basis": "flowering",
+"n": 22
+}
+},
+"betula-pendula": {
+"taxon_id": 83992,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/53689776/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/53689776/square.jpg",
+"credit": "Photo: © lmv121, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/34139189",
+"observed": "New York Botanical Garden Holiday Train Show, New York, NY, US, 2019-10-05"
+},
+"months": {
+"months": [
+5,
+7,
+8,
+9,
+10,
+12
+],
+"basis": "observed",
+"n": 41
+}
+},
+"brachypodium-distachyon": {
+"taxon_id": 1614993,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/134894242/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/134894242/square.jpeg",
+"credit": "Photo: © Errol Véla, some rights reserved (CC BY-NC), uploaded by Errol Véla, via iNaturalist",
+"license": "cc-by-nc",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/134894242"
+}
+},
+"brachypodium-sylvaticum": {
+"taxon_id": 75865,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/542340297/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/542340297/square.jpg",
+"credit": "Photo: © Matt Demmon, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/300982285",
+"observed": "Trumansburg, NY, US, 2025-07-25"
+},
+"months": {
+"months": [
+4,
+7,
+8,
+9,
+10,
+11
+],
+"basis": "observed",
+"n": 25
+}
+},
+"bromus-tectorum": {
+"taxon_id": 58369,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/667805317/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/667805317/square.jpg",
+"credit": "Photo: © cb184, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/365756319",
+"observed": "New York Botanical Garden, New York, NY, US, 2026-05-21"
+},
+"months": {
+"months": [
+4,
+5,
+6,
+7
+],
+"basis": "observed",
+"n": 336
+}
+},
+"broussonetia-papyrifera": {
+"taxon_id": 128032,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/233602387/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/233602387/square.jpg",
+"credit": "Photo: © syntaylor, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/136838810",
+"observed": "Long Island, New York, NY, US, 2022-09-28"
+},
+"months": {
+"months": [
+6,
+7,
+8,
+9,
+10
+],
+"basis": "observed",
+"n": 957
+}
+},
+"buddleja-davidii": {
+"taxon_id": 75916,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/27406929/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/27406929/square.jpeg",
+"credit": "Photo: © dflatt, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/17937863",
+"observed": "Riverside Dr/w 89 St, New York, NY 10024, USA, 2018-10-28"
+},
+"months": {
+"months": [
+7,
+8,
+9,
+10
+],
+"basis": "flowering",
+"n": 70
+}
+},
+"buddleja-lindleyana": {
+"taxon_id": 159586,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/1091430/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/1091430/square.jpg",
+"credit": "Photo: © Laura Clark, some rights reserved (CC BY), uploaded by Laura Clark, via iNaturalist",
+"license": "cc-by",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/1091430"
+}
+},
+"butomus-umbellatus": {
+"taxon_id": 60462,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/679078755/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/679078755/square.jpg",
+"credit": "Photo: © Dave Spier, some rights reserved (CC BY-NC-ND), via iNaturalist",
+"license": "cc-by-nc-nd",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/371668677",
+"observed": "LeRoy Island, Wayne County, NY, USA, 2009-09-03"
+},
+"months": {
+"months": [
+6,
+7,
+8,
+9
+],
+"basis": "flowering",
+"n": 33
+}
+},
+"cabomba-caroliniana": {
+"taxon_id": 75921,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/425276622/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/425276622/square.jpeg",
+"credit": "Photo: © pixbob, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/238841059",
+"observed": "Peconic Lake, Calverton, NY, US, 2024-08-30"
+},
+"months": {
+"months": [
+7,
+8,
+9
+],
+"basis": "observed",
+"n": 92
+}
+},
+"callicarpa-dichotoma": {
+"taxon_id": 159658,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/55982342/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/55982342/square.jpeg",
+"credit": "Photo: © pbutton, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/35500185",
+"observed": "Bronx County, US-NY, US, 2019-11-09"
+},
+"months": {
+"months": [
+8,
+9,
+10,
+11
+],
+"basis": "observed",
+"n": 178
+}
+},
+"callitriche-stagnalis": {
+"taxon_id": 75938,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/576005654/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/576005654/square.jpg",
+"credit": "Photo: © Mark Klots, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/318688911",
+"observed": "Patchogue, NY 11772, USA, 2025-10-04"
+},
+"months": {
+"months": [
+2,
+3,
+4,
+5,
+9,
+10,
+11,
+12
+],
+"basis": "observed",
+"n": 12
+}
+},
+"campanula-rapunculoides": {
+"taxon_id": 85321,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/296499459/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/296499459/square.jpeg",
+"credit": "Photo: © hqcreations, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/170901246",
+"observed": "Glendale Rd, Ossining, NY, US, 2023-07-03"
+},
+"months": {
+"months": [
+6,
+7,
+8
+],
+"basis": "flowering",
+"n": 89
+}
+},
+"capsella-bursa-pastoris": {
+"taxon_id": 56121,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/7202190/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/7202190/square.jpeg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/5795585",
+"observed": "Bronx, NY, USA, 2017-04-17"
+},
+"months": {
+"months": [
+4,
+5
+],
+"basis": "flowering",
+"n": 232
+}
+},
+"caragana-arborescens": {
+"taxon_id": 159827,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/201836420/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/201836420/square.jpeg",
+"credit": "Photo: © Kazimierz Morawiak, some rights reserved (CC BY-NC-SA), uploaded by Kazimierz Morawiak, via iNaturalist",
+"license": "cc-by-nc-sa",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/201836420"
+}
+},
+"cardamine-impatiens": {
+"taxon_id": 159836,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/19350090/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/19350090/square.jpg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/13229141",
+"observed": "Hayes Nature Park, Town of Clifton Park, Saratoga County, NY, 2012-05-18"
+},
+"months": {
+"months": [
+5,
+6
+],
+"basis": "flowering",
+"n": 148
+}
+},
+"carduus-nutans": {
+"taxon_id": 76007,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/69840240/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/69840240/square.jpg",
+"credit": "Photo: © Susan J. Hewitt, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/44046470",
+"observed": "Randall's Island Park, New York, NY, US, 2020-04-27"
+},
+"months": {
+"months": [
+5,
+6,
+7
+],
+"basis": "observed",
+"n": 81
+}
+},
+"carex-divulsa": {
+"taxon_id": 76033,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/403192315/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/403192315/square.jpg",
+"credit": "Photo: © Chuangzao, some rights reserved (CC BY-NC), uploaded by Chuangzao, via iNaturalist",
+"license": "cc-by-nc",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/403192315"
+}
+},
+"carex-flacca": {
+"taxon_id": 159951,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/657909573/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/657909573/square.jpg",
+"credit": "Photo: © endajc, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/360549301",
+"observed": "N 12th St, New York, NY, US, 2026-05-08"
+}
+},
+"carex-kobomugi": {
+"taxon_id": 159989,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/37436138/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/37436138/square.jpeg",
+"credit": "Photo: © Sara Rall, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/24210706",
+"observed": "Ocean breeze, Staten Island, NY 10305, USA, 2019-04-29"
+},
+"months": {
+"months": [
+4,
+5,
+8,
+9
+],
+"basis": "observed",
+"n": 34
+}
+},
+"carex-sylvatica": {
+"taxon_id": 69640,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/285983842/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/285983842/square.jpeg",
+"credit": "Photo: © Zihao Wang, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/165225941",
+"observed": "Bronx, NY, USA, 2016-06-10"
+}
+},
+"carthamus-lanatus": {
+"taxon_id": 64232,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/69729/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/69729/square.jpg",
+"credit": "Photo: © José María Escolano, some rights reserved (CC BY-NC-SA), via iNaturalist",
+"license": "cc-by-nc-sa",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/69729"
+}
+},
+"carthamus-oxyacanthus": {
+"taxon_id": 1600645,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/18391922/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/18391922/square.jpg",
+"credit": "Photo: © Dr. Nasser Halaweh, some rights reserved (CC BY), uploaded by Dr. Nasser Halaweh, via iNaturalist",
+"license": "cc-by",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/18391922"
+}
+},
+"carum-carvi": {
+"taxon_id": 160162,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/329320204/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/329320204/square.jpg",
+"credit": "Photo: © kat, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/188203386",
+"observed": "Governors Island, New York, NY 11231, 2023-10-19"
+}
+},
+"caulerpa-taxifolia": {
+"taxon_id": 50919,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/5812549/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/5812549/square.jpg",
+"credit": "Photo: © Richard Ling, some rights reserved (CC BY-NC-ND), via iNaturalist",
+"license": "cc-by-nc-nd",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/5812549"
+}
+},
+"causonis-japonica": {
+"taxon_id": 795186,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/55096417/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/55096417/square.jpeg",
+"credit": "Photo: © Kuan-Chieh (Chuck) Hung, some rights reserved (CC BY-NC-SA), uploaded by Kuan-Chieh (Chuck) Hung, via iNaturalist",
+"license": "cc-by-nc-sa",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/55096417"
+}
+},
+"cenchrus-caudatus": {
+"taxon_id": 1080223,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/15157306/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/15157306/square.jpg",
+"credit": "Photo: © Tony Rebelo, some rights reserved (CC BY-SA), uploaded by Tony Rebelo, via iNaturalist",
+"license": "cc-by-sa",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/15157306"
+}
+},
+"cenchrus-clandestinus": {
+"taxon_id": 60298,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/256038282/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/256038282/square.jpg",
+"credit": "Photo: © Ron Vanderhoff, some rights reserved (CC BY-NC), uploaded by Ron Vanderhoff, via iNaturalist",
+"license": "cc-by-nc",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/256038282"
+}
+},
+"cenchrus-pedicellatus": {
+"taxon_id": 943637,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/11433868/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/11433868/square.jpg",
+"credit": "Photo: © J.M.Garg, some rights reserved (CC BY-SA), via iNaturalist",
+"license": "cc-by-sa",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/11433868"
+}
+},
+"cenchrus-purpurascens": {
+"taxon_id": null
+},
+"cenchrus-setosus": {
+"taxon_id": 1373967,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/67045445/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/67045445/square.jpeg",
+"credit": "Photo: no rights reserved, uploaded by 葉子, via iNaturalist",
+"license": "cc0",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/67045445"
+}
+},
+"centaurea-gabrieljanae": {
+"taxon_id": null
+},
+"centaurea-jacea": {
+"taxon_id": 1557115,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/134172865/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/134172865/square.jpeg",
+"credit": "Photo: © Jestin, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/81789343",
+"observed": "Greenport Conservation Area, 2019-10-10"
+},
+"months": {
+"months": [
+7,
+8,
+9,
+10,
+11
+],
+"basis": "flowering",
+"n": 50
+}
+},
+"centaurea-nigra": {
+"taxon_id": 126575,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/443346376/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/443346376/square.jpeg",
+"credit": "Photo: © Devon Cummings, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/248160213",
+"observed": "Cross River, NY 10518, USA, 2024-10-16"
+},
+"months": {
+"months": [
+6,
+7,
+8,
+9,
+10,
+12
+],
+"basis": "observed",
+"n": 12
+}
+},
+"centaurea-nigrescens": {
+"taxon_id": 160277,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/312437869/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/312437869/square.jpg",
+"credit": "Photo: © Sandy Wolkenberg, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/179459577",
+"observed": "New York Botanical Garden, New York, NY, US, 2023-08-20"
+},
+"months": {
+"months": [
+7,
+8,
+9,
+10
+],
+"basis": "flowering",
+"n": 64
+}
+},
+"centaurea-stoebe": {
+"taxon_id": 76214,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/407744079/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/407744079/square.jpeg",
+"credit": "Photo: © utsa, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/229269336",
+"observed": "Orange County, US-NY, US, 2024-07-14"
+},
+"months": {
+"months": [
+7,
+8,
+9,
+10
+],
+"basis": "flowering",
+"n": 217
+}
+},
+"cephalotaxus-harringtonia": {
+"taxon_id": 142793,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/14102332/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/14102332/square.jpg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/10207926",
+"observed": "The New York Botanical Garden, New York, NY, US, 2018-03-12"
+},
+"months": {
+"months": [
+3
+],
+"basis": "observed",
+"n": 118
+}
+},
+"cerastium-fontanum": {
+"taxon_id": 1495761,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/125640130/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/125640130/square.jpeg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/76836697",
+"observed": "The Bronx, NY, USA, 2021-05-02"
+},
+"months": {
+"months": [
+5,
+6,
+7
+],
+"basis": "flowering",
+"n": 44
+}
+},
+"cercidiphyllum-japonicum": {
+"taxon_id": 133356,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/7503133/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/7503133/square.jpeg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/5999496",
+"observed": "Bronx, New York City Parks, New York, United States, 2017-04-28"
+},
+"months": {
+"months": [
+4,
+5,
+6,
+7,
+8,
+9,
+10
+],
+"basis": "observed",
+"n": 98
+}
+},
+"cestrum-diurnum": {
+"taxon_id": 160362,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/110471323/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/110471323/square.jpeg",
+"credit": "Photo: © Ben Machado, some rights reserved (CC BY), uploaded by Ben Machado, via iNaturalist",
+"license": "cc-by",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/110471323"
+}
+},
+"chrysopogon-aciculatus": {
+"taxon_id": 160547,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/239637782/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/239637782/square.jpeg",
+"credit": "Photo: © Jeremy James, some rights reserved (CC BY), uploaded by Jeremy James, via iNaturalist",
+"license": "cc-by",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/239637782"
+}
+},
+"cichorium-intybus": {
+"taxon_id": 52913,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/8582193/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/8582193/square.jpg",
+"credit": "Photo: © bkmertz, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/6754688",
+"observed": "The New York Botanical Garden, New York, NY, US, 2017-06-22"
+},
+"months": {
+"months": [
+6,
+7,
+8,
+9,
+10
+],
+"basis": "flowering",
+"n": 1202
+}
+},
+"cirsium-arvense": {
+"taxon_id": 60132,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/293163181/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/293163181/square.jpg",
+"credit": "Photo: © Sandy Wolkenberg, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/169113622",
+"observed": "New York Botanical Garden, New York, NY, US, 2023-06-23"
+},
+"months": {
+"months": [
+6,
+7,
+8
+],
+"basis": "flowering",
+"n": 293
+}
+},
+"cirsium-vulgare": {
+"taxon_id": 52989,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/51372046/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/51372046/square.jpg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/32740044",
+"observed": "The New York Botanical Garden, New York, NY, US, 2019-09-13"
+},
+"months": {
+"months": [
+7,
+8,
+9
+],
+"basis": "flowering",
+"n": 332
+}
+},
+"clematis-terniflora": {
+"taxon_id": 62776,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/185583137/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/185583137/square.jpg",
+"credit": "Photo: © Sandy Wolkenberg, some rights reserved (CC BY), via iNaturalist",
+"license": "cc-by",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/110049079",
+"observed": "New York Botanical Garden, New York, NY, US, 2022-03-31"
+},
+"months": {
+"months": [
+8,
+9,
+10
+],
+"basis": "flowering",
+"n": 170
+}
+},
+"clematis-vitalba": {
+"taxon_id": 160697,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/218591388/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/218591388/square.jpeg",
+"credit": "Photo: © Alexis Tinker-Tsavalas, some rights reserved (CC BY), uploaded by Alexis Tinker-Tsavalas, via iNaturalist",
+"license": "cc-by",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/218591388"
+}
+},
+"clerodendrum-trichotomum": {
+"taxon_id": 67539,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/769126303/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/769126303/square.jpg",
+"credit": "Photo: © ptypablo, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/417529417",
+"observed": "Port Washington, NY, USA, 2026-11-28"
+},
+"months": {
+"months": [
+8,
+9,
+10,
+11
+],
+"basis": "observed",
+"n": 27
+}
+},
+"commelina-benghalensis": {
+"taxon_id": 76425,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/328540581/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/328540581/square.jpg",
+"credit": "Photo: © meng6868, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/328540581"
+}
+},
+"conium-maculatum": {
+"taxon_id": 52998,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/19431008/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/19431008/square.jpeg",
+"credit": "Photo: © Joseph Raymond, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/13274190",
+"observed": "24 2nd House Rd, Montauk, NY 11954, USA, 2018-06-09"
+},
+"months": {
+"months": [
+5,
+6,
+7
+],
+"basis": "flowering",
+"n": 37
+}
+},
+"convolvulus-arvensis": {
+"taxon_id": 53021,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/131720207/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/131720207/square.jpg",
+"credit": "Photo: © marlonco, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/80370361",
+"observed": "New York Botanical Garden, New York, NY, US, 2021-05-26"
+},
+"months": {
+"months": [
+6,
+7,
+8
+],
+"basis": "flowering",
+"n": 262
+}
+},
+"cornus-kousa": {
+"taxon_id": 128614,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/522186501/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/522186501/square.jpg",
+"credit": "Photo: © Robert Levy, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/290282954",
+"observed": "Bethpage, NY, US, 2025-06-14"
+},
+"months": {
+"months": [
+4,
+5,
+6
+],
+"basis": "observed",
+"n": 15
+}
+},
+"cortaderia-selloana": {
+"taxon_id": 64240,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/375756286/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/375756286/square.jpg",
+"credit": "Photo: © amychenesq, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/212630558",
+"observed": "Long Island, Montauk, NY, US, 2022-10-09"
+}
+},
+"corydalis-solida": {
+"taxon_id": 55814,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/184514696/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/184514696/square.jpeg",
+"credit": "Photo: no rights reserved, via iNaturalist",
+"license": "cc0",
+"where": "garden",
+"url": "https://www.inaturalist.org/observations/109473195",
+"observed": "Bronx, NY 10458, USA, 2022-03-25"
+},
+"months": {
+"months": [
+4
+],
+"basis": "flowering",
+"n": 42
+}
+},
+"crassula-helmsii": {
+"taxon_id": 199392,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/432880353/medium.jpeg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/432880353/square.jpeg",
+"credit": "Photo: © Jenny Emeny, some rights reserved (CC BY-NC), uploaded by Jenny Emeny, via iNaturalist",
+"license": "cc-by-nc",
+"where": "taxon",
+"url": "https://www.inaturalist.org/photos/432880353"
+}
+},
+"crataegus-monogyna": {
+"taxon_id": 1437600,
+"photo": {
+"src": "https://inaturalist-open-data.s3.amazonaws.com/photos/49847665/medium.jpg",
+"square": "https://inaturalist-open-data.s3.amazonaws.com/photos/49847665/square.jpg",
+"credit": "Photo: © christinebuckley, some rights reserved (CC BY-NC), via iNaturalist",
+"license": "cc-by-nc",
+"where": "new-york",
+"url": "https://www.inaturalist.org/observations/31823240",
+"observed": "Prospect Park, New York, NY, US, 2019-08-30"
+},
+"months": {
+"months": [
+5,
+6,
+7,
+9,
+10,
+11
+],
+"basis": "observed",
+"n": 61
+}
+}
+}

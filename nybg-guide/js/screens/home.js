@@ -1,7 +1,8 @@
 /* Home (#/), the landing page. Built to be looked at more than read:
-     hero         title, two buttons, a photo strip of the invaders to find
-     The hunt     "wanted" cards (one per species stop, photo + found stamp), then one card per other key species
-                  (landing.json key_species: photo + months to look), next to a live map
+     hero         title, one line, "How to use this guide" and "Why this guide?" (the welcome pop-up)
+     The hunt     the live map first, with the progress ring and three steps beside it
+     Meet the invaders  "wanted" cards (one per species stop, photo + found stamp), then one card per other key
+                  species (landing.json key_species: photo + months to look)
      Why it matters  four short quotes from NYBG pages (guide-build-kit/content/landing.json), each sourced
      Explore      lookup link, tiles (js/config/home.js), "Look for it this month", read-aloud setting
    Found state comes from the Quest (NYBG.state) and repaints on the 'nybg:found' event. */
@@ -103,6 +104,7 @@
     if (!items.length) return null;
     return h('section', { class: 'pad why', 'aria-labelledby': 'why-h' },
       h('div', { class: 'head-row' }, h('h2', { class: 'h2', id: 'why-h' }, 'Why it matters')),
+      h('p', { class: 'sec-lede' }, 'Invasive plants escape gardens and crowd out the native forest. The story in four steps, in NYBG’s own words:'),
       h('ol', { class: 'why-list' }, items.map(function (w, i) {
         return h('li', { class: 'why-card' },
           h('span', { class: 'why-top' },
@@ -140,37 +142,52 @@
 
       var liveMap = C.mapView.create({ zoom: false, credit: false, onPick: function (n) { NYBG.router.go('#/map/' + n); } });
 
-      var strip = h('div', { class: 'hero-strip', 'aria-hidden': 'true' }, hunt.filter(function (i) { return i.photo; }).map(function (i) {
-        return h('span', { class: 'hero-strip-pic' }, h('img', { src: i.photo.src, alt: '' }), h('span', null, String(i.stop.n)));
-      }));
-
       var root = h('div', { class: 'scr' }, h('div', { class: 'scroll' },
         h('header', { class: 'home-hero' },
           h('div', { class: 'wrap home-hero-in' },
             h('div', { class: 'home-hero-text' },
               h('h1', { class: 'home-title' }, 'Garden Escapes'),
-              h('p', { class: 'home-lede' }, 'Find ' + total + ' invaders hiding in the Garden.'),
-              h('div', { class: 'home-ctas' }, startBtn,
-                h('a', { class: 'ghost', href: '#/quest' }, 'Log sightings'))),
-            strip)),
+              h('p', { class: 'home-lede' }, 'Find ' + total + ' invasive species hiding in the New York Botanical Garden, and learn what to plant instead.')),
+            h('div', { class: 'home-ctas' },
+              h('a', { class: 'ghost', href: '#/guide' }, NYBG.icon('help', 18), 'How to use this guide'),
+              h('button', { type: 'button', class: 'ghost', onClick: function () { C.intro.open(); } }, 'Why this guide?')))),
         h('div', { class: 'wrap' },
-          h('section', { class: 'pad hunt', 'aria-labelledby': 'hunt-h' },
-            h('div', { class: 'hunt-head' },
-              pr.el,
-              h('div', { class: 'hunt-head-text' },
-                h('h2', { class: 'h2', id: 'hunt-h' }, 'The hunt'),
-                huntMsg),
-              h('span', { class: 'head-hint' }, S.stops().length + ' stops · ' + cfg.walkTime)),
-            h('div', { class: 'hunt-grid' },
-              h('ul', { class: 'wanted-list', 'aria-label': 'Invaders to find' }, cards.concat(extras).map(function (c) { return h('li', null, c); })),
-              h('div', { class: 'hunt-map', style: { 'aspect-ratio': String(S.mapRatio()) } },
-                liveMap.el,
-                h('a', { class: 'hunt-map-open', href: '#/map' }, NYBG.icon('map', 18), 'Open the full map'))),
-            h('div', { class: 'hunt-credit' }, C.mapView.credit())),
+          /* The map comes first: the walk, its pins, and how to play, side by side when wide. */
+          h('section', { class: 'pad home-map', 'aria-labelledby': 'hunt-h' },
+            h('div', { class: 'home-map-grid' },
+              h('div', { class: 'home-map-col' },
+                h('div', { class: 'hunt-map', style: { 'aspect-ratio': String(S.mapRatio()) } },
+                  liveMap.el,
+                  h('a', { class: 'hunt-map-open', href: '#/map' }, NYBG.icon('map', 18), 'Open the full map')),
+                h('div', { class: 'hunt-credit' }, C.mapView.credit())),
+              h('aside', { class: 'home-play' },
+                h('div', { class: 'hunt-head' },
+                  pr.el,
+                  h('div', { class: 'hunt-head-text' },
+                    h('h2', { class: 'h2', id: 'hunt-h' }, 'The hunt'),
+                    huntMsg)),
+                h('ol', { class: 'play-steps' },
+                  h('li', null, h('b', null, 'Tap a pink pin'), ' on the map to see which invader hides there.'),
+                  h('li', null, h('b', null, 'Open the stop'), ' to learn how to recognize it and why it matters.'),
+                  h('li', null, h('b', null, 'Mark it found'), ' and see how many are left.')),
+                h('div', { class: 'home-play-acts' }, startBtn,
+                  h('a', { class: 'ghost on-light', href: '#/quest' }, 'My finds')),
+                h('span', { class: 'head-hint' }, S.stops().length + ' stops · ' + cfg.walkTime)))),
+          /* Species info below the map. */
+          h('section', { class: 'pad hunt', 'aria-labelledby': 'inv-h' },
+            h('div', { class: 'head-row' },
+              h('h2', { class: 'h2', id: 'inv-h' }, 'Meet the invaders'),
+              h('a', { class: 'head-link', href: '#/lookup' }, 'All ' + S.count() + ' species', NYBG.icon('arrowRight', 16))),
+            h('p', { class: 'sec-lede' }, 'Numbered cards are stops on the walk. The others are more key invaders to watch for; their letters show the months when they are easiest to spot.'),
+            h('ul', { class: 'wanted-list', 'aria-label': 'Invaders to find' }, cards.concat(extras).map(function (c) { return h('li', null, c); }))),
           why(),
-          h('div', { class: 'pad', style: 'padding-top: 20px' },
-            h('a', { class: 'searchlink', href: '#/lookup' }, NYBG.icon('search', 20), 'Look up any invasive species')),
           h('nav', { class: 'pad tiles', 'aria-label': 'Explore' }, cfg.tiles.map(C.card.tile)),
+          h('a', { class: 'pad guide-banner', href: '#/guide' },
+            h('span', { class: 'guide-banner-ic', 'aria-hidden': 'true' }, NYBG.icon('help', 26)),
+            h('span', { class: 'guide-banner-text' },
+              h('span', { class: 'guide-banner-title' }, 'New here? How to use this guide'),
+              h('span', { class: 'guide-banner-sub' }, 'What each page shows, what the symbols mean, and where to start.')),
+            NYBG.icon('arrowRight', 22)),
           h('section', { class: 'pad lower' }, monthCard(), setting()))));
 
       paint();
