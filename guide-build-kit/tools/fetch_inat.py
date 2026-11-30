@@ -36,6 +36,7 @@ def get(path, **params):
 
 
 def taxon(name):
+    name = name.replace(" x ", " \u00d7 ")          # hybrids: iNaturalist writes "Prunus × yedoensis"
     res = get("taxa", q=name, is_active="true", per_page=5).get("results", [])
     exact = [t for t in res if t.get("name", "").lower() == name.lower()]
     return (exact or [None])[0]
