@@ -7,10 +7,31 @@
     "species_url_template": "https://www.inaturalist.org/observations?place_id=66109&taxon_name={scientific_name}&verifiable=true"
   },
   "plant_tracker": "https://planttracker.nybg.org/map",
-  "official_map": {"label": "NYBG Garden Map 2025 (PDF)", "url": "https://www.nybg.org/content/uploads/2025/10/Garden-Map-2025.pdf"},
+  "official_map": {
+    "label": "NYBG Garden Map 2025 (PDF)",
+    "url": "https://www.nybg.org/content/uploads/2025/10/Garden-Map-2025.pdf"
+  },
   "regional": [
-    {"label": "Lower Hudson PRISM", "url": "https://www.lhprism.org/"},
-    {"label": "RISCC Network (Northeast)", "url": "https://www.risccnetwork.org/northeast"},
-    {"label": "NYC Parks: Bronx River invasive plants", "url": "https://www.nycgovparks.org/greening/natural-resources-group/bronx-river-wetlands/vegetation/exotic-invasive-plants"}
-  ]
+    {
+      "label": "Lower Hudson PRISM",
+      "url": "https://www.lhprism.org/"
+    },
+    {
+      "label": "RISCC Network (Northeast)",
+      "url": "https://www.risccnetwork.org/northeast"
+    },
+    {
+      "label": "NYC Parks: Bronx River invasive plants",
+      "url": "https://www.nycgovparks.org/greening/natural-resources-group/bronx-river-wetlands/vegetation/exotic-invasive-plants"
+    },
+    {
+      "label": "Cornell IPM: Invasive ornamental plant alternatives",
+      "url": "https://cals.cornell.edu/integrated-pest-management/eco-resilience/invasive-species/invasive-ornamental-plant-alternatives"
+    }
+  ],
+  "herbarium": {
+    "label": "NYBG C. V. Starr Virtual Herbarium",
+    "url": "https://sweetgum.nybg.org/science/vh/",
+    "species_url_template": "https://sweetgum.nybg.org/science/vh/specimen-list/?SummaryData={scientific_name}"
+  }
 }

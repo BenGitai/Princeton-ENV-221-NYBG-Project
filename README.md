@@ -36,5 +36,11 @@ its source, and the site cites the source under each section.
   `guide-build-kit/content/nybg-voices.json` (for example, Michael Hagen on steaming mugwort in the Native Plant Garden).
 - **Photos:** only openly licensed photos (CC0, public domain, CC BY or CC BY-SA), each credited on the
   site. They come from Wikimedia Commons (`guide-build-kit/photos/public/credits.json`), plus one info-page
-  photo whose slide credits its Commons license. Photos with unknown rights are never published.
+  photo whose slide credits its Commons license. Species that had no photo now show an iNaturalist photo
+  under a Creative Commons license (including non-commercial CC BY-NC variants, fine for this non-commercial
+  student guide) or CC0, chosen from observations in the Garden first (`guide-build-kit/tools/fetch_inat.py`),
+  each credited to its photographer and linked to its observation. All-rights-reserved photos are never used.
+- **Cornell IPM:** the native alternatives in `guide-build-kit/content/cornell-alternatives.json`, from
+  *Invasive Ornamental Plant Alternatives* (Eshenaur & Bachman, 2015, updated 2017), credited on each page.
+- **iNaturalist:** "When to look" months, counted from research-grade observations in New York State.
 - **Map and forest-layer artwork:** made for this project (`guide-build-kit/*.svg`).

@@ -29,11 +29,53 @@
           h('span', { class: 'swap-tag ' + (kind === 'from' ? 'skip' : 'plant') }, kind === 'from' ? 'Skip' : 'Plant'));
       }
 
+      /* Why this matters at home: quotes from content/landing.json "home_why", each with its source. */
+      function whyHome() {
+        var items = S.landing().home_why || [];
+        if (!items.length) return null;
+        return h('section', { class: 'hb-why', 'aria-labelledby': 'hb-why-h' },
+          h('h2', { class: 'h2', id: 'hb-why-h' }, 'Why this matters at home'),
+          h('p', { class: 'sec-lede' }, 'Your garden is part of the story. What we plant at home can end up in the Garden’s forest.'),
+          h('ol', { class: 'hb-why-list' }, items.map(function (w, i) {
+            return h('li', { class: 'hb-why-card' },
+              h('span', { class: 'hb-why-n', 'aria-hidden': 'true' }, String(i + 1)),
+              h('span', { class: 'why-label' }, w.label),
+              h('blockquote', { class: 'hb-why-text' }, '“' + w.text + '”'),
+              w.url ? h('a', { class: 'source', href: w.url, target: '_blank', rel: 'noopener' }, 'Source: ' + w.source) : C.sourceLine(w.source));
+          })));
+      }
+
+      /* Cornell IPM alternatives for every species it covers, grouped by the invasive plant it replaces. */
+      function cornellAll() {
+        var c = S.cornellAll();
+        if (!c || !c.species) return null;
+        var seen = {}, groups = [];
+        Object.keys(c.species).forEach(function (id) {
+          var g = c.species[id];
+          if (seen[g.cornell_label]) { seen[g.cornell_label].ids.push(id); return; }
+          seen[g.cornell_label] = { label: g.cornell_label, ids: [id], items: g.alternatives };
+          groups.push(seen[g.cornell_label]);
+        });
+        return h('section', { class: 'hb-cornell', 'aria-labelledby': 'hb-cornell-h' },
+          h('h2', { class: 'h2', id: 'hb-cornell-h' }, 'More native alternatives'),
+          h('p', { class: 'sec-lede' }, 'Popular garden plants that are invasive here, and native plants that look or grow alike. Open one to see its alternatives.'),
+          h('div', { class: 'hb-cornell-list' }, groups.map(function (g) {
+            var sp = S.species(g.ids[0]);
+            return h('details', { class: 'hb-cornell-item' },
+              h('summary', null,
+                h('span', { class: 'from' }, h('span', { class: 'sr-only' }, 'Instead of '), g.label),
+                h('span', { class: 'hb-cornell-n' }, g.items.length + ' natives')),
+              NYBG.components.cornellNatives({ label: g.label, items: g.items, source: c.source, url: c.url }, false),
+              sp ? h('a', { class: 'hb-cornell-sp', href: '#/species/' + sp.id }, 'About ' + S.name(sp), NYBG.icon('arrowRight', 16)) : null);
+          })));
+      }
+
       var title = S.stage(hub.stage).name || 'Take it home';
       var root = h('div', { class: 'scr' }, h('div', { class: 'scroll' },
         h('header', { class: 'hb-head' }, h('div', { class: 'wrap hb-head-in' },
           h('div', { class: 'eyebrow' }, 'Stop ' + hub.n + ' · ' + title),
           h('h1', { class: 'hb-title' }, 'Plant natives instead'))),
+        h('div', { class: 'wrap' }, whyHome()),
         h('div', { class: 'wrap hb-grid' },
           h('div', { style: 'display: flex; flex-direction: column' },
             h('section', { class: 'hb-sec' },
@@ -63,7 +105,8 @@
                 [sw.invasive, sw.native].forEach(function (n) { var c = S.swapCredit(n); if (c && credits.indexOf(n + ': ' + c) < 0) credits.push(n + ': ' + c); });
               });
               return credits.length ? h('ul', { class: 'source credits' }, credits.map(function (c) { return h('li', null, c); })) : null;
-            })()))));
+            })())),
+        h('div', { class: 'wrap' }, cornellAll())));
       root.nybgTitle = function () { return 'Take it home'; };
       return root;
     }

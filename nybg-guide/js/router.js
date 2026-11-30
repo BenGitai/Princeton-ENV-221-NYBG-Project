@@ -7,6 +7,7 @@
      #/layers/<id>      forest layers for a tour species
      #/quest            Garden Escape Quest
      #/hub              Take it home
+     #/guide, #/guide/<section>   How to use this guide (scrolls to a section)
    When the new route belongs to the screen already shown, the screen updates in place
    (so the map keeps its zoom and the lookup list keeps its scroll). Speech always stops. */
 (function () {
@@ -37,6 +38,7 @@
       case 'layers': return { name: 'layers', nav: 'layers', params: { id: b || null } };
       case 'quest': return { name: 'quest', nav: 'quest', params: {} };
       case 'hub': return { name: 'hub', nav: 'hub', params: {} };
+      case 'guide': return { name: 'guide', nav: 'guide', params: { section: b || null } };
       default: return { name: 'home', nav: 'home', params: {} };
     }
   }

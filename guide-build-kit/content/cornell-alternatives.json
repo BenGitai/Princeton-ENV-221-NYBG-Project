@@ -1,0 +1,629 @@
+{
+ "_about": "Native alternatives from Cornell IPM, 'Invasive Ornamental Plant Alternatives' (Eshenaur & Bachman, last updated July 2017), transcribed name for name. Cornell marks ** native to New York State and * native to the United States; the site shows only those (native: 'ny' or 'us'). Entries Cornell lists without a mark (not native) are kept here with native '' and are not shown. Any alternative that NYBG's own 2026 invasive species list names is dropped by bundle_site_data.py (e.g. Japanese pagoda tree, perennial sage).",
+ "source": "Cornell IPM, “Invasive Ornamental Plant Alternatives” (2015, updated 2017)",
+ "url": "https://cals.cornell.edu/integrated-pest-management/eco-resilience/invasive-species/invasive-ornamental-plant-alternatives",
+ "species": {
+  "iris-pseudacorus": {
+   "cornell_label": "Yellow Flag Iris",
+   "alternatives": [
+    {
+     "name": "White Turtlehead",
+     "sci": "Chelone glabra",
+     "native": "ny"
+    },
+    {
+     "name": "Japanese Iris",
+     "sci": "Iris ensata",
+     "native": ""
+    },
+    {
+     "name": "Louisiana Irises",
+     "sci": "Iris spp.",
+     "native": "us"
+    },
+    {
+     "name": "Blueflag Iris",
+     "sci": "Iris versicolor",
+     "native": "ny"
+    },
+    {
+     "name": "Cardinal flower",
+     "sci": "Lobelia cardinalis",
+     "native": "ny"
+    }
+   ]
+  },
+  "ampelopsis-glandulosa": {
+   "cornell_label": "Porcelain Berry",
+   "alternatives": [
+    {
+     "name": "Dutchman’s Pipe",
+     "sci": "Aristolochia macrophylla",
+     "native": "ny"
+    },
+    {
+     "name": "Trumpet Honeysuckle",
+     "sci": "Lonicera sempervirens",
+     "native": "ny"
+    },
+    {
+     "name": "American Bittersweet",
+     "sci": "Celastrus scandens",
+     "native": "ny"
+    },
+    {
+     "name": "Trumpetcreeper",
+     "sci": "Campsis radicans",
+     "native": "ny",
+     "note": "Aggressive spreader"
+    },
+    {
+     "name": "Fox Grape",
+     "sci": "Vitis labrusca",
+     "native": "ny"
+    }
+   ]
+  },
+  "celastrus-orbiculatus": {
+   "cornell_label": "Oriental Bittersweet",
+   "alternatives": [
+    {
+     "name": "Dutchman’s Pipe",
+     "sci": "Aristolochia macrophylla",
+     "native": "ny"
+    },
+    {
+     "name": "Trumpet Honeysuckle",
+     "sci": "Lonicera sempervirens",
+     "native": "ny"
+    },
+    {
+     "name": "American Bittersweet",
+     "sci": "Celastrus scandens",
+     "native": "ny"
+    },
+    {
+     "name": "Trumpetcreeper",
+     "sci": "Campsis radicans",
+     "native": "ny",
+     "note": "Aggressive spreader"
+    },
+    {
+     "name": "Fox Grape",
+     "sci": "Vitis labrusca",
+     "native": "ny"
+    }
+   ]
+  },
+  "lonicera-japonica": {
+   "cornell_label": "Japanese Honeysuckle",
+   "alternatives": [
+    {
+     "name": "Dutchman’s Pipe",
+     "sci": "Aristolochia macrophylla",
+     "native": "ny"
+    },
+    {
+     "name": "Trumpet Honeysuckle",
+     "sci": "Lonicera sempervirens",
+     "native": "ny"
+    },
+    {
+     "name": "American Bittersweet",
+     "sci": "Celastrus scandens",
+     "native": "ny"
+    },
+    {
+     "name": "Trumpetcreeper",
+     "sci": "Campsis radicans",
+     "native": "ny",
+     "note": "Aggressive spreader"
+    },
+    {
+     "name": "Fox Grape",
+     "sci": "Vitis labrusca",
+     "native": "ny"
+    }
+   ]
+  },
+  "aralia-elata": {
+   "cornell_label": "Japanese Angelica Tree",
+   "alternatives": [
+    {
+     "name": "Pagoda Dogwood",
+     "sci": "Cornus alternifolia",
+     "native": "ny",
+     "note": "Canker disease is a problem in Eastern NY"
+    },
+    {
+     "name": "Witch Hazel",
+     "sci": "Hamamelis virginiana",
+     "native": "ny"
+    },
+    {
+     "name": "Staghorn Sumac",
+     "sci": "Rhus typhina ‘Dissecta’",
+     "native": "ny",
+     "note": "Cutleaf cultivar, will spread"
+    }
+   ]
+  },
+  "phellodendron-amurense": {
+   "cornell_label": "Amur Cork Tree",
+   "alternatives": [
+    {
+     "name": "Honeylocust",
+     "sci": "Gleditsia triacanthos var. inermis",
+     "native": "us"
+    },
+    {
+     "name": "Kentucky Coffeetree",
+     "sci": "Gymnocladus dioicus",
+     "native": "ny"
+    },
+    {
+     "name": "Japanese Pagoda Tree",
+     "sci": "Styphnolobium japonicum",
+     "native": ""
+    },
+    {
+     "name": "Hackberry",
+     "sci": "Celtis occidentalis",
+     "native": "ny"
+    }
+   ]
+  },
+  "lythrum-salicaria": {
+   "cornell_label": "Garden and Purple Loosestrifes",
+   "alternatives": [
+    {
+     "name": "Fireweed",
+     "sci": "Chamerion angustifolium",
+     "native": "ny"
+    },
+    {
+     "name": "Meadowsweet",
+     "sci": "Filipendula purpurea, F. rubra",
+     "native": "us"
+    },
+    {
+     "name": "Blazing Star",
+     "sci": "Liatris spicata",
+     "native": "us"
+    },
+    {
+     "name": "Cardinal flower",
+     "sci": "Lobelia cardinalis",
+     "native": "ny"
+    },
+    {
+     "name": "Obedient Plant",
+     "sci": "Physostegia virginiana",
+     "native": "ny"
+    },
+    {
+     "name": "Perennial Sage",
+     "sci": "Salvia nemorosa",
+     "native": ""
+    },
+    {
+     "name": "False Indigo",
+     "sci": "Baptisia spp.",
+     "native": "",
+     "note": "blue, yellow, and white varieties; many are not native"
+    }
+   ]
+  },
+  "lysimachia-vulgaris": {
+   "cornell_label": "Garden and Purple Loosestrifes",
+   "alternatives": [
+    {
+     "name": "Fireweed",
+     "sci": "Chamerion angustifolium",
+     "native": "ny"
+    },
+    {
+     "name": "Meadowsweet",
+     "sci": "Filipendula purpurea, F. rubra",
+     "native": "us"
+    },
+    {
+     "name": "Blazing Star",
+     "sci": "Liatris spicata",
+     "native": "us"
+    },
+    {
+     "name": "Cardinal flower",
+     "sci": "Lobelia cardinalis",
+     "native": "ny"
+    },
+    {
+     "name": "Obedient Plant",
+     "sci": "Physostegia virginiana",
+     "native": "ny"
+    },
+    {
+     "name": "Perennial Sage",
+     "sci": "Salvia nemorosa",
+     "native": ""
+    },
+    {
+     "name": "False Indigo",
+     "sci": "Baptisia spp.",
+     "native": "",
+     "note": "blue, yellow, and white varieties; many are not native"
+    }
+   ]
+  },
+  "berberis-thunbergii": {
+   "cornell_label": "Japanese Barberry",
+   "alternatives": [
+    {
+     "name": "Eastern Ninebark",
+     "sci": "Physocarpus opulifolius",
+     "native": "ny",
+     "note": "Purple cultivars, or ‘Dart’s Gold’ for yellow"
+    },
+    {
+     "name": "Spicebush",
+     "sci": "Lindera benzoin",
+     "native": "ny"
+    },
+    {
+     "name": "Bush Cinquefoil",
+     "sci": "Dasiphora fruticosa",
+     "native": "ny"
+    },
+    {
+     "name": "Fragrant Sumac",
+     "sci": "Rhus aromatica",
+     "native": "ny",
+     "note": "Dwarf cultivars"
+    },
+    {
+     "name": "Virginia Rose",
+     "sci": "Rosa virginiana",
+     "native": "ny"
+    },
+    {
+     "name": "Smokebush",
+     "sci": "Cotinus coggygria",
+     "native": "",
+     "note": "Purple cultivars"
+    },
+    {
+     "name": "Weigela",
+     "sci": "Weigela florida",
+     "native": ""
+    }
+   ]
+  },
+  "elaeagnus-umbellata": {
+   "cornell_label": "Autumn Olive",
+   "alternatives": [
+    {
+     "name": "Eastern Baccharis",
+     "sci": "Baccharis halimifolia",
+     "native": "ny"
+    },
+    {
+     "name": "American smoketree",
+     "sci": "Cotinus obovatus",
+     "native": "us"
+    },
+    {
+     "name": "Northern Bayberry",
+     "sci": "Morella pensylvanica",
+     "native": "ny"
+    },
+    {
+     "name": "Serviceberry",
+     "sci": "Amelanchier canadensis",
+     "native": "ny"
+    }
+   ]
+  },
+  "ligustrum-obtusifolium": {
+   "cornell_label": "Border Privet",
+   "alternatives": [
+    {
+     "name": "Holly",
+     "sci": "Ilex spp.",
+     "native": "us",
+     "note": "some species native to U.S."
+    },
+    {
+     "name": "American arborvitae",
+     "sci": "Thuja occidentalis",
+     "native": "ny",
+     "note": "deer susceptible"
+    },
+    {
+     "name": "Black chokeberry",
+     "sci": "Aronia melanocarpa",
+     "native": "ny"
+    },
+    {
+     "name": "Yew",
+     "sci": "Taxus spp.",
+     "native": "",
+     "note": "T. canadensis native to NY; check hardiness zones"
+    },
+    {
+     "name": "Boxwood",
+     "sci": "Buxus sp.",
+     "native": ""
+    }
+   ]
+  },
+  "lonicera-x-bella": {
+   "cornell_label": "Shrub Honeysuckle",
+   "alternatives": [
+    {
+     "name": "Beautyberry",
+     "sci": "Callicarpa americana",
+     "native": "us"
+    },
+    {
+     "name": "Buttonbush",
+     "sci": "Cephalanthus occidentalis",
+     "native": "ny"
+    },
+    {
+     "name": "White Meadowsweet",
+     "sci": "Spiraea alba",
+     "native": "ny"
+    },
+    {
+     "name": "Red Osier Dogwood",
+     "sci": "Cornus sericea",
+     "native": "ny"
+    },
+    {
+     "name": "Nippon or Vanhoutte Spirea",
+     "sci": "Spiraea nipponica",
+     "native": ""
+    }
+   ]
+  },
+  "lonicera-maackii": {
+   "cornell_label": "Shrub Honeysuckle",
+   "alternatives": [
+    {
+     "name": "Beautyberry",
+     "sci": "Callicarpa americana",
+     "native": "us"
+    },
+    {
+     "name": "Buttonbush",
+     "sci": "Cephalanthus occidentalis",
+     "native": "ny"
+    },
+    {
+     "name": "White Meadowsweet",
+     "sci": "Spiraea alba",
+     "native": "ny"
+    },
+    {
+     "name": "Red Osier Dogwood",
+     "sci": "Cornus sericea",
+     "native": "ny"
+    },
+    {
+     "name": "Nippon or Vanhoutte Spirea",
+     "sci": "Spiraea nipponica",
+     "native": ""
+    }
+   ]
+  },
+  "lonicera-morrowii": {
+   "cornell_label": "Shrub Honeysuckle",
+   "alternatives": [
+    {
+     "name": "Beautyberry",
+     "sci": "Callicarpa americana",
+     "native": "us"
+    },
+    {
+     "name": "Buttonbush",
+     "sci": "Cephalanthus occidentalis",
+     "native": "ny"
+    },
+    {
+     "name": "White Meadowsweet",
+     "sci": "Spiraea alba",
+     "native": "ny"
+    },
+    {
+     "name": "Red Osier Dogwood",
+     "sci": "Cornus sericea",
+     "native": "ny"
+    },
+    {
+     "name": "Nippon or Vanhoutte Spirea",
+     "sci": "Spiraea nipponica",
+     "native": ""
+    }
+   ]
+  },
+  "lonicera-tatarica": {
+   "cornell_label": "Shrub Honeysuckle",
+   "alternatives": [
+    {
+     "name": "Beautyberry",
+     "sci": "Callicarpa americana",
+     "native": "us"
+    },
+    {
+     "name": "Buttonbush",
+     "sci": "Cephalanthus occidentalis",
+     "native": "ny"
+    },
+    {
+     "name": "White Meadowsweet",
+     "sci": "Spiraea alba",
+     "native": "ny"
+    },
+    {
+     "name": "Red Osier Dogwood",
+     "sci": "Cornus sericea",
+     "native": "ny"
+    },
+    {
+     "name": "Nippon or Vanhoutte Spirea",
+     "sci": "Spiraea nipponica",
+     "native": ""
+    }
+   ]
+  },
+  "acer-platanoides": {
+   "cornell_label": "Norway Maple",
+   "alternatives": [
+    {
+     "name": "Freeman Maple",
+     "sci": "Acer x freemanii",
+     "native": "ny"
+    },
+    {
+     "name": "Sugar Maple",
+     "sci": "Acer saccharum",
+     "native": "ny"
+    },
+    {
+     "name": "Basswood",
+     "sci": "Tilia americana",
+     "native": "ny"
+    },
+    {
+     "name": "Eastern Redbud",
+     "sci": "Cercis canadensis",
+     "native": "us",
+     "note": "Purple cultivars, for red Norway maples"
+    },
+    {
+     "name": "London Planetree",
+     "sci": "Platanus x acerifolia",
+     "native": ""
+    }
+   ]
+  },
+  "clematis-terniflora": {
+   "cornell_label": "Sweet Autumn Clematis",
+   "alternatives": [
+    {
+     "name": "Groundnut",
+     "sci": "Apios americana",
+     "native": "ny"
+    },
+    {
+     "name": "Virgin’s Bower",
+     "sci": "Clematis virginiana",
+     "native": "ny"
+    },
+    {
+     "name": "Climbing Hydrangea",
+     "sci": "Hydrangea anomala subsp. petiolaris",
+     "native": ""
+    }
+   ]
+  },
+  "euonymus-alatus": {
+   "cornell_label": "Winged Euonymus or Burning Bush",
+   "alternatives": [
+    {
+     "name": "Red or Black Chokeberry",
+     "sci": "Aronia arbutifolia, Aronia melanocarpa",
+     "native": "ny"
+    },
+    {
+     "name": "Gray Dogwood",
+     "sci": "Cornus racemosa",
+     "native": "ny"
+    },
+    {
+     "name": "Fothergilla",
+     "sci": "Fothergilla gardenii, F. x intermedia, F. major",
+     "native": "us"
+    },
+    {
+     "name": "Witherod Viburnum",
+     "sci": "Viburnum nudum var. cassinoides",
+     "native": "ny"
+    },
+    {
+     "name": "Blueberry",
+     "sci": "Vaccinium corymbosum",
+     "native": "ny",
+     "note": "in sites with acid soil"
+    }
+   ]
+  },
+  "euonymus-fortunei": {
+   "cornell_label": "Wintercreeper Euonymus",
+   "alternatives": [
+    {
+     "name": "Bearberry",
+     "sci": "Arctostaphylos uva-ursi",
+     "native": "ny"
+    },
+    {
+     "name": "Sweetfern",
+     "sci": "Comptonia peregrina",
+     "native": "ny"
+    },
+    {
+     "name": "Allegheny Spurge",
+     "sci": "Pachysandra procumbens",
+     "native": "ny"
+    },
+    {
+     "name": "Wild Blue Phlox",
+     "sci": "Phlox divaricata",
+     "native": "ny",
+     "note": "does not tolerate dry sites"
+    },
+    {
+     "name": "Moss Phlox",
+     "sci": "Phlox subulata",
+     "native": "ny"
+    },
+    {
+     "name": "Bearberry Cotoneaster",
+     "sci": "Cotoneaster dammeri",
+     "native": ""
+    }
+   ]
+  },
+  "miscanthus-sinensis": {
+   "cornell_label": "Chinese Silver Grass or Maiden Grass",
+   "alternatives": [
+    {
+     "name": "Big Bluestem",
+     "sci": "Andropogon gerardii",
+     "native": "ny"
+    },
+    {
+     "name": "Bottlebrush grass",
+     "sci": "Elymus hystrix",
+     "native": "ny"
+    },
+    {
+     "name": "Switch Grass",
+     "sci": "Panicum virgatum",
+     "native": "ny",
+     "note": "& cultivars"
+    },
+    {
+     "name": "Indian grass",
+     "sci": "Sorghastrum nutans",
+     "native": "ny"
+    },
+    {
+     "name": "Feather Reed Grass",
+     "sci": "Calamagrostis x acutiflora",
+     "native": ""
+    }
+   ]
+  }
+ }
+}
