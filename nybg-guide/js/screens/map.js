@@ -83,7 +83,7 @@
             photo ? h('img', { class: 'sheet-photo', src: photo.src, alt: S.stopName(s) })
               : h('div', { class: 'sheet-num', style: { background: tint }, 'aria-hidden': 'true' }, String(n)),
             h('div', { class: 'sheet-meta' },
-              h('div', { class: 'kicker', style: { color: s.species ? 'var(--invader)' : 'var(--moss)' } }, 'Stop ' + n + ' · ' + S.stage(s.stage).name),
+              h('div', { class: 'kicker', style: { color: s.species ? 'var(--invader-ink)' : 'var(--moss)' } }, 'Stop ' + n + ' · ' + S.stage(s.stage).name),
               h('h2', { class: 'sheet-name' }, S.stopName(s)),
               h('div', { class: 'sheet-place' }, s.place)),
             h('button', { type: 'button', class: 'sheet-close', 'aria-label': 'Close preview', onClick: function () { sheet.close(true); } }, NYBG.icon('close', 20))),
@@ -125,7 +125,7 @@
         lastCur = n;
         count.textContent = 'Stop ' + n + ' of ' + total;
         stageName.textContent = S.stage(s.stage).name;
-        stageName.style.color = s.species ? 'var(--invader)' : 'var(--moss)';
+        stageName.style.color = s.species ? 'var(--invader-ink)' : 'var(--moss)';
         paneStop.querySelector('.backbtn-map').setAttribute('href', '#/map/' + n);
         var p = S.stop(wrap(n - 1)), q = S.stop(wrap(n + 1));
         prev.setAttribute('href', '#/stop/' + p.n);

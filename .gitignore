@@ -10,6 +10,10 @@
 !/guide-build-kit/
 !/claude-code-handoff/
 
+# NYBG's brand guide is for the project team only: never commit it (the /* rule above already excludes it)
+NYBG Brand Guidelines*.pdf
+/*Brand*Guidelines*
+
 # never commit these, even inside the allowed folders
 *.zip
 __pycache__/
