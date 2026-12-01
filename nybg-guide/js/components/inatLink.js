@@ -44,6 +44,20 @@
     return el;
   };
 
+  /* observe: "Observe on iNaturalist" for map previews and stop pages: this species' sightings in the Garden,
+     and iNaturalist's form to add a sighting (both open in a new tab). */
+  NYBG.components.observe = function (sp, compact) {
+    var i = S.inat(sp);
+    var nt = function () { return h('span', { class: 'sr-only' }, ' (opens in a new tab)'); };
+    return h('div', { class: 'observe' + (compact ? ' is-compact' : '') },
+      compact ? null : h('span', { class: 'observe-k' }, 'Observe on iNaturalist'),
+      h('div', { class: 'observe-btns' },
+        h('a', { class: 'observe-see', href: i.url, target: '_blank', rel: 'noopener' },
+          NYBG.icon('target', 18), compact ? 'See sightings' : 'See sightings in the Garden', nt()),
+        h('a', { class: 'observe-add', href: 'https://www.inaturalist.org/observations/upload', target: '_blank', rel: 'noopener' },
+          NYBG.icon('camera', 18), 'Add your sighting', nt())));
+  };
+
   /* herbLink: NYBG's own C. V. Starr Virtual Herbarium, its pressed specimens of this species. */
   NYBG.components.herbLink = function (sp) {
     var url = S.herbarium(sp);

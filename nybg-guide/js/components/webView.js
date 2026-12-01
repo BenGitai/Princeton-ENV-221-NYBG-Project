@@ -67,9 +67,9 @@
     var prefix = 'w' + (++uid) + '-';
     var buttons = web.nodes.map(function (n, i) {
       var b = h('button', { type: 'button', class: 'node', style: { left: n.x + 'px', top: n.y + 'px', '--c': color(n.group) },
-          'aria-label': n.name + ': ' + (n.step || '') + (links[n.id] && links[n.id].linksOut ? ' (links to other pages)' : '') },
+          'aria-label': n.name + ': ' + (n.step || '') + (!opts.noLinks && links[n.id] && links[n.id].linksOut ? ' (links to other pages)' : '') },
         h('span', { class: 'ring' }, s('svg', { class: 'ic', width: 26, height: 26, viewBox: '0 0 24 24', 'aria-hidden': 'true' }, s('path', { d: ICONS[n.group] || ICONS.plant }))),
-        links[n.id] && links[n.id].linksOut ? h('span', { class: 'link', 'aria-hidden': 'true' }, NYBG.icon('external', 11, { style: 'stroke-width: 3' })) : null,
+        !opts.noLinks && links[n.id] && links[n.id].linksOut ? h('span', { class: 'link', 'aria-hidden': 'true' }, NYBG.icon('external', 11, { style: 'stroke-width: 3' })) : null,
         h('span', { class: 'lbl' }, n.short || n.name));
       b.addEventListener('click', function () { opts.onPick(i); });
       return b;

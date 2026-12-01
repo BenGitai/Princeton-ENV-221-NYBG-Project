@@ -21,7 +21,7 @@
 .topnav :focus-visible { outline-color: var(--moss-light); }
 
 .tabbar {
-  display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));
+  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
   border-top: 1px solid var(--rule); background: var(--paper-3); padding: 6px 4px 10px;
   padding-bottom: max(10px, env(safe-area-inset-bottom));
 }

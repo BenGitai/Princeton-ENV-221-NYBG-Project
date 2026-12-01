@@ -3,10 +3,10 @@ window.NYBG = window.NYBG || {};
 NYBG.config = NYBG.config || {};
 NYBG.config.home = {
   tiles: [
-    { href: '#/map', title: 'Garden map', sub: 'The walk, stop by stop', color: '--moss', icon: 'map' },
-    { href: '#/layers', title: 'Forest layers', sub: 'Who each invader harms, from canopy trees to soil', color: '--moss', icon: 'layers' },
-    { href: '#/quest', title: 'Escape Quest', sub: 'Your scavenger-hunt log', color: '--invader', icon: 'quest' },
-    { href: '#/hub', title: 'Plant at home', sub: 'Native plants to grow instead', color: '--moss', icon: 'house' }
+    { href: '#/map', title: 'Map & stops', sub: 'The walk, stop by stop', color: '--ink', icon: 'map', tone: 'forget-me-not' },
+    { href: '#/lookup', title: 'Species lookup', sub: 'Every species on NYBG’s list', color: '--ink', icon: 'search', tone: 'peony' },
+    { href: '#/hub', title: 'Plant at home', sub: 'Native plants to grow instead', color: '--ink', icon: 'house', tone: 'helleborus' },
+    { href: '#/guide', title: 'How to use', sub: 'What each page shows', color: '--ink', icon: 'help', tone: 'tulip-poplar' }
   ],
   /* Walk time: not measured yet, so it stays a visible placeholder. */
   walkTime: '[~75 min]'

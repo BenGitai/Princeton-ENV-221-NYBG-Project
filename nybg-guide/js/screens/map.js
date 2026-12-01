@@ -52,7 +52,7 @@
         else NYBG.router.go('#/quest');
       });
       var hud = h('div', { class: 'hunt-hud' },
-        h('a', { class: 'hunt-score', href: '#/quest', 'aria-label': 'Open the Quest' }, NYBG.icon('flag', 16), huntN, huntBar),
+        h('a', { class: 'hunt-score', href: '#/quest', 'aria-label': 'Open my finds' }, NYBG.icon('flag', 16), huntN, huntBar),
         nextBtn);
       function paintHud() {
         var total = S.speciesStops().length, n = S.foundCount();
@@ -89,6 +89,7 @@
             h('button', { type: 'button', class: 'sheet-close', 'aria-label': 'Close preview', onClick: function () { sheet.close(true); } }, NYBG.icon('close', 20))),
           teaser ? h('p', { class: 'sheet-teaser' }, teaser) : null,
           s.species ? foundBtn(n) : null,
+          sp ? C.observe(sp, true) : null,
           h('div', { class: 'sheet-actions' },
             h('a', { class: 'sqbtn navbtn', href: '#/map/' + wrap(n - 1), 'aria-label': 'Previous stop' }, NYBG.icon('chevLeft', 20)),
             h('a', { class: 'sheet-open', href: '#/stop/' + n }, 'Open stop ' + n),

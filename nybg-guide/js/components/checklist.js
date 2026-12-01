@@ -41,7 +41,7 @@
       })));
       if (stop) {
         match = h('a', { class: 'match-btn', href: '#/quest', hidden: true,
-          onClick: function () { NYBG.state.setFound(stop.n, true); } }, 'It’s a match! Add to my Quest');
+          onClick: function () { NYBG.state.setFound(stop.n, true); } }, 'It’s a match! Add to my finds');
         body.push(match);
       }
       body.push(C.sourceLine(list.source));

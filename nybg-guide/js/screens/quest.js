@@ -40,8 +40,8 @@
 
       var root = h('div', { class: 'scr' }, h('div', { class: 'scroll' },
         h('header', { class: 'q-head' }, h('div', { class: 'wrap q-head-in' },
-          h('div', { class: 'eyebrow' }, 'Community science'),
-          h('h1', { class: 'q-title' }, 'Garden Escape Quest'),
+          h('div', { class: 'eyebrow' }, 'Garden Escape Quest · Community science'),
+          h('h1', { class: 'q-title' }, 'My finds'),
           h('p', { class: 'q-lede' }, 'Find all ' + stops.length + ' invaders on the tour.'),
           h('div', { class: 'q-progress' }, h('div', { class: 'q-bar', 'aria-hidden': 'true' }, bar), countEl))),
         h('div', { class: 'wrap q-grid' },
@@ -60,7 +60,7 @@
               h('span', { class: 'q-impact-n' }, '[###] sightings'),
               h('span', { class: 'q-impact-s' }, 'by Garden visitors [Live count not connected yet]'))))));
       refresh();
-      root.nybgTitle = function () { return 'Garden Escape Quest'; };
+      root.nybgTitle = function () { return 'My finds'; };
       return root;
     }
   };

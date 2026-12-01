@@ -44,8 +44,7 @@
           h('li', null, NYBG.icon('hub', 20), h('span', null, h('b', null, 'Plant natives'), ' at home instead'))),
         h('div', { class: 'intro-acts' },
           startBtn,
-          h('button', { type: 'button', class: 'intro-guide', onClick: function () { close('#/guide'); } }, 'How to use this guide')),
-        intro.credit ? h('p', { class: 'intro-credit' }, intro.credit) : null));
+          h('button', { type: 'button', class: 'intro-guide', onClick: function () { close('#/guide'); } }, 'How to use this guide'))));
     startBtn.addEventListener('click', function () { close(); });
     dlg.nybgReturn = document.activeElement;
     openEl = dlg;

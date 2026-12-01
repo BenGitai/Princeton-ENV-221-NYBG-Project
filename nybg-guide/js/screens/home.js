@@ -110,11 +110,18 @@
         })) : null);
   }
 
-  function why() {
+  /* Section heading with a small numbered eyebrow (Martian Mono), as in the brand guide's web layouts. */
+  function secHead(num, id, title, right) {
+    return h('div', { class: 'sec-head' },
+      h('span', { class: 'sec-num', 'aria-hidden': 'true' }, num),
+      h('div', { class: 'head-row' }, h('h2', { class: 'h2', id: id }, title), right || null));
+  }
+
+  function why(openExample) {
     var L = S.landing(), items = L.why || [];
     if (!items.length) return null;
-    return h('section', { class: 'pad why', 'aria-labelledby': 'why-h' },
-      h('div', { class: 'head-row' }, h('h2', { class: 'h2', id: 'why-h' }, 'Why it matters')),
+    return h('section', { class: 'why', 'aria-labelledby': 'why-h' }, h('div', { class: 'wrap pad why-in' },
+      secHead('02', 'why-h', 'Why it matters'),
       h('p', { class: 'sec-lede' }, 'Invasive plants escape gardens and crowd out the native forest. The story in four steps, in NYBG’s own words:'),
       h('ol', { class: 'why-list' }, items.map(function (w, i) {
         return h('li', { class: 'why-card' },
@@ -126,12 +133,14 @@
           w.url ? h('a', { class: 'source', href: w.url, target: '_blank', rel: 'noopener' }, 'Source: ' + w.source, h('span', { class: 'sr-only' }, ' (opens in a new tab)'))
             : C.sourceLine(w.source));
       })),
+      C.webExample(openExample),
       L.more ? h('a', { class: 'why-more', href: L.more.url, target: '_blank', rel: 'noopener' },
-        L.more.label, NYBG.icon('external', 16), h('span', { class: 'sr-only' }, ' (opens in a new tab)')) : null);
+        L.more.label, NYBG.icon('external', 16), h('span', { class: 'sr-only' }, ' (opens in a new tab)')) : null));
   }
 
   NYBG.screens.home = {
-    render: function () {
+    render: function (params) {
+      params = params || {};
       var cfg = NYBG.config.home;
       var hunt = S.hunt(), total = hunt.length;
       var pr = ring();
@@ -153,29 +162,38 @@
 
       var liveMap = C.mapView.create({ zoom: false, credit: false, onPick: function (n) { NYBG.router.go('#/map/' + n); } });
 
+      /* Hero photo dots: the invaders on the walk, as round "punch card" photos. */
+      var dots = h('div', { class: 'hero-dots', 'aria-hidden': 'true' }, hunt.filter(function (i) { return i.photo; }).slice(0, 8).map(function (i, k) {
+        return h('span', { class: 'hero-dot d' + k }, h('img', { src: i.photo.src, alt: '' }), h('span', { class: 'hero-dot-n' }, String(i.stop.n)));
+      }));
+
+      var whySec = why(!!params.example);
       var root = h('div', { class: 'scr' }, h('div', { class: 'scroll' },
         h('header', { class: 'home-hero' },
           h('div', { class: 'wrap home-hero-in' },
             h('div', { class: 'home-hero-text' },
+              h('span', { class: 'eyebrow' }, 'New York Botanical Garden · Invasive species guide'),
               h('h1', { class: 'home-title' }, 'Garden Escapes'),
-              h('p', { class: 'home-lede' }, 'Find ' + total + ' invasive species in the New York Botanical Garden, from NYBG’s highest-risk invaders to the ones still grown in its collections, and learn what to plant instead.')),
-            h('div', { class: 'home-ctas' },
-              h('a', { class: 'ghost', href: '#/guide' }, NYBG.icon('help', 18), 'How to use this guide'),
-              h('button', { type: 'button', class: 'ghost', onClick: function () { C.intro.open(); } }, 'Why this guide?')))),
+              h('p', { class: 'home-lede' }, 'Find ' + total + ' invasive species in the New York Botanical Garden, from NYBG’s highest-risk invaders to the ones still grown in its collections, and learn what to plant instead.'),
+              h('div', { class: 'home-ctas' },
+                h('a', { class: 'cta', href: '#/map' }, 'Start the hunt', NYBG.icon('arrowRight', 18)),
+                h('a', { class: 'ghost', href: '#/guide' }, NYBG.icon('help', 18), 'How to use this guide'),
+                h('button', { type: 'button', class: 'ghost', onClick: function () { C.intro.open(); } }, 'Why this guide?'))),
+            dots)),
         h('div', { class: 'wrap' },
-          /* The map comes first: the walk, its pins, and how to play, side by side when wide. */
-          h('section', { class: 'pad home-map', 'aria-labelledby': 'hunt-h' },
+          /* 01 The map comes first: the walk, its pins, and how to play, side by side when wide. */
+          h('section', { class: 'pad home-map', 'aria-labelledby': 'map-h' },
+            secHead('01', 'map-h', 'The map', h('a', { class: 'head-link', href: '#/map' }, 'Open the full map', NYBG.icon('arrowRight', 16))),
             h('div', { class: 'home-map-grid' },
               h('div', { class: 'home-map-col' },
                 h('div', { class: 'hunt-map', style: { 'aspect-ratio': String(S.mapRatio()) } },
-                  liveMap.el,
-                  h('a', { class: 'hunt-map-open', href: '#/map' }, NYBG.icon('map', 18), 'Open the full map')),
+                  liveMap.el),
                 h('div', { class: 'hunt-credit' }, C.mapView.credit())),
               h('aside', { class: 'home-play' },
-                h('div', { class: 'hunt-head' },
+                h('div', { class: 'home-play-top' },
                   pr.el,
                   h('div', { class: 'hunt-head-text' },
-                    h('h2', { class: 'h2', id: 'hunt-h' }, 'The hunt'),
+                    h('h3', { class: 'play-title', id: 'hunt-h' }, 'The hunt'),
                     huntMsg)),
                 h('ol', { class: 'play-steps' },
                   h('li', null, h('b', null, 'Tap a pink pin'), ' on the map to see which invader hides there.'),
@@ -183,28 +201,31 @@
                   h('li', null, h('b', null, 'Mark it found'), ' and see how many are left.')),
                 h('div', { class: 'home-play-acts' }, startBtn,
                   h('a', { class: 'ghost on-light', href: '#/quest' }, 'My finds')),
-                h('span', { class: 'head-hint' }, S.stops().length + ' stops · ' + cfg.walkTime)))),
-          /* Species info below the map. */
+                h('span', { class: 'head-hint' }, S.stops().length + ' stops · ' + cfg.walkTime))))),
+        /* 02 Why it matters (full-width color band), with the garlic mustard example. */
+        whySec,
+        h('div', { class: 'wrap' },
+          /* 03 The invaders on the walk. */
           h('section', { class: 'pad hunt', 'aria-labelledby': 'inv-h' },
-            h('div', { class: 'head-row' },
-              h('h2', { class: 'h2', id: 'inv-h' }, 'Meet the invaders'),
+            secHead('03', 'inv-h', 'Meet the invaders',
               h('a', { class: 'head-link', href: '#/lookup' }, 'All ' + S.count() + ' species', NYBG.icon('arrowRight', 16))),
             h('p', { class: 'sec-lede' }, huntLede()),
             h('ul', { class: 'wanted-list', 'aria-label': 'Invaders to find' }, cards.concat(extras).map(function (c) { return h('li', null, c); }))),
-          why(),
-          h('nav', { class: 'pad tiles', 'aria-label': 'Explore' }, cfg.tiles.map(C.card.tile)),
-          h('a', { class: 'pad guide-banner', href: '#/guide' },
-            h('span', { class: 'guide-banner-ic', 'aria-hidden': 'true' }, NYBG.icon('help', 26)),
-            h('span', { class: 'guide-banner-text' },
-              h('span', { class: 'guide-banner-title' }, 'New here? How to use this guide'),
-              h('span', { class: 'guide-banner-sub' }, 'What each page shows, what the symbols mean, and where to start.')),
-            NYBG.icon('arrowRight', 22)),
+          /* 04 Explore */
+          h('section', { class: 'pad explore', 'aria-labelledby': 'exp-h' },
+            secHead('04', 'exp-h', 'Explore'),
+            h('nav', { class: 'tiles', 'aria-label': 'Explore' }, cfg.tiles.map(C.card.tile))),
           h('section', { class: 'pad lower' }, monthCard(), setting()))));
 
       paint();
       function onFound() { paint(); }
       window.addEventListener('nybg:found', onFound);
-      root.nybgDestroy = function () { window.removeEventListener('nybg:found', onFound); };
+      root.nybgDestroy = function () {
+        window.removeEventListener('nybg:found', onFound);
+        var ex = root.querySelector('.example'); if (ex && ex.nybgDestroy) ex.nybgDestroy();
+      };
+      /* #/layers (old links) lands here with the example open: scroll to it. */
+      if (params.example) setTimeout(function () { var ex = root.querySelector('.example'); if (ex) ex.scrollIntoView({ block: 'start' }); }, 50);
       root.nybgTitle = function () { return ''; };
       return root;
     }

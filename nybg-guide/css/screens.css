@@ -751,3 +751,163 @@ a:hover { color: var(--moss); }
 .living-list { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 3px; font-size: 15px; font-weight: 700; color: var(--moss-dark); }
 .living-note { font-size: 14px; color: var(--ink-soft); }
 .living-link { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; font-weight: 800; font-size: 15px; }
+
+/* =================== Visual refresh (December 2026), within the NYBG brand =================== */
+/* Only the brand palette, its three typefaces, square enclosures and thin black rules. */
+
+/* Hero: Helleborus block, larger headline, the invaders as round "punch card" photos */
+.home-hero { position: relative; overflow: hidden; }
+.home-hero-in { padding: 26px 20px 24px; display: flex; flex-direction: column; gap: 18px; }
+.home-hero-text { gap: 14px; }
+.home-hero .eyebrow { display: block; }
+.home-hero .home-title { font-size: 46px; line-height: 1.02; }
+.home-lede { font-size: 18px; line-height: 1.45; max-width: 560px; }
+.home-ctas { gap: 8px; margin-top: 4px; }
+.home-ctas .cta, .home-ctas .ghost { min-height: 44px; font-size: 16px; padding: 0 16px; gap: 8px; }
+.home-hero .ghost { background: var(--paper); }
+.home-hero .ghost:hover { background: var(--white); box-shadow: 3px 3px 0 var(--ink); }
+.home-hero .cta:hover { box-shadow: 3px 3px 0 var(--sugar-pine); }
+.hero-dots { display: flex; gap: 0; padding-left: 10px; }
+.hero-dot { position: relative; flex: none; width: 58px; height: 58px; margin-left: -10px; border-radius: 50%; border: 2px solid var(--ink); background: var(--paper); }
+.hero-dot img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; }
+.hero-dot-n { position: absolute; right: -4px; bottom: -4px; width: 22px; height: 22px; border-radius: 50%; background: var(--invader); color: var(--on-invader); border: 1.5px solid var(--ink); font: 400 11px/19px var(--font-mono); text-align: center; }
+.hero-dot:nth-child(n+6) { display: none; }
+
+/* Section heads: a small numbered eyebrow over a big headline, with a black rule */
+.sec-head { display: flex; flex-direction: column; gap: 2px; padding-top: 6px; border-top: 1px solid var(--ink); }
+.sec-num { font: 400 12px var(--font-mono); color: var(--ink-soft); padding-top: 10px; }
+.sec-head .h2 { font-family: var(--font-display); font-size: 30px; line-height: 1.05; }
+.sec-head .head-row { align-items: center; flex-wrap: wrap; }
+.home-map { padding-top: 28px; display: flex; flex-direction: column; gap: 14px; }
+.head-link { font-family: var(--font-body); font-weight: 500; }
+
+/* The hunt panel: a Forget-me-not block on top */
+.home-play { padding: 0; gap: 0; background: var(--paper); border: 1px solid var(--ink); }
+.home-play-top { display: flex; align-items: center; gap: 14px; padding: 16px; background: var(--forget-me-not); border-bottom: 1px solid var(--ink); }
+.play-title { font-family: var(--font-display); font-size: 26px; line-height: 1.05; }
+.home-play .hunt-msg { color: var(--invader-ink); }
+.home-play .ring-bg { stroke: rgba(0, 0, 0, .12); }
+.home-play .ring-arc { stroke: var(--ink); }
+.play-steps { padding: 16px; gap: 10px; }
+.play-steps li::before { background: var(--invader); color: var(--on-invader); border: 1px solid var(--ink); font-family: var(--font-mono); font-weight: 400; line-height: 24px; }
+.home-play-acts { padding: 0 16px 12px; }
+.home-play .head-hint { padding: 0 16px 16px; font-family: var(--font-mono); font-size: 12px; }
+
+/* Why it matters: a full-width Tulip Poplar band; each quote card its own palette color */
+.why { margin-top: 36px; padding: 0 0 32px; background: var(--tulip-poplar); border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+.why-in { display: flex; flex-direction: column; gap: 14px; padding-top: 4px; }
+.why .sec-head { border-top: 0; }
+.why-list { gap: 12px; }
+.why-card { background: var(--paper); border: 1px solid var(--ink); padding: 18px; gap: 8px; }
+.why-card:nth-child(1) { background: var(--helleborus); }
+.why-card:nth-child(2) { background: var(--peony); }
+.why-card:nth-child(3) { background: var(--forget-me-not); }
+.why-card:nth-child(4) { background: var(--paper); }
+.why-ic { background: var(--paper); color: var(--ink); border: 1px solid var(--ink); }
+.why-card:nth-child(2) .why-ic { background: var(--invader); color: var(--on-invader); }
+.why-step { color: var(--ink); font-family: var(--font-display); }
+.why-label, .why-card:nth-child(2) .why-label { color: var(--ink); }
+.why-text { font-family: var(--font-body); font-size: 19px; line-height: 1.35; font-weight: 400; }
+.why-more { color: var(--ink); }
+
+/* "See an example: Garlic mustard" drop-down */
+.example { background: var(--paper); border: 1px solid var(--ink); }
+.example summary { list-style: none; display: flex; align-items: center; gap: 14px; padding: 12px 14px; cursor: pointer; min-height: 72px; }
+.example summary::-webkit-details-marker { display: none; }
+.example summary:hover { background: var(--helleborus); }
+.example[open] summary { border-bottom: 1px solid var(--ink); background: var(--helleborus); }
+.ex-sum-pic { flex: none; width: 52px; height: 52px; border-radius: 50%; overflow: hidden; border: 1.5px solid var(--ink); background: var(--paper-2); }
+.ex-sum-pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ex-sum-text { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.ex-sum-k { font: 400 12px var(--font-mono); text-transform: uppercase; color: var(--ink-soft); }
+.ex-sum-t { font-weight: 600; font-size: 19px; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.ex-sum-chev { flex: none; display: flex; transition: transform .2s; }
+.example[open] .ex-sum-chev { transform: rotate(180deg); }
+.ex-body { padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+.ex-lede { font-size: 16px; line-height: 1.45; color: var(--ink-2); max-width: 720px; }
+.ex-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; list-style: none; margin: 0; padding: 0; }
+.ex-legend li { display: inline-flex; align-items: center; gap: 6px; }
+.ex-cols { display: flex; flex-direction: column; gap: 14px; }
+.ex-web { min-width: 0; display: flex; justify-content: center; }
+.ex-stage { position: relative; overflow: hidden; border: 1px solid var(--ink); }
+.ex-stage .web { position: absolute; left: 0; top: 0; }
+.ex-side { display: flex; flex-direction: column; gap: 12px; }
+.ex-card { display: flex; flex-direction: column; gap: 8px; padding: 16px; background: var(--paper-2); border: 1px solid var(--ink); min-height: 150px; }
+.ex-step { font: 400 12px var(--font-mono); text-transform: uppercase; color: var(--invader-ink); }
+.ex-name { font-family: var(--font-display); font-size: 26px; line-height: 1.05; }
+.ex-quote { font-size: 18px; line-height: 1.4; }
+.ex-link { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; font-weight: 500; }
+@media (prefers-reduced-motion: reduce) { .ex-sum-chev { transition: none; } }
+
+/* Invader cards: photo edge to edge, offset black shadow on hover */
+.hunt { padding-top: 32px; }
+.wanted { padding: 0 0 12px; gap: 3px; transition: transform .15s, box-shadow .15s; }
+.wanted:hover { background: var(--paper); transform: translate(-2px, -2px); box-shadow: 0 0 0 1px var(--ink), 5px 5px 0 var(--ink); }
+.wanted-pic { margin-bottom: 8px; border-bottom: 1px solid var(--ink); }
+.wanted-name, .wanted-place { padding: 0 10px; }
+.wanted-name { font-size: 18px; font-weight: 600; }
+.wanted .stop-tag { margin: 6px 10px 0; }
+.wanted-num { left: 8px; top: 8px; color: var(--on-invader); border: 1.5px solid var(--ink); font-family: var(--font-mono); font-weight: 400; }
+@media (prefers-reduced-motion: reduce) { .wanted { transition: none; } .wanted:hover { transform: none; } }
+
+/* Explore tiles: solid palette blocks */
+.explore { padding-top: 32px; display: flex; flex-direction: column; gap: 14px; }
+.explore .tiles { padding: 0; }
+.tile { border: 1px solid var(--ink); min-height: 120px; padding: 16px; gap: 8px; transition: transform .15s, box-shadow .15s; }
+.tile .ic { width: 30px; height: 30px; }
+.tile-title { font-weight: 600; font-size: 19px; }
+.tile-sub { color: var(--ink-2); }
+.tile.tone-forget-me-not { background: var(--forget-me-not); }
+.tile.tone-peony { background: var(--peony); }
+.tile.tone-helleborus { background: var(--helleborus); }
+.tile.tone-tulip-poplar { background: var(--tulip-poplar); }
+.tile:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--ink); }
+.tile.tone-forget-me-not:hover { background: var(--forget-me-not); }
+.tile.tone-peony:hover { background: var(--peony); }
+.tile.tone-helleborus:hover { background: var(--helleborus); }
+.tile.tone-tulip-poplar:hover { background: var(--tulip-poplar); }
+@media (prefers-reduced-motion: reduce) { .tile { transition: none; } .tile:hover { transform: none; } }
+.lower { padding-top: 24px; padding-bottom: 32px; }
+.month { background: var(--paper); border: 1px solid var(--ink); }
+.setting { border: 1px solid var(--ink); }
+
+/* Observe on iNaturalist (stop pages and map previews) */
+.observe { display: flex; flex-direction: column; gap: 6px; }
+.observe-k { font: 400 12px var(--font-mono); text-transform: uppercase; color: var(--ink-soft); }
+.observe-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.observe-see, .observe-add {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border: 1px solid var(--ink);
+  font: 500 15px var(--font-body); text-decoration: none; color: var(--ink);
+}
+.observe-see { background: var(--forget-me-not); }
+.observe-add { background: var(--paper); }
+.observe-see:hover, .observe-add:hover { color: var(--ink); box-shadow: 3px 3px 0 var(--ink); }
+.observe.is-compact { margin-top: 2px; }
+.observe.is-compact .observe-see, .observe.is-compact .observe-add { min-height: 40px; font-size: 14px; padding: 0 10px; flex: 1; justify-content: center; }
+
+@container (min-width: 900px) {
+  .home-hero-in { flex-direction: row; align-items: center; justify-content: space-between; gap: 40px; padding: 44px 40px 40px; }
+  .home-hero .home-title { font-size: 76px; }
+  .home-lede { font-size: 21px; }
+  .hero-dots { display: grid; grid-template-columns: repeat(4, 104px); gap: 14px; padding: 0; }
+  .hero-dot { width: 104px; height: 104px; margin: 0; }
+  .hero-dot:nth-child(n+6) { display: block; }
+  .hero-dot:nth-child(5) { grid-column: 1 / 2; }
+  .hero-dot-n { width: 30px; height: 30px; font-size: 13px; line-height: 27px; right: -2px; bottom: -2px; }
+  .sec-head .h2 { font-size: 40px; }
+  .home-map { padding-top: 40px; }
+  .why { margin-top: 48px; padding-bottom: 44px; }
+  .why-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .ex-body { padding: 24px; }
+  .ex-cols { flex-direction: row; align-items: flex-start; gap: 28px; }
+  .ex-web { flex: none; width: 390px; }
+  .ex-side { flex: 1; position: sticky; top: 0; }
+  .hunt, .explore { padding-top: 44px; }
+  .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+/* phones: the two secondary hero buttons share a row */
+@container (max-width: 899px) {
+  .home-ctas .cta { flex: 1 1 100%; justify-content: center; }
+  .home-ctas .ghost { flex: 1 1 0; justify-content: center; padding: 0 10px; font-size: 15px; white-space: nowrap; }
+}
+@container (max-width: 380px) { .home-ctas .ghost .ic { display: none; } }

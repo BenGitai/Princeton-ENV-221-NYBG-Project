@@ -77,6 +77,11 @@
       }
     },
     {
+      id: 'observe', slot: 'head',
+      when: function () { return true; },
+      render: function (sp) { return C.observe(sp); }
+    },
+    {
       id: 'read-aloud', slot: 'head',
       when: function () { return true; },
       render: function () { return C.readAloud(); }
@@ -180,19 +185,6 @@
           h('h3', { class: 'h3', 'data-read': '' }, 'Plant these instead'),
           // To add them: the info-page slide (content/info-pages/*.pptx), then rerun build_data.py.
           C.placeholder('No native alternatives in our sources yet.'));
-      }
-    },
-    {
-      id: 'layers', slot: 'side',
-      when: function (sp) { return !!S.web(sp.id); },
-      render: function (sp) {
-        return h('a', { class: 'layers-card', href: '#/layers/' + sp.id },
-          C.webView.thumb(S.web(sp.id)),
-          h('span', { class: 'layers-card-text' },
-            h('span', { class: 'layers-card-kicker' }, 'Explore the ripple effects'),
-            h('span', { class: 'layers-card-title' }, S.name(sp) + ': forest layers'),
-            h('span', { class: 'layers-card-sub' }, 'A diagram of who this invader harms and helps, from canopy trees down to soil fungi. Tap any species in it to read how they are linked.')),
-          NYBG.icon('arrowRight', 20, { style: 'flex: none; color: var(--moss-light)' }));
       }
     },
     {
