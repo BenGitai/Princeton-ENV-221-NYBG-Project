@@ -36,7 +36,7 @@
     });
     return h('div', { class: 'setting' },
       h('div', { class: 'setting-text' },
-        h('label', { for: 'autoplay' }, 'Read each stop aloud when I arrive'),
+        h('label', { for: 'autoplay' }, NYBG.icon('volume', 18), 'Read each stop aloud when I arrive'),
         h('span', { class: 'setting-sub', id: 'autoplay-sub' }, NYBG.speech && NYBG.speech.supported
           ? '' : 'Read-aloud is not supported in this browser')),
       sw);
@@ -178,7 +178,8 @@
               h('div', { class: 'home-ctas' },
                 h('a', { class: 'cta', href: '#/map' }, 'Start the hunt', NYBG.icon('arrowRight', 18)),
                 h('a', { class: 'ghost', href: '#/guide' }, NYBG.icon('help', 18), 'How to use this guide'),
-                h('button', { type: 'button', class: 'ghost', onClick: function () { C.intro.open(); } }, 'Why this guide?'))),
+                h('button', { type: 'button', class: 'ghost', onClick: function () { C.intro.open(); } }, 'Why this guide?')),
+              setting()),
             dots)),
         h('div', { class: 'wrap' },
           /* 01 The map comes first: the walk, its pins, and how to play, side by side when wide. */
@@ -215,7 +216,7 @@
           h('section', { class: 'pad explore', 'aria-labelledby': 'exp-h' },
             secHead('04', 'exp-h', 'Explore'),
             h('nav', { class: 'tiles', 'aria-label': 'Explore' }, cfg.tiles.map(C.card.tile))),
-          h('section', { class: 'pad lower' }, monthCard(), setting()))));
+          h('section', { class: 'pad lower' }, monthCard()))));
 
       paint();
       function onFound() { paint(); }

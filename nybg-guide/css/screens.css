@@ -911,3 +911,11 @@ a:hover { color: var(--moss); }
   .home-ctas .ghost { flex: 1 1 0; justify-content: center; padding: 0 10px; font-size: 15px; white-space: nowrap; }
 }
 @container (max-width: 380px) { .home-ctas .ghost .ic { display: none; } }
+
+/* Audio toggle, in the Home hero (off by default) */
+.home-hero .setting { align-self: flex-start; max-width: 100%; gap: 14px; padding: 8px 10px 8px 14px; background: var(--paper); border: 1px solid var(--ink); }
+.home-hero .setting label { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 500; cursor: pointer; }
+.home-hero .setting-sub:empty { display: none; }
+.switch { border: 1px solid var(--ink); }
+.switch[aria-pressed="true"] { background: var(--sugar-pine); }
+.lower { display: block; }

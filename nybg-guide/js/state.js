@@ -45,7 +45,8 @@
     introSeen: function () { return !!read('introSeen', false); },
     setIntroSeen: function () { write('introSeen', true); },
 
-    autoplay: function () { return read('autoplay', true) !== false; },
+    /* "Read each stop aloud when I arrive": off unless the visitor turns it on */
+    autoplay: function () { return read('autoplay', false) === true; },
     setAutoplay: function (on) { write('autoplay', !!on); }
   };
 })();

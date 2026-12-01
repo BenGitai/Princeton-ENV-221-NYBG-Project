@@ -108,7 +108,7 @@
 
           part('tips', 'star', 'Tips',
             null,
-            [['Read aloud:', 'the ▶ button on a stop reads the page to you; Home has a switch to start it automatically when you arrive.'],
+            [['Read aloud:', 'the ▶ button on a stop reads the page to you; the switch at the top of Home (off until you turn it on) starts it automatically when you arrive at a stop.'],
              ['Works offline:', 'once loaded, the guide keeps working without a signal (iNaturalist photos need a connection).'],
              ['Your progress', 'stays in this browser; nothing is sent anywhere.'],
              ['Lost?', 'Home is always one tap away, and this guide is under “Guide” / “How to use”.']],
