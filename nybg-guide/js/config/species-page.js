@@ -150,19 +150,33 @@
       }
     },
     {
-      id: 'about', slot: 'main', title: 'About this species', readTitle: false,
-      when: function (sp) { return !S.hasPageText(sp); },
-      render: function () {
-        // Fills in when a Forest Plan entry, an info-page slide (content/info-pages/*.pptx) or a <name>-cascade.html page is added.
-        return C.placeholder('Only the NYBG list covers this species so far.');
+      /* Little text of our own: point to reference databases instead (build/learn_more.json, fetch_learn_more.py).
+         USDA PLANTS and Kew's Plants of the World Online when either has a page; Wikipedia only when neither does. */
+      id: 'about', slot: 'main', title: 'Learn more about this species',
+      when: function (sp) { return !S.hasPageText(sp) && S.learnMore(sp).length > 0; },
+      render: function (sp) {
+        return [
+          h('p', { 'data-read': '' }, 'Our sources do not describe this species yet. These references do:'),
+          h('ul', { class: 'learn' }, S.learnMore(sp).map(function (l) {
+            return h('li', null, h('a', { class: 'learn-link', href: l.url, target: '_blank', rel: 'noopener' },
+              h('span', { class: 'learn-text' }, h('span', { class: 'learn-name' }, l.name), h('span', { class: 'learn-sub' }, l.sub)),
+              NYBG.icon('external', 18), h('span', { class: 'sr-only' }, '(opens in a new tab)')));
+          }))
+        ];
       },
-      source: function (sp) { return S.source(sp, 'names') || 'NYBG invasive species list 2026'; }
+      /* No reference page found either (a few hybrids and misspelled names): say so. */
+      placeholder: function (sp) {
+        if (S.hasPageText(sp)) return null;
+        return h('section', { class: 'sp-text', 'data-section': 'about' },
+          h('h3', { class: 'h3' }, 'About this species'),
+          C.placeholder('Only the NYBG list covers this species so far.'));
+      }
     },
 
     /* ---------- side column ---------- */
     {
       id: 'checklist', slot: 'side',
-      when: function () { return true; },
+      when: function (sp) { return S.checklist(sp).items.length > 0; }, // no checklist in the sources: no section
       render: function (sp) { return C.checklist(sp); }
     },
     {

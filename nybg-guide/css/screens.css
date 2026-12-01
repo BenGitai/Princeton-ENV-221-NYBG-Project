@@ -919,3 +919,12 @@ a:hover { color: var(--moss); }
 .switch { border: 1px solid var(--ink); }
 .switch[aria-pressed="true"] { background: var(--sugar-pine); }
 .lower { display: block; }
+
+/* "Learn more about this species" (USDA PLANTS, Kew POWO, or Wikipedia) */
+.learn { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.learn-link { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 1px solid var(--ink); background: var(--forget-me-not); color: var(--ink); text-decoration: none; }
+.learn li:nth-child(2) .learn-link { background: var(--helleborus); }
+.learn-link:hover { color: var(--ink); box-shadow: 3px 3px 0 var(--ink); }
+.learn-text { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.learn-name { font-weight: 600; font-size: 17px; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.learn-sub { font: 400 12px var(--font-mono); color: var(--ink-soft); }

@@ -220,6 +220,8 @@ def main(kit, site):
         "plant_photos": plant_photos,
         "inat": inat,
         "living": living,
+        "learn_more": (load(os.path.join(kit, "build", "learn_more.json"))
+                       if os.path.exists(os.path.join(kit, "build", "learn_more.json")) else {}),
         "living_checked": (__import__("time").strftime("%B %Y", __import__("time").localtime(os.path.getmtime(lpath)))
                            if os.path.exists(lpath) else ""),
         "cornell": cornell(kit, species["species"]),

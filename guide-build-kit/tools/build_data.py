@@ -66,5 +66,7 @@ run(py, os.path.join(T, "fetch_inat.py"), KIT)
 run(py, os.path.join(T, "fetch_inat.py"), KIT, "--natives")
 # NYBG Plant Tracker: which invasive species are planted in the living collection, and where
 run(py, os.path.join(T, "fetch_plant_tracker.py"), KIT)
+# "Learn more" links: USDA PLANTS, Kew Plants of the World Online, or Wikipedia
+run(py, os.path.join(T, "fetch_learn_more.py"), KIT)
 run(py, os.path.join(T, "bundle_site_data.py"), KIT, os.path.join(ROOT, "nybg-guide"))
 print("Done. Outputs in guide-build-kit/build/ and nybg-guide/data/")

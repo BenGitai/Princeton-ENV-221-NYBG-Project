@@ -33,7 +33,7 @@ Pages you can link to directly (add these after `index.html`):
 | `#/map`, `#/map/4` | Garden map (with stop 4 previewed) |
 | `#/stop/4` | Stop 4 (phones: the stop page; wide screens: map + stop side by side). Stops 2–8 are NYBG's high-risk invasives; 9–11 are invasives in the living collection |
 | `#/species/alliaria-petiolata` | Any species page (ids are in `guide-build-kit/build/species.json`) |
-| `#/lookup?q=knotweed&filter=tour` | Species lookup (filters: `all`, `tour`, `full`, `c1`, `c2`, `pests`, `living`) |
+| `#/lookup?q=knotweed&filter=tour` | Species lookup (filters: `all`, `tour`, `full`, `pests`, `living`) |
 | `#/layers/…` | Retired: opens Home with the garlic mustard example open |
 | `#/quest` | My finds (the Garden Escape Quest log; reached from "My finds" on Home and the map's counter, not the menu) |
 | `#/hub` | Take it home (with "Why this matters at home" and Cornell's native alternatives) |
@@ -105,6 +105,13 @@ Everything in `nybg-guide/` and `guide-build-kit/` is public. It holds facts and
   collection) but keep their species pages and forest-layers webs (`former_webs` in `tour.json`). Map positions came
   from a fit between NYBG's named garden areas and the Garden Map's labels (about 2% of the map's width), so every
   new stop is marked "Spot to confirm".
+- **Species lookup and pages (December 2026)**: no Category 1/2 labels, filters or source dots. A species page
+  without a spot-it checklist in the sources has no checklist section. A species page with no text of its own
+  shows "Learn more about this species": links to the USDA PLANTS Database and Kew's Plants of the World
+  Online when either has the species, otherwise Wikipedia (`guide-build-kit/tools/fetch_learn_more.py` ->
+  `build/learn_more.json`; USDA pages are confirmed with USDA's own search, Kew and Wikipedia come from
+  Wikidata). Two species have no page in any of them (*Ocimum* × *africanum*, and oak wilt, listed as
+  *Ceratocystis fagacaerum*) and keep the "[Only the NYBG list covers this species so far.]" note.
 - **Living collection**: `guide-build-kit/tools/fetch_plant_tracker.py` asks the public map service behind
   [NYBG Plant Tracker](https://planttracker.nybg.org/map) which invasive species have living plants in the collection
   (`build/living_collection.json`). Species pages show where to see them, with a Plant Tracker link, and the lookup

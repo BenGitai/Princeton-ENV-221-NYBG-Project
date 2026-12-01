@@ -25,8 +25,6 @@
     { id: 'all', label: 'All', test: function () { return true; } },
     { id: 'tour', label: 'On the tour', test: function (e) { return !!e.tour_stop; } },
     { id: 'full', label: 'Has a full page', test: function (e) { return e.completeness > 0; } },
-    { id: 'c1', label: 'Category 1', test: function (e) { return e.category === 1; } },
-    { id: 'c2', label: 'Category 2', test: function (e) { return e.category === 2; } },
     { id: 'pests', label: 'Pests & diseases', test: function (e) { return e.kind !== 'plant'; } },
     { id: 'living', label: 'In the living collection', test: function (e) { return !!(D.living || {})[e.id]; } }
   ];
@@ -61,8 +59,6 @@
     badges: function (e) {
       var b = [];
       if (S.highRisk(e)) b.push('NYBG high-risk invasive');
-      if (e.category === 1) b.push('NYBG Category 1 · invasive locally');
-      if (e.category === 2) b.push('NYBG Category 2 · do not buy');
       if ((e.list_sources || []).some(function (s) { return s.indexOf('NYS 575') >= 0; })) b.push('NY State regulated (Part 575)');
       if ((e.list_sources || []).some(function (s) { return s.indexOf('PRISM') >= 0; })) b.push('LH PRISM priority');
       var fr = (e.forest_plan || {}).first_record;
@@ -104,6 +100,14 @@
     cornellAll: function () { return D.cornell || null; },
     /* NYBG Plant Tracker (build/living_collection.json): living plants of this species in the collection. */
     living: function (e) { return (D.living || {})[e.id] || null; },
+    /* "Learn more" links (build/learn_more.json): USDA and Kew when either exists, otherwise Wikipedia. */
+    learnMore: function (e) {
+      var r = (D.learn_more || {})[e.id] || {}, out = [];
+      if (r.usda) out.push({ name: 'USDA PLANTS Database', sub: 'U.S. Department of Agriculture', url: r.usda });
+      if (r.powo) out.push({ name: 'Plants of the World Online', sub: 'Royal Botanic Gardens, Kew', url: r.powo });
+      if (!out.length && r.wikipedia) out.push({ name: 'Wikipedia', sub: 'The free encyclopedia', url: r.wikipedia });
+      return out;
+    },
     livingChecked: function () { return D.living_checked || ''; },
     /* On NYBG's high-risk list (tour.json "high_risk"). */
     highRisk: function (e) { var st = S.stopForSpecies(e.id); return !!(st && st.high_risk); },

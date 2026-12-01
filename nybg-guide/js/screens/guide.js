@@ -27,10 +27,10 @@
   function anatomy() {
     var rows = [
       ['photo', 'Photo', 'with who took it, and where (often inside the Garden)'],
-      ['flag', 'Status', 'NYBG Category 1 (spreading here) or Category 2 (do not buy), plus state and regional lists'],
-      ['list', 'What it is · Why it matters', 'how it spreads and the harm it does, quoted from the sources'],
+      ['flag', 'Status', 'NYBG’s high-risk list, New York State and regional lists, and whether NYBG grows it in its collection'],
+      ['list', 'What it is · Why it matters', 'how it spreads and the harm it does, quoted from the sources; species with less to read link to the USDA PLANTS Database, Kew’s Plants of the World Online or Wikipedia'],
       ['tree', 'Threat to the Thain Forest · How NYBG manages it', 'from NYBG’s Forest Plan, when it covers the species'],
-      ['check', 'Spot-it checklist', 'tick the features you can see; three ticks at a tour stop adds it to your finds'],
+      ['check', 'Spot-it checklist', 'when our sources have one: tick the features you can see; three ticks at a tour stop adds it to your finds'],
       ['calendar', 'When to look', 'a 12-month strip of when it is in flower in New York, and whether now is a good time'],
       ['seedling', 'Plant these instead', 'native plants with a similar look or role, for your own garden'],
       ['target', 'Observe on iNaturalist · NYBG herbarium', 'see sightings in the Garden or add your own, and NYBG’s pressed specimens'],
@@ -84,10 +84,8 @@
 
           part('lookup', 'search', 'Species lookup',
             'Search the whole NYBG list by common name, scientific name or synonym.',
-            [['Filters', 'narrow the list: on the tour, has a full page, Category 1 or 2, pests & diseases.'],
-             ['Dots', 'beside each name show how many of our 4 main sources cover it: more dots, more to read.'],
-             ['Category 1', 'means invasive locally, in and around the Garden.'],
-             ['Category 2', 'means NYBG advises: do not buy or plant it.']],
+            [['Filters', 'narrow the list: on the tour, has a full page, pests & diseases, in the living collection.'],
+             ['Species with less to read', 'link to the USDA PLANTS Database and Kew’s Plants of the World Online (or Wikipedia) to learn more.']],
             [['Search all species', '#/lookup']]),
 
 
