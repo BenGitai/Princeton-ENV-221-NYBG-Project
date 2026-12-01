@@ -28,6 +28,10 @@
       card.textContent = '';
       card.appendChild(h('span', { class: 'ex-step' }, n.step || (n.group === 'invader' ? 'The invader' : '')));
       card.appendChild(h('h3', { class: 'ex-name' }, n.name));
+      if (n.group === 'invader') {   // the invader itself: no quote, just how to use the web
+        card.appendChild(h('p', { class: 'ex-hint' }, 'Tap any species in the web to see how it is linked to garlic mustard.'));
+        return;
+      }
       card.appendChild(h('p', { class: 'ex-quote' }, '“' + n.quote + '”'));
       card.appendChild(C.sourceLine(n.source));
     }
