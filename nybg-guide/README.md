@@ -14,9 +14,16 @@ shows a dashed `[placeholder]` that names the file that would fill it.
 ## Open the site
 
 Double-click `nybg-guide/index.html`. It runs offline from your computer in Chrome, Edge, Firefox
-and Safari, with no install and no server. When you're online it also loads the Alegreya fonts and a
-live iNaturalist record count; offline it falls back to Georgia / system fonts and the record count
+and Safari, with no install and no server. When you're online it also loads the web fonts and a
+live iNaturalist record count; offline it falls back to Georgia / Times New Roman and the record count
 from the sources.
+
+**Visual style.** Colors and type follow the *NYBG Brand Guidelines V1.0* (January 2024). The guide itself is
+not in this repository (it stays local, see `.gitignore`). All palette values and the type roles live in
+`css/tokens.css`, under the guide's color names (Cosmos Apollo, Sugar Pine, Helleborus...). Headlines use
+NY Botanical Gothic and body text GT Super Text. Both are licensed fonts, so free stand-ins load until NYBG
+supplies the files: Chonburi and Source Serif 4. Captions and metadata use Martian Mono, which is free. To use
+the real fonts, add `@font-face` rules for them; the font stacks already name them first.
 
 Pages you can link to directly (add these after `index.html`):
 
@@ -164,7 +171,7 @@ index.html              loads everything in order
 data/guide-data.js      NYBG.data = {species, webs, shared_nodes, tour, links, assets}  (generated)
 data/nurseries.js       placeholder nurseries
 assets/                 photos, garden-map-2025.png (NYBG's Garden Map), forest-layers-bg.svg (copied by the pipeline)
-css/tokens.css          every color, font, radius and spacing value
+css/tokens.css          every color, font, radius and spacing value (NYBG brand palette and type roles)
 css/base.css            reset, app shell, focus rings, reduced motion
 css/components.css      one block per component
 css/screens.css         one block per screen; container queries at 900px (screens) and 760px (species page)

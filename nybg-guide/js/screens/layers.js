@@ -45,7 +45,7 @@
         view.select(st.i);
         var n = web.nodes[st.i], L = links[n.id] || { also: [] };
         cardBody.textContent = '';
-        cardBody.appendChild(h('span', { class: 'ly-step', style: { color: n.group === 'invader' ? 'var(--invader)' : 'var(--ink-soft)' } }, n.step || ''));
+        cardBody.appendChild(h('span', { class: 'ly-step', style: { color: n.group === 'invader' ? 'var(--invader-ink)' : 'var(--ink-soft)' } }, n.step || ''));
         cardBody.appendChild(h('h2', { class: 'ly-name' }, n.name));
         cardBody.appendChild(h('p', { class: 'ly-quote' }, '“' + n.quote + '”'));
         cardBody.appendChild(C.sourceLine(n.source));
