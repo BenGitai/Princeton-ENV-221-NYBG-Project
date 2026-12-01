@@ -16,7 +16,7 @@
         h('span', { class: 'linkcard-text' },
           h('span', { class: 'linkcard-title', 'data-read': o.read ? '' : null }, o.title),
           o.sub ? h('span', { class: 'linkcard-sub' }, o.sub) : null),
-        NYBG.icon(o.icon || 'arrowRight', 22, { style: 'flex: none; color: var(' + (o.invader ? '--invader' : '--moss') + ')' }));
+        NYBG.icon(o.icon || 'arrowRight', 22, { style: 'flex: none; color: var(' + (o.invader ? '--invader-ink' : '--moss') + ')' }));
     }
   };
 })();

@@ -1,88 +1,120 @@
 /* Design tokens: every color, font, radius and spacing value used by the site.
-   Taken from the mockup (claude-code-handoff/design-reference). Change a value here and it changes everywhere. */
+   Colors and type follow the NYBG Brand Guidelines V1.0 (January 2024): the named palette below,
+   NY Botanical Gothic for headlines, GT Super Text for body and subheads, Martian Mono for captions and metadata.
+   Change a value here and it changes everywhere. */
 :root {
-  /* palette */
-  --ink: #1F2D1C;
-  --ink-soft: #4A5942;
-  --ink-2: #33402E;            /* body text on tinted panels */
-  --muted: #5C6754;            /* source lines; mockup #6B7662 darkened to pass 4.5:1 on paper-2 */
-  --muted-2: #5B6852;          /* photo credits */
-  --paper: #F4F6EE;
-  --paper-2: #E6ECDA;
-  --paper-3: #FBFCF7;          /* bars: tab bar, stop header/footer */
-  --white: #FFFFFF;
-  --hover: #F7F9F2;
-  --rule: #CCD5BE;
-  --rule-soft: #E1E7D6;
-  --rule-strong: #8F9C83;      /* input and checkbox borders */
-  --ph-border: #A9B79A;        /* placeholder dashed border */
-  --forest: #23402B;
-  --moss: #2F6E45;
-  --moss-dark: #1F4A2E;
-  --moss-light: #A9D9A0;
-  --on-forest: #F4F6EE;
-  --on-forest-2: #E3EAD6;
-  --on-forest-3: #C9D6BC;
-  --invader: #C21E5A;
-  --banner: #FCE3EC;
-  --banner-ink: #8E1442;
-  --quest-kicker: #FFC9DA;
-  --help: #B9770F;
-  --verify-bg: #F6E6C4;
-  --verify-ink: #7A4E07;
-  --natives: #E3EEF7;
-  --natives-ink: #1C3A5A;
-  --natives-ink-2: #3C5470;
-  --badge-ink: #2D4A26;
-  --plant-bg: #DCEBD3;
-  --dot-off: #D3DAC8;
-  --prov-off: #B8C0AE;
-  --switch-off: #78836D;       /* mockup #9AA58E darkened so the off switch is visible (3:1) */
-  --map-card: #ECE8DC;
-  --layer-canopy: #3D5233;
-  --layer-floor: #3A2816;
-  --layer-soil: #E8DCC4;
+  /* NYBG brand palette (Brand Guidelines, "Color Specifications"). Names as in the guide. */
+  --amaryllis: #FF2E00;
+  --california-poppy: #FF5E27;
+  --coral-ranunculus: #FF956F;
+  --cinnamon: #D07232;
+  --sweet-chestnut: #8F4442;      /* dark hue: white text only, never black body copy */
+  --siberian-iris: #AD64FF;
+  --french-lavender: #D5B0FF;
+  --peony: #FFC2F9;
+  --cosmos-apollo: #F67BD5;
+  --sanguisorba: #841F74;         /* dark hue */
+  --broom-fork-moss: #6D7B32;
+  --bronx-river: #069ED3;
+  --olive: #C7B600;
+  --tulip-poplar: #FFE594;
+  --forget-me-not: #B1F6FF;
+  --helleborus: #E2FFB5;
+  --white-oak: #CF9D3D;
+  --sea-lettuce: #2EC16B;         /* never next to Amaryllis (the guide's one banned pairing) */
+  --jelly-ear: #7E511F;           /* dark hue */
+  --sugar-pine: #0A5447;          /* dark hue */
+  --snowdrop-anemone: #FFFFFF;
+  --fog: #CED0D1;
+  --black-morel: #000000;
+
+  /* roles: what the site uses (mapped onto the palette) */
+  --ink: var(--black-morel);
+  --ink-soft: #454849;           /* secondary text, 9:1 on white */
+  --ink-2: #1C1D1E;              /* body text on tinted panels */
+  --muted: #55595B;              /* source lines, 7:1 on white */
+  --muted-2: #55595B;            /* photo credits */
+  --paper: var(--snowdrop-anemone);
+  --paper-2: #EEEFEF;            /* quiet panels: a light tint of Fog */
+  --paper-3: var(--snowdrop-anemone); /* bars: tab bar, stop header/footer */
+  --white: var(--snowdrop-anemone);
+  --hover: #F5F6F6;
+  --rule: var(--black-morel);    /* thin black rules, as in the guide's web layouts */
+  --rule-soft: var(--fog);
+  --rule-strong: var(--black-morel);
+  --ph-border: #8A8E90;          /* placeholder dashed border */
+  --forest: var(--sugar-pine);   /* dark panels, white text */
+  --moss: var(--sugar-pine);     /* "good" / native / found */
+  --moss-dark: #063A31;
+  --moss-light: var(--helleborus);
+  --on-forest: var(--snowdrop-anemone);
+  --on-forest-2: #F2F7F5;
+  --on-forest-3: #CFE3DE;
+  --invader: var(--cosmos-apollo); /* fills only: pins, badges (the copy calls them pink). Text on it is black (8.7:1) */
+  --on-invader: var(--black-morel);
+  --invader-ink: var(--sanguisorba); /* invader-colored text on white (11:1) */
+  --banner: var(--peony);
+  --banner-ink: var(--sanguisorba);  /* 5.9:1 on Peony; white text on it 8.6:1 */
+  --quest-kicker: var(--black-morel);
+  --help: var(--white-oak);
+  --verify-bg: var(--tulip-poplar);
+  --verify-ink: var(--black-morel);
+  --natives: var(--forget-me-not);
+  --natives-ink: var(--black-morel);
+  --natives-ink-2: #1F3F47;
+  --badge-ink: var(--black-morel);
+  --plant-bg: var(--helleborus);
+  --dot-off: var(--fog);
+  --prov-off: #A9ADAF;
+  --switch-off: #6E7274;
+  --map-card: #F1F0EA;
+  --layer-canopy: var(--sugar-pine);
+  --layer-floor: var(--jelly-ear);
+  --layer-soil: var(--tulip-poplar);
 
   /* tour stages (Home "Your walk" bars), by stage number */
-  --stage-1: #2F6E45;
-  --stage-2: #5E8A3E;
-  --stage-3: #3F7D96;
-  --stage-4: #B9770F;
+  --stage-1: var(--sugar-pine);
+  --stage-2: var(--broom-fork-moss);
+  --stage-3: var(--bronx-river);
+  --stage-4: var(--cinnamon);
 
   /* forest-layer web: arrow kinds */
-  --edge-harm: #C21E5A;
-  --edge-help: #B9770F;
-  --edge-mutual: #2F6E45;
-  --edge-link: #4A5942;
+  --edge-harm: var(--cosmos-apollo);
+  --edge-help: var(--white-oak);
+  --edge-mutual: var(--sugar-pine);
+  --edge-link: #454849;
 
   /* forest-layer web: node groups */
-  --g-invader: #E8326F;
-  --g-plant: #5E8A3E;
-  --g-tree: #3F6B2E;
-  --g-fungus: #A8874A;
-  --g-worm: #B06A4F;
-  --g-salamander: #B4532A;
-  --g-deer: #7B5B44;
-  --g-insect: #3E6E8E;
-  --g-water: #3F7D96;
-  --g-people: #6A5A8C;
-  --g-wind: #6B7C88;
-  --g-bird: #3E6E8E;
-  --g-seed: #8C6A3E;
+  --g-invader: var(--cosmos-apollo);
+  --g-plant: var(--broom-fork-moss);
+  --g-tree: var(--sugar-pine);
+  --g-fungus: var(--white-oak);
+  --g-worm: var(--cinnamon);
+  --g-salamander: var(--sweet-chestnut);
+  --g-deer: var(--jelly-ear);
+  --g-insect: var(--bronx-river);
+  --g-water: var(--bronx-river);
+  --g-people: var(--siberian-iris);
+  --g-wind: #6E7274;
+  --g-bird: var(--sanguisorba);
+  --g-seed: var(--olive);
 
-  /* type */
-  --font-display: Alegreya, Georgia, 'Times New Roman', serif;
-  --font-body: 'Alegreya Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  /* type. NY Botanical Gothic and GT Super Text are licensed fonts: if NYBG supplies the files, add
+     @font-face rules for them and they take over. Until then, the closest free faces stand in:
+     Chonburi (a flared serif-gothic, like ITC Serif Gothic) and Source Serif 4 (the guide allows Times New Roman). */
+  --font-display: 'NY Botanical Gothic', Chonburi, Georgia, serif;   /* headlines only, never small */
+  --font-body: 'GT Super Text', 'Source Serif 4', 'Times New Roman', Times, serif; /* body (400) and subheads (500) */
+  --font-mono: 'Martian Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace; /* captions and metadata */
 
-  /* radii */
-  --r-xs: 7px;
-  --r-sm: 10px;
-  --r-md: 12px;
-  --r-lg: 14px;
-  --r-xl: 16px;
-  --r-2xl: 18px;
-  --r-3xl: 20px;
-  --r-pill: 999px;
+  /* radii: the brand uses rectangular enclosures, so everything is square */
+  --r-xs: 0;
+  --r-sm: 0;
+  --r-md: 0;
+  --r-lg: 0;
+  --r-xl: 0;
+  --r-2xl: 0;
+  --r-3xl: 0;
+  --r-pill: 0;
 
   /* spacing */
   --s-1: 4px;
@@ -103,11 +135,11 @@
   --stop-panel: 480px;
   --lookup-list: 420px;
   --layers-card: 400px;
-  --focus: 3px solid #B9770F;
+  --focus: 3px solid var(--siberian-iris);
 
-  /* shadows */
-  --shadow-pin: 0 3px 8px -2px rgba(20, 30, 16, .55);
-  --shadow-sheet: 0 18px 40px -16px rgba(20, 30, 16, .6), 0 0 0 1px rgba(31, 45, 28, .1);
-  --shadow-card: 0 0 0 1px rgba(31, 45, 28, .1);
+  /* shadows: the brand is flat, so cards use a thin black line instead of a drop shadow */
+  --shadow-pin: 0 2px 6px -2px rgba(0, 0, 0, .5);
+  --shadow-sheet: 0 0 0 1px #000, 0 18px 40px -16px rgba(0, 0, 0, .45);
+  --shadow-card: 0 0 0 1px #000;
   --shadow-hero-map: 0 20px 40px -20px rgba(0, 0, 0, .6);
 }
