@@ -1,0 +1,2017 @@
+{
+ "artemisia-vulgaris": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20812-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Artemisia_vulgaris",
+  "usda": "https://plants.usda.gov/plant-profile/ARVU"
+ },
+ "ampelopsis-glandulosa": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:869644-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ampelopsis_glandulosa",
+  "usda": "https://plants.usda.gov/plant-profile/AMGLB"
+ },
+ "celastrus-orbiculatus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927512-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Celastrus_orbiculatus",
+  "usda": "https://plants.usda.gov/plant-profile/CEOR7"
+ },
+ "reynoutria-japonica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:435655-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Reynoutria_japonica",
+  "usda": "https://plants.usda.gov/plant-profile/REJA2"
+ },
+ "ficaria-verna": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711233-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ficaria_verna",
+  "usda": "https://plants.usda.gov/plant-profile/FIVE2"
+ },
+ "aralia-elata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:89629-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aralia_elata",
+  "usda": "https://plants.usda.gov/plant-profile/AREL8"
+ },
+ "hedera-helix": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90723-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hedera_helix",
+  "usda": "https://plants.usda.gov/plant-profile/HEHE"
+ },
+ "vinca-minor": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:82701-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vinca_minor",
+  "usda": "https://plants.usda.gov/plant-profile/VIMI2"
+ },
+ "iris-pseudacorus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438992-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Iris_pseudacorus",
+  "usda": "https://plants.usda.gov/plant-profile/IRPS"
+ },
+ "phellodendron-amurense": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:774774-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Phellodendron_amurense",
+  "usda": "https://plants.usda.gov/plant-profile/PHAM2"
+ },
+ "alliaria-petiolata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1176324-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alliaria_petiolata",
+  "usda": "https://plants.usda.gov/plant-profile/ALPE4"
+ },
+ "acer-platanoides": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781455-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Acer_platanoides",
+  "usda": "https://plants.usda.gov/plant-profile/ACPL"
+ },
+ "acer-pseudoplatanus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781462-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Acer_pseudoplatanus",
+  "usda": "https://plants.usda.gov/plant-profile/ACPS"
+ },
+ "adelges-tsugae": {
+  "wikipedia": "https://en.wikipedia.org/wiki/Hemlock_woolly_adelgid"
+ },
+ "agrilus-planipennis": {
+  "wikipedia": "https://en.wikipedia.org/wiki/Emerald_ash_borer"
+ },
+ "ailanthus-altissima": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:813521-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ailanthus_altissima",
+  "usda": "https://plants.usda.gov/plant-profile/AIAL"
+ },
+ "anoplophora-glabripennis": {
+  "wikipedia": "https://en.wikipedia.org/wiki/Asian_long-horned_beetle"
+ },
+ "anthriscus-sylvestris": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837969-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Anthriscus_sylvestris",
+  "usda": "https://plants.usda.gov/plant-profile/ANSY"
+ },
+ "ceratocystis-fagacaerum": {},
+ "commelina-communis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319150-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Commelina_communis",
+  "usda": "https://plants.usda.gov/plant-profile/COCO3"
+ },
+ "corydalis-incisa": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:672291-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Corydalis_incisa",
+  "usda": "https://plants.usda.gov/plant-profile/COIN21"
+ },
+ "fiorinia-externa": {
+  "wikipedia": "https://en.wikipedia.org/wiki/Fiorinia_externa"
+ },
+ "frangula-alnus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:717344-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Frangula_alnus",
+  "usda": "https://plants.usda.gov/plant-profile/FRAL4"
+ },
+ "humulus-scandens": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584308-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Humulus_japonicus",
+  "usda": "https://plants.usda.gov/plant-profile/HUSC"
+ },
+ "lonicera-japonica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:148850-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lonicera_japonica",
+  "usda": "https://plants.usda.gov/plant-profile/LOJA"
+ },
+ "lonicera-maackii": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60463205-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lonicera_maackii",
+  "usda": "https://plants.usda.gov/plant-profile/LOMA6"
+ },
+ "lythrum-salicaria": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:147990-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lythrum_salicaria",
+  "usda": "https://plants.usda.gov/plant-profile/LYSA2"
+ },
+ "magnolia-kobus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332100-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Magnolia_kobus",
+  "usda": "https://plants.usda.gov/plant-profile/MAKO"
+ },
+ "microstegium-vimineum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:408546-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Microstegium_vimineum",
+  "usda": "https://plants.usda.gov/plant-profile/MIVI"
+ },
+ "ophiostoma-novo-ulmi": {
+  "wikipedia": "https://en.wikipedia.org/wiki/Ophiostoma_novo-ulmi"
+ },
+ "paulownia-tomentosa": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:185784-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paulownia_tomentosa",
+  "usda": "https://plants.usda.gov/plant-profile/PATO2"
+ },
+ "persicaria-perfoliata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:695101-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Persicaria_perfoliata",
+  "usda": "https://plants.usda.gov/plant-profile/PEPE35"
+ },
+ "persicaria-spp": {},
+ "phytophthora-ramorum": {
+  "wikipedia": "https://en.wikipedia.org/wiki/Phytophthora_ramorum"
+ },
+ "prunus-spp": {},
+ "pyrrhalta-viburni": {
+  "wikipedia": "https://en.wikipedia.org/wiki/Viburnum_leaf_beetle"
+ },
+ "rubus-phoenicolasius": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:895791-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rubus_phoenicolasius",
+  "usda": "https://plants.usda.gov/plant-profile/RUPH"
+ },
+ "ulmus-parvifolia": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:302296-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ulmus_parvifolia",
+  "usda": "https://plants.usda.gov/plant-profile/ULPA"
+ },
+ "viburnum-dilatatum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927323-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Viburnum_dilatatum",
+  "usda": "https://plants.usda.gov/plant-profile/VIDI80"
+ },
+ "acer-palmatum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927504-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Acer_palmatum",
+  "usda": "https://plants.usda.gov/plant-profile/ACPA2"
+ },
+ "acer-tataricum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781526-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Acer_tataricum",
+  "usda": "https://plants.usda.gov/plant-profile/ACTA80"
+ },
+ "achyranthes-bidentata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58678-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Achyranthes_bidentata",
+  "usda": "https://plants.usda.gov/plant-profile/ACBI9"
+ },
+ "actinidia-arguta": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316460-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Actinidia_arguta",
+  "usda": "https://plants.usda.gov/plant-profile/ACAR10"
+ },
+ "actinidia-polygama": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60472666-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Actinidia_polygama",
+  "usda": "https://plants.usda.gov/plant-profile/ACPO9"
+ },
+ "aegopodium-podagraria": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:5849-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aegopodium_podagraria",
+  "usda": "https://plants.usda.gov/plant-profile/AEPO"
+ },
+ "ageratina-adenophora": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:6811-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ageratina_adenophora",
+  "usda": "https://plants.usda.gov/plant-profile/AGAD2"
+ },
+ "akebia-quinata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:106376-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Akebia_quinata",
+  "usda": "https://plants.usda.gov/plant-profile/AKQU"
+ },
+ "albizia-julibrissin": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:473275-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Albizia_julibrissin",
+  "usda": "https://plants.usda.gov/plant-profile/ALJU"
+ },
+ "aldrovanda-vesiculosa": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321755-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aldrovanda_vesiculosa",
+  "usda": "https://plants.usda.gov/plant-profile/ALVE3"
+ },
+ "allium-vineale": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:529111-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Allium_vineale",
+  "usda": "https://plants.usda.gov/plant-profile/ALVI"
+ },
+ "alnus-glutinosa": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30036759-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alnus_glutinosa",
+  "usda": "https://plants.usda.gov/plant-profile/ALGL2"
+ },
+ "alternanthera-philoxeroides": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1024156-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alternanthera_philoxeroides",
+  "usda": "https://plants.usda.gov/plant-profile/ALPH"
+ },
+ "amaranthus-palmeri": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:327376-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amaranthus_palmeri",
+  "usda": "https://plants.usda.gov/plant-profile/AMPA"
+ },
+ "amaranthus-tuberculatus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:59699-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amaranthus_tuberculatus",
+  "usda": "https://plants.usda.gov/plant-profile/AMTU"
+ },
+ "angelica-sylvestris": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837777-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Angelica_sylvestris",
+  "usda": "https://plants.usda.gov/plant-profile/ANSY2"
+ },
+ "araujia-sericifera": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30117279-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Araujia_sericifera",
+  "usda": "https://plants.usda.gov/plant-profile/ARSE8"
+ },
+ "arctium-minus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:178406-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arctium_minus",
+  "usda": "https://plants.usda.gov/plant-profile/ARMI2"
+ },
+ "arthraxon-hispidus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:390037-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arthraxon_hispidus",
+  "usda": "https://plants.usda.gov/plant-profile/ARHI3"
+ },
+ "arum-italicum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:86047-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arum_italicum",
+  "usda": "https://plants.usda.gov/plant-profile/ARIT"
+ },
+ "arundo-donax": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:390837-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arundo_donax",
+  "usda": "https://plants.usda.gov/plant-profile/ARDO4"
+ },
+ "avena-sterilis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:391787-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Avena_sterilis",
+  "usda": "https://plants.usda.gov/plant-profile/AVST"
+ },
+ "azolla-pinnata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17057020-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Azolla_pinnata",
+  "usda": "https://plants.usda.gov/plant-profile/AZPI"
+ },
+ "bassia-scoparia": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:164422-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bassia_scoparia",
+  "usda": "https://plants.usda.gov/plant-profile/BASC5"
+ },
+ "berberis-bealei": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:106450-1",
+  "usda": "https://plants.usda.gov/plant-profile/BEBE2"
+ },
+ "berberis-julianae": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:106800-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Berberis_julianae",
+  "usda": "https://plants.usda.gov/plant-profile/BEJU4"
+ },
+ "berberis-thunbergii": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107136-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Berberis_thunbergii",
+  "usda": "https://plants.usda.gov/plant-profile/BETH"
+ },
+ "berberis-vulgaris": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:328527-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Berberis_vulgaris",
+  "usda": "https://plants.usda.gov/plant-profile/BEVU"
+ },
+ "betula-pendula": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295174-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Betula_pendula",
+  "usda": "https://plants.usda.gov/plant-profile/BEPE3"
+ },
+ "brachypodium-distachyon": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:393098-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Brachypodium_distachyon",
+  "usda": "https://plants.usda.gov/plant-profile/BRDI2"
+ },
+ "brachypodium-sylvaticum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:393196-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Brachypodium_sylvaticum",
+  "usda": "https://plants.usda.gov/plant-profile/BRSY"
+ },
+ "bromus-tectorum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:394163-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bromus_tectorum",
+  "usda": "https://plants.usda.gov/plant-profile/BRTE"
+ },
+ "broussonetia-papyrifera": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:850861-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paper_mulberry",
+  "usda": "https://plants.usda.gov/plant-profile/BRPA4"
+ },
+ "buddleja-davidii": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:545734-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Buddleja_davidii",
+  "usda": "https://plants.usda.gov/plant-profile/BUDA2"
+ },
+ "buddleja-lindleyana": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:545804-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Buddleja_lindleyana",
+  "usda": "https://plants.usda.gov/plant-profile/BULI"
+ },
+ "butomus-umbellatus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58290-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Butomus_umbellatus",
+  "usda": "https://plants.usda.gov/plant-profile/BUUM"
+ },
+ "cabomba-caroliniana": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:273581-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cabomba_caroliniana",
+  "usda": "https://plants.usda.gov/plant-profile/CACA"
+ },
+ "callicarpa-dichotoma": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60475856-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Callicarpa_dichotoma",
+  "usda": "https://plants.usda.gov/plant-profile/CADI"
+ },
+ "callitriche-stagnalis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430045-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Callitriche_stagnalis",
+  "usda": "https://plants.usda.gov/plant-profile/CAST"
+ },
+ "campanula-rapunculoides": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:140949-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Campanula_rapunculoides",
+  "usda": "https://plants.usda.gov/plant-profile/CARA"
+ },
+ "capsella-bursa-pastoris": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30092589-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Capsella_bursa-pastoris",
+  "usda": "https://plants.usda.gov/plant-profile/CABU2"
+ },
+ "caragana-arborescens": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:483792-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Caragana_arborescens",
+  "usda": "https://plants.usda.gov/plant-profile/CAAR18"
+ },
+ "cardamine-impatiens": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:280391-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cardamine_impatiens",
+  "usda": "https://plants.usda.gov/plant-profile/CAIM"
+ },
+ "carduus-nutans": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:188890-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carduus_nutans",
+  "usda": "https://plants.usda.gov/plant-profile/CANU4"
+ },
+ "carex-divulsa": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:299519-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carex_divulsa",
+  "usda": "https://plants.usda.gov/plant-profile/CADI19"
+ },
+ "carex-flacca": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:299756-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carex_flacca",
+  "usda": "https://plants.usda.gov/plant-profile/CAFL8"
+ },
+ "carex-kobomugi": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:300454-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carex_kobomugi",
+  "usda": "https://plants.usda.gov/plant-profile/CAKO2"
+ },
+ "carex-sylvatica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:302516-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carex_sylvatica",
+  "usda": "https://plants.usda.gov/plant-profile/CASY3"
+ },
+ "carthamus-lanatus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:189503-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Carthamus_lanatus",
+  "usda": "https://plants.usda.gov/plant-profile/CALA20"
+ },
+ "carthamus-oxyacanthus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60461534-2",
+  "usda": "https://plants.usda.gov/plant-profile/CAOX6"
+ },
+ "carum-carvi": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:839677-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Caraway",
+  "usda": "https://plants.usda.gov/plant-profile/CACA19"
+ },
+ "caulerpa-taxifolia": {
+  "wikipedia": "https://en.wikipedia.org/wiki/Caulerpa_taxifolia",
+  "usda": "https://plants.usda.gov/plant-profile/CATA5"
+ },
+ "causonis-japonica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60470155-2"
+ },
+ "cenchrus-caudatus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60470539-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cenchrus_caudatus"
+ },
+ "cenchrus-clandestinus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77105989-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cenchrus_clandestinus",
+  "usda": "https://plants.usda.gov/plant-profile/CECL2"
+ },
+ "cenchrus-pedicellatus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77106022-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cenchrus_pedicellatus"
+ },
+ "cenchrus-purpurascens": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:395304-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cenchrus_alopecuroides",
+  "usda": "https://plants.usda.gov/plant-profile/PEAL"
+ },
+ "cenchrus-setosus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:395321-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cenchrus_setosus",
+  "usda": "https://plants.usda.gov/plant-profile/PEPO14"
+ },
+ "centaurea-gabrieljanae": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:70029074-1"
+ },
+ "centaurea-jacea": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:190753-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Centaurea_jacea",
+  "usda": "https://plants.usda.gov/plant-profile/CEJA"
+ },
+ "centaurea-nigra": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:191100-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Centaurea_nigra",
+  "usda": "https://plants.usda.gov/plant-profile/CENI2"
+ },
+ "centaurea-nigrescens": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:191103-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Centaurea_nigrescens",
+  "usda": "https://plants.usda.gov/plant-profile/CENI3"
+ },
+ "centaurea-stoebe": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:191689-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Centaurea_stoebe",
+  "usda": "https://plants.usda.gov/plant-profile/CEST8"
+ },
+ "cephalotaxus-harringtonia": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261818-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cephalotaxus_harringtonii",
+  "usda": "https://plants.usda.gov/plant-profile/CEHA2"
+ },
+ "cerastium-fontanum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:152255-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cerastium_fontanum",
+  "usda": "https://plants.usda.gov/plant-profile/CEFO2"
+ },
+ "cercidiphyllum-japonicum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77084481-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cercidiphyllum_japonicum",
+  "usda": "https://plants.usda.gov/plant-profile/CEJA2"
+ },
+ "cestrum-diurnum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316380-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cestrum_diurnum",
+  "usda": "https://plants.usda.gov/plant-profile/CEDI6"
+ },
+ "chrysopogon-aciculatus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:396110-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chrysopogon_aciculatus",
+  "usda": "https://plants.usda.gov/plant-profile/CHAC"
+ },
+ "cichorium-intybus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:194533-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chicory",
+  "usda": "https://plants.usda.gov/plant-profile/CIIN"
+ },
+ "cirsium-arvense": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:195034-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cirsium_arvense",
+  "usda": "https://plants.usda.gov/plant-profile/CIAR4"
+ },
+ "cirsium-vulgare": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:196191-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cirsium_vulgare",
+  "usda": "https://plants.usda.gov/plant-profile/CIVU"
+ },
+ "clematis-terniflora": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:710123-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Clematis_terniflora",
+  "usda": "https://plants.usda.gov/plant-profile/CLTE4"
+ },
+ "clematis-vitalba": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319145-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Clematis_vitalba",
+  "usda": "https://plants.usda.gov/plant-profile/CLVI6"
+ },
+ "clerodendrum-trichotomum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927405-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Clerodendrum_trichotomum",
+  "usda": "https://plants.usda.gov/plant-profile/CLTR"
+ },
+ "commelina-benghalensis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332090-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Commelina_benghalensis",
+  "usda": "https://plants.usda.gov/plant-profile/COBE2"
+ },
+ "conium-maculatum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:840668-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Conium_maculatum",
+  "usda": "https://plants.usda.gov/plant-profile/COMA2"
+ },
+ "convolvulus-arvensis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:265849-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Convolvulus_arvensis",
+  "usda": "https://plants.usda.gov/plant-profile/COAR4"
+ },
+ "cornus-kousa": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30115668-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cornus_kousa",
+  "usda": "https://plants.usda.gov/plant-profile/COKO2"
+ },
+ "cortaderia-selloana": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66317-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cortaderia_selloana",
+  "usda": "https://plants.usda.gov/plant-profile/COSE4"
+ },
+ "corydalis-solida": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60454743-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Corydalis_solida",
+  "usda": "https://plants.usda.gov/plant-profile/COSO6"
+ },
+ "crassula-helmsii": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105941-3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Crassula_helmsii",
+  "usda": "https://plants.usda.gov/plant-profile/CRHE5"
+ },
+ "crataegus-monogyna": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:723820-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Crataegus_monogyna",
+  "usda": "https://plants.usda.gov/plant-profile/CRMO3"
+ },
+ "crotalaria-spectabilis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:322612-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Crotalaria_spectabilis",
+  "usda": "https://plants.usda.gov/plant-profile/CRSP2"
+ },
+ "crupina-vulgaris": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:200616-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Crupina_vulgaris",
+  "usda": "https://plants.usda.gov/plant-profile/CRVU2"
+ },
+ "cryptotaenia-japonica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:840846-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cryptotaenia_japonica",
+  "usda": "https://plants.usda.gov/plant-profile/CRJA7"
+ },
+ "cyperus-difformis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304311-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cyperus_difformis",
+  "usda": "https://plants.usda.gov/plant-profile/CYDI4"
+ },
+ "cyperus-mutisii": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:305259-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cyperus_mutisii",
+  "usda": "https://plants.usda.gov/plant-profile/CYMU4"
+ },
+ "cyperus-nipponicus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:305307-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cyperus_nipponicus"
+ },
+ "cytisus-scoparius": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:489963-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cytisus_scoparius",
+  "usda": "https://plants.usda.gov/plant-profile/CYSC4"
+ },
+ "datura-stramonium": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:314738-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Datura_stramonium",
+  "usda": "https://plants.usda.gov/plant-profile/DAST"
+ },
+ "daucus-carota": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:841063-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Daucus_carota",
+  "usda": "https://plants.usda.gov/plant-profile/DACA6"
+ },
+ "deutzia-scabra": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790898-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Deutzia_scabra",
+  "usda": "https://plants.usda.gov/plant-profile/DESC4"
+ },
+ "digitalis-grandiflora": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60453625-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Digitalis_grandiflora",
+  "usda": "https://plants.usda.gov/plant-profile/DIGR4"
+ },
+ "digitaria-abyssinica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1209084-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Digitaria_abyssinica",
+  "usda": "https://plants.usda.gov/plant-profile/DIAB"
+ },
+ "digitaria-scalarum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:399122-1",
+  "usda": "https://plants.usda.gov/plant-profile/DISC5"
+ },
+ "digitaria-velutina": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:399215-1",
+  "usda": "https://plants.usda.gov/plant-profile/DIVE2"
+ },
+ "dinebra-chinensis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60458609-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Leptochloa_chinensis",
+  "usda": "https://plants.usda.gov/plant-profile/LECH2"
+ },
+ "dioscorea-polystachya": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:318443-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chinese_yam",
+  "usda": "https://plants.usda.gov/plant-profile/DIBA2"
+ },
+ "dipsacus-fullonum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319260-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dipsacus_fullonum",
+  "usda": "https://plants.usda.gov/plant-profile/DIFU2"
+ },
+ "dipsacus-laciniatus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319272-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dipsacus_laciniatus",
+  "usda": "https://plants.usda.gov/plant-profile/DILA4"
+ },
+ "dittrichia-graveolens": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:201892-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dittrichia_graveolens",
+  "usda": "https://plants.usda.gov/plant-profile/DIGR3"
+ },
+ "drymaria-arenarioides": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30198687-2",
+  "usda": "https://plants.usda.gov/plant-profile/DRAR7"
+ },
+ "echinochloa-crus-galli": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:399660-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Echinochloa_crus-galli",
+  "usda": "https://plants.usda.gov/plant-profile/ECCR"
+ },
+ "ehrharta-erecta": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:399848-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ehrharta_erecta",
+  "usda": "https://plants.usda.gov/plant-profile/EHER"
+ },
+ "elaeagnus-angustifolia": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323646-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Elaeagnus_angustifolia",
+  "usda": "https://plants.usda.gov/plant-profile/ELAN"
+ },
+ "elaeagnus-umbellata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927281-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Elaeagnus_umbellata",
+  "usda": "https://plants.usda.gov/plant-profile/ELUM"
+ },
+ "eleutherococcus-sieboldianus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90437-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eleutherococcus_sieboldianus"
+ },
+ "elodea-densa": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:431710-1",
+  "usda": "https://plants.usda.gov/plant-profile/ELDE3"
+ },
+ "elsholtzia-ciliata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90101-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Elsholtzia_ciliata",
+  "usda": "https://plants.usda.gov/plant-profile/ELCI"
+ },
+ "elymus-repens": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90320-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Elymus_repens",
+  "usda": "https://plants.usda.gov/plant-profile/ELRE4"
+ },
+ "epilobium-hirsutum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:611919-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Epilobium_hirsutum",
+  "usda": "https://plants.usda.gov/plant-profile/EPHI"
+ },
+ "epipactis-helleborine": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:633228-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Epipactis_helleborine",
+  "usda": "https://plants.usda.gov/plant-profile/EPHE"
+ },
+ "eragrostis-curvula": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1169955-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eragrostis_curvula",
+  "usda": "https://plants.usda.gov/plant-profile/ERCU2"
+ },
+ "eranthis-hyemalis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711189-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eranthis_hyemalis",
+  "usda": "https://plants.usda.gov/plant-profile/ERHY4"
+ },
+ "erigeron-bonariensis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:93603-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Erigeron_bonariensis",
+  "usda": "https://plants.usda.gov/plant-profile/ERBO4"
+ },
+ "eucommia-ulmoides": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554475-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eucommia_ulmoides"
+ },
+ "euonymus-alatus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30148396-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Euonymus_alatus",
+  "usda": "https://plants.usda.gov/plant-profile/EUAL13"
+ },
+ "euonymus-fortunei": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:160893-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Euonymus_fortunei",
+  "usda": "https://plants.usda.gov/plant-profile/EUFO5"
+ },
+ "euonymus-hamiltonianus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:160922-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Euonymus_hamiltonianus",
+  "usda": "https://plants.usda.gov/plant-profile/EUHA7"
+ },
+ "euphorbia-cyparissias": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:346205-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Euphorbia_cyparissias",
+  "usda": "https://plants.usda.gov/plant-profile/EUCY2"
+ },
+ "euphorbia-esula": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:346448-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Euphorbia_esula",
+  "usda": "https://plants.usda.gov/plant-profile/EUES"
+ },
+ "euphorbia-virgata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:348706-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Euphorbia_virgata",
+  "usda": "https://plants.usda.gov/plant-profile/EUVI7"
+ },
+ "fallopia-baldschuanica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:694561-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fallopia_baldschuanica",
+  "usda": "https://plants.usda.gov/plant-profile/FABA"
+ },
+ "fatoua-villosa": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:583157-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fatoua_villosa",
+  "usda": "https://plants.usda.gov/plant-profile/FAVI"
+ },
+ "festuca-filiformis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77083572-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Festuca_filiformis",
+  "usda": "https://plants.usda.gov/plant-profile/FEFI2"
+ },
+ "filipendula-ulmaria": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:724943-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Filipendula_ulmaria",
+  "usda": "https://plants.usda.gov/plant-profile/FIUL"
+ },
+ "froelichia-gracilis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1034070-2",
+  "usda": "https://plants.usda.gov/plant-profile/FRGR3"
+ },
+ "galega-officinalis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:495681-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Galega_officinalis",
+  "usda": "https://plants.usda.gov/plant-profile/GAOF"
+ },
+ "galinsoga-parviflora": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:208554-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Galinsoga_parviflora",
+  "usda": "https://plants.usda.gov/plant-profile/GAPA2"
+ },
+ "galium-aparine": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30007294-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Galium_aparine",
+  "usda": "https://plants.usda.gov/plant-profile/GAAP2"
+ },
+ "galium-odoratum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:750339-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Galium_odoratum",
+  "usda": "https://plants.usda.gov/plant-profile/GAOD3"
+ },
+ "glaucium-flavum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:673167-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Glaucium_flavum",
+  "usda": "https://plants.usda.gov/plant-profile/GLFL"
+ },
+ "glechoma-hederacea": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:447338-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Glechoma_hederacea",
+  "usda": "https://plants.usda.gov/plant-profile/GLHE2"
+ },
+ "glossostigma-cleistanthum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:961487-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Glossostigma_cleistanthum",
+  "usda": "https://plants.usda.gov/plant-profile/GLCL3"
+ },
+ "glyceria-maxima": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:404141-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Glyceria_maxima",
+  "usda": "https://plants.usda.gov/plant-profile/GLMA3"
+ },
+ "gomphocarpus-physocarpus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:97670-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gomphocarpus_physocarpus",
+  "usda": "https://plants.usda.gov/plant-profile/GOPH"
+ },
+ "gymnocoronis-spilanthoides": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:210933-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gymnocoronis_spilanthoides"
+ },
+ "helleborus-x-hybridus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711354-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Helleborus_orientalis",
+  "usda": "https://plants.usda.gov/plant-profile/HEOR3"
+ },
+ "hemarthria-altissima": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:404684-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hemarthria_altissima",
+  "usda": "https://plants.usda.gov/plant-profile/HEAL5"
+ },
+ "hemerocallis-fulva": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:536335-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hemerocallis_fulva",
+  "usda": "https://plants.usda.gov/plant-profile/HEFU"
+ },
+ "heracleum-mantegazzianum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:843084-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Heracleum_mantegazzianum",
+  "usda": "https://plants.usda.gov/plant-profile/HEMA17"
+ },
+ "hesperis-matronalis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:285087-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hesperis_matronalis",
+  "usda": "https://plants.usda.gov/plant-profile/HEMA3"
+ },
+ "hibiscus-tiliaceus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30143354-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hibiscus_tiliaceus",
+  "usda": "https://plants.usda.gov/plant-profile/HITI"
+ },
+ "hippophae-rhamnoides": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323851-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sea_buckthorn",
+  "usda": "https://plants.usda.gov/plant-profile/HIRH80"
+ },
+ "hottonia-palustris": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:701007-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hottonia_palustris"
+ },
+ "houttuynia-cordata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927252-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Houttuynia_cordata",
+  "usda": "https://plants.usda.gov/plant-profile/HOCO3"
+ },
+ "hyacinthoides-hispanica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:536678-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hyacinthoides_hispanica",
+  "usda": "https://plants.usda.gov/plant-profile/HYHI5"
+ },
+ "hydrangea-paniculata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791653-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hydrangea_paniculata",
+  "usda": "https://plants.usda.gov/plant-profile/HYPA"
+ },
+ "hydrilla-verticillata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:114224-3",
+  "usda": "https://plants.usda.gov/plant-profile/HYVE3"
+ },
+ "hydrocharis-morsus-ranae": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:431799-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hydrocharis_morsus-ranae",
+  "usda": "https://plants.usda.gov/plant-profile/HYMO6"
+ },
+ "hygrophila-polysperma": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:49756-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hygrophila_polysperma",
+  "usda": "https://plants.usda.gov/plant-profile/HYPO3"
+ },
+ "hypericum-perforatum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433719-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hypericum_perforatum",
+  "usda": "https://plants.usda.gov/plant-profile/HYPE"
+ },
+ "hypochaeris-glabra": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:225504-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hypochaeris_glabra",
+  "usda": "https://plants.usda.gov/plant-profile/HYGL2"
+ },
+ "ilex-crenata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:83193-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ilex_crenata",
+  "usda": "https://plants.usda.gov/plant-profile/ILCR2"
+ },
+ "impatiens-glandulifera": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30221088-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Impatiens_glandulifera",
+  "usda": "https://plants.usda.gov/plant-profile/IMGL"
+ },
+ "imperata-brasiliensis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:405808-1",
+  "usda": "https://plants.usda.gov/plant-profile/IMBR"
+ },
+ "imperata-cylindrica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30138371-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Imperata_cylindrica",
+  "usda": "https://plants.usda.gov/plant-profile/IMCY"
+ },
+ "ipomoea-aquatica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:268410-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ipomoea_aquatica",
+  "usda": "https://plants.usda.gov/plant-profile/IPAQ"
+ },
+ "iris-domestica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60438342-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Iris_domestica",
+  "usda": "https://plants.usda.gov/plant-profile/IRDO2"
+ },
+ "ischaemum-rugosum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:406281-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ischaemum_rugosum",
+  "usda": "https://plants.usda.gov/plant-profile/ISRU"
+ },
+ "jacobaea-vulgaris": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:226649-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jacobaea_vulgaris",
+  "usda": "https://plants.usda.gov/plant-profile/JAVU"
+ },
+ "kalopanax-septemlobus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90968-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kalopanax_septemlobus",
+  "usda": "https://plants.usda.gov/plant-profile/KASE"
+ },
+ "koelreuteria-paniculata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:783426-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Koelreuteria_paniculata",
+  "usda": "https://plants.usda.gov/plant-profile/KOPA"
+ },
+ "kolkwitzia-amabilis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:148523-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kolkwitzia_amabilis",
+  "usda": "https://plants.usda.gov/plant-profile/KOAM80"
+ },
+ "lactuca-muralis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60439779-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lactuca_muralis",
+  "usda": "https://plants.usda.gov/plant-profile/LAMU"
+ },
+ "lactuca-serriola": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:228255-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lactuca_serriola",
+  "usda": "https://plants.usda.gov/plant-profile/LASE"
+ },
+ "lagarosiphon-major": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:431822-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lagarosiphon_major",
+  "usda": "https://plants.usda.gov/plant-profile/LAMA15"
+ },
+ "lagerstroemia-indica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553576-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lagerstroemia_indica",
+  "usda": "https://plants.usda.gov/plant-profile/LAIN"
+ },
+ "lamium-amplexicaule": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:448797-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lamium_amplexicaule",
+  "usda": "https://plants.usda.gov/plant-profile/LAAM"
+ },
+ "lamium-galeobdolon": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60452701-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lamium_galeobdolon",
+  "usda": "https://plants.usda.gov/plant-profile/LAGA4"
+ },
+ "lamium-purpureum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:448939-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lamium_purpureum",
+  "usda": "https://plants.usda.gov/plant-profile/LAPU2"
+ },
+ "lepidium-latifolium": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:286262-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lepidium_latifolium",
+  "usda": "https://plants.usda.gov/plant-profile/LELA2"
+ },
+ "lespedeza-cuneata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:502431-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lespedeza_cuneata",
+  "usda": "https://plants.usda.gov/plant-profile/LECU"
+ },
+ "leucanthemum-vulgare": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30296198-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Leucanthemum_vulgare",
+  "usda": "https://plants.usda.gov/plant-profile/LEVU"
+ },
+ "ligustrum-japonicum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610001-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ligustrum_japonicum",
+  "usda": "https://plants.usda.gov/plant-profile/LIJA"
+ },
+ "ligustrum-obtusifolium": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610053-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ligustrum_obtusifolium",
+  "usda": "https://plants.usda.gov/plant-profile/LIOB"
+ },
+ "ligustrum-ovalifolium": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610056-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ligustrum_ovalifolium",
+  "usda": "https://plants.usda.gov/plant-profile/LIOV"
+ },
+ "ligustrum-sinense": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610100-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ligustrum_sinense",
+  "usda": "https://plants.usda.gov/plant-profile/LISI"
+ },
+ "ligustrum-vulgare": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610130-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ligustrum_vulgare",
+  "usda": "https://plants.usda.gov/plant-profile/LIVU"
+ },
+ "limnophila-sessiliflora": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:804361-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Limnophila_sessiliflora",
+  "usda": "https://plants.usda.gov/plant-profile/LISE3"
+ },
+ "limonium-binervosum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:686665-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Limonium_binervosum",
+  "usda": "https://plants.usda.gov/plant-profile/LIBI4"
+ },
+ "linaria-vulgaris": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325777-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Linaria_vulgaris",
+  "usda": "https://plants.usda.gov/plant-profile/LIVU2"
+ },
+ "liriope-muscari": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:537868-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Liriope_muscari",
+  "usda": "https://plants.usda.gov/plant-profile/LIMU6"
+ },
+ "liriope-spicata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:429757-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Liriope_spicata",
+  "usda": "https://plants.usda.gov/plant-profile/LISP10"
+ },
+ "litylenchus-crenatae": {
+  "wikipedia": "https://en.wikipedia.org/wiki/Litylenchus_crenatae_mccannii"
+ },
+ "lonicera-morrowii": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:148944-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lonicera_morrowii",
+  "usda": "https://plants.usda.gov/plant-profile/LOMO2"
+ },
+ "lonicera-tatarica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149131-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lonicera_tatarica",
+  "usda": "https://plants.usda.gov/plant-profile/LOTA"
+ },
+ "lonicera-x-bella": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:148633-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lonicera_%C3%97_bella"
+ },
+ "lonicera-xylosteum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149194-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lonicera_xylosteum",
+  "usda": "https://plants.usda.gov/plant-profile/LOXY"
+ },
+ "ludwigia-adscendens": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:144324-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ludwigia_adscendens"
+ },
+ "ludwigia-hexapetala": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:962549-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ludwigia_hexapetala",
+  "usda": "https://plants.usda.gov/plant-profile/LUHE5"
+ },
+ "ludwigia-peploides": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:613407-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ludwigia_peploides",
+  "usda": "https://plants.usda.gov/plant-profile/LUPE5"
+ },
+ "lupinus-polyphyllus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:504939-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lupinus_polyphyllus",
+  "usda": "https://plants.usda.gov/plant-profile/LUPO2"
+ },
+ "lycium-ferocissimum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:816442-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lycium_ferocissimum",
+  "usda": "https://plants.usda.gov/plant-profile/LYFE4"
+ },
+ "lysimachia-arvensis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77100386-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lysimachia_arvensis",
+  "usda": "https://plants.usda.gov/plant-profile/LYAR6"
+ },
+ "lysimachia-nummularia": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:701260-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lysimachia_nummularia",
+  "usda": "https://plants.usda.gov/plant-profile/LYNU"
+ },
+ "lysimachia-vulgaris": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:701414-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lysimachia_vulgaris",
+  "usda": "https://plants.usda.gov/plant-profile/LYVU"
+ },
+ "lythrum-alatum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553649-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lythrum_alatum",
+  "usda": "https://plants.usda.gov/plant-profile/LYAL4"
+ },
+ "lythrum-portula": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553777-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lythrum_portula",
+  "usda": "https://plants.usda.gov/plant-profile/LYPO4"
+ },
+ "lythrum-virgatum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553831-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lythrum_virgatum",
+  "usda": "https://plants.usda.gov/plant-profile/LYVI3"
+ },
+ "macleaya-cordata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:673258-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Macleaya_cordata",
+  "usda": "https://plants.usda.gov/plant-profile/MACO10"
+ },
+ "malus-hupehensis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:726310-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Malus_hupehensis",
+  "usda": "https://plants.usda.gov/plant-profile/MAHU2"
+ },
+ "malus-spp": {},
+ "malus-toringo": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60451760-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Malus_sargentii",
+  "usda": "https://plants.usda.gov/plant-profile/MATO6"
+ },
+ "malva-neglecta": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:561795-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Malva_neglecta",
+  "usda": "https://plants.usda.gov/plant-profile/MANE"
+ },
+ "marsilea-quadrifolia": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17145350-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marsilea_quadrifolia",
+  "usda": "https://plants.usda.gov/plant-profile/MAQU"
+ },
+ "medicago-lupulina": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:506268-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Medicago_lupulina",
+  "usda": "https://plants.usda.gov/plant-profile/MELU"
+ },
+ "melaleuca-quinquenervia": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:598073-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Melaleuca_quinquenervia",
+  "usda": "https://plants.usda.gov/plant-profile/MEQU"
+ },
+ "melasma-melampyroides": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:156346-2",
+  "usda": "https://plants.usda.gov/plant-profile/MEME4"
+ },
+ "melastoma-malabathricum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:570989-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Melastoma_malabathricum",
+  "usda": "https://plants.usda.gov/plant-profile/MEMA"
+ },
+ "mikania-cordata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:160848-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mikania_cordata",
+  "usda": "https://plants.usda.gov/plant-profile/MICO16"
+ },
+ "mikania-micrantha": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:161051-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mikania_micrantha",
+  "usda": "https://plants.usda.gov/plant-profile/MIMI5"
+ },
+ "mimosa-diplotricha": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:312750-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mimosa_diplotricha",
+  "usda": "https://plants.usda.gov/plant-profile/MIDI8"
+ },
+ "mimosa-invisa": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:508165-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mimosa_invisa",
+  "usda": "https://plants.usda.gov/plant-profile/MIIN80"
+ },
+ "mimosa-pigra": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:313003-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mimosa_pigra",
+  "usda": "https://plants.usda.gov/plant-profile/MIPI"
+ },
+ "miscanthus-sacchariflorus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60466443-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Miscanthus_sacchariflorus",
+  "usda": "https://plants.usda.gov/plant-profile/MISA"
+ },
+ "miscanthus-sinensis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:408768-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Miscanthus_sinensis",
+  "usda": "https://plants.usda.gov/plant-profile/MISI"
+ },
+ "morus-alba": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30051955-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Morus_alba",
+  "usda": "https://plants.usda.gov/plant-profile/MOAL"
+ },
+ "mosla-dianthera": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:452193-1",
+  "usda": "https://plants.usda.gov/plant-profile/MODI4"
+ },
+ "murdannia-keisak": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:172863-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Murdannia_keisak",
+  "usda": "https://plants.usda.gov/plant-profile/MUKE"
+ },
+ "myosotis-scorpioides": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119235-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Myosotis_scorpioides",
+  "usda": "https://plants.usda.gov/plant-profile/MYSC"
+ },
+ "myriophyllum-aquaticum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:166319-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Myriophyllum_aquaticum",
+  "usda": "https://plants.usda.gov/plant-profile/MYAQ2"
+ },
+ "myriophyllum-heterophyllum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430415-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Myriophyllum_heterophyllum",
+  "usda": "https://plants.usda.gov/plant-profile/MYHE2"
+ },
+ "myriophyllum-spicatum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430465-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Myriophyllum_spicatum",
+  "usda": "https://plants.usda.gov/plant-profile/MYSP2"
+ },
+ "najas-minor": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:603043-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Najas_minor",
+  "usda": "https://plants.usda.gov/plant-profile/NAMI"
+ },
+ "nandina-domestica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107544-1",
+  "usda": "https://plants.usda.gov/plant-profile/NADO"
+ },
+ "nassella-trichotoma": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:167243-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nassella_trichotoma",
+  "usda": "https://plants.usda.gov/plant-profile/NATR3"
+ },
+ "nasturtium-microphyllum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:287496-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nasturtium_microphyllum",
+  "usda": "https://plants.usda.gov/plant-profile/NAMI2"
+ },
+ "nasturtium-officinale": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:287534-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Watercress",
+  "usda": "https://plants.usda.gov/plant-profile/NAOF"
+ },
+ "neltuma-pallida": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77303755-1"
+ },
+ "neltuma-velutina": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:168112-2",
+  "usda": "https://plants.usda.gov/plant-profile/NEVE"
+ },
+ "nelumbo-lutea": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:605419-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nelumbo_lutea",
+  "usda": "https://plants.usda.gov/plant-profile/NELU"
+ },
+ "nelumbo-nucifera": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:605422-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nelumbo_nucifera",
+  "usda": "https://plants.usda.gov/plant-profile/NENU2"
+ },
+ "nitellopsis-obtusa": {
+  "wikipedia": "https://en.wikipedia.org/wiki/Nitellopsis_obtusa"
+ },
+ "nothoscordum-gracile": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:130726-3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nothoscordum_gracile",
+  "usda": "https://plants.usda.gov/plant-profile/NOGR3"
+ },
+ "nymphoides-hydrophylla": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:370200-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nymphoides_hydrophylla",
+  "usda": "https://plants.usda.gov/plant-profile/NYHY"
+ },
+ "nymphoides-peltata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:370207-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nymphoides_peltata",
+  "usda": "https://plants.usda.gov/plant-profile/NYPE"
+ },
+ "ocimum-x-africanum": {},
+ "oenanthe-javanica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:845307-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oenanthe_javanica",
+  "usda": "https://plants.usda.gov/plant-profile/OEJA2"
+ },
+ "onopordum-acanthium": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:235234-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Onopordum_acanthium",
+  "usda": "https://plants.usda.gov/plant-profile/ONAC"
+ },
+ "oplismenus-hirtellus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1004002-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oplismenus_hirtellus",
+  "usda": "https://plants.usda.gov/plant-profile/OPHI"
+ },
+ "oplismenus-undulatifolius": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:941386-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oplismenus_undulatifolius",
+  "usda": "https://plants.usda.gov/plant-profile/OPUN"
+ },
+ "ornithogalum-nutans": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:539382-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ornithogalum_nutans",
+  "usda": "https://plants.usda.gov/plant-profile/ORNU"
+ },
+ "ornithogalum-umbellatum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:539600-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ornithogalum_umbellatum",
+  "usda": "https://plants.usda.gov/plant-profile/ORUM"
+ },
+ "oryza-longistaminata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:410075-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oryza_longistaminata",
+  "usda": "https://plants.usda.gov/plant-profile/ORLO3"
+ },
+ "oryza-punctata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:410110-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oryza_punctata",
+  "usda": "https://plants.usda.gov/plant-profile/ORPU13"
+ },
+ "oryza-rufipogon": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:410115-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oryza_rufipogon",
+  "usda": "https://plants.usda.gov/plant-profile/ORRU"
+ },
+ "osmanthus-heterophyllus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610885-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Osmanthus_heterophyllus",
+  "usda": "https://plants.usda.gov/plant-profile/OSHE"
+ },
+ "ottelia-alismoides": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1080475-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ottelia_alismoides",
+  "usda": "https://plants.usda.gov/plant-profile/OTAL"
+ },
+ "pachysandra-terminalis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:353208-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pachysandra_terminalis",
+  "usda": "https://plants.usda.gov/plant-profile/PATE11"
+ },
+ "paspalum-scrobiculatum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:414702-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paspalum_scrobiculatum",
+  "usda": "https://plants.usda.gov/plant-profile/PASC6"
+ },
+ "pastinaca-sativa": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:845768-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Parsnip",
+  "usda": "https://plants.usda.gov/plant-profile/PASA2"
+ },
+ "perilla-frutescens": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:190343-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Perilla_frutescens",
+  "usda": "https://plants.usda.gov/plant-profile/PEFR4"
+ },
+ "persicaria-acuminata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:694896-1",
+  "usda": "https://plants.usda.gov/plant-profile/PEAC5"
+ },
+ "persicaria-cespitosa": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:694934-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Persicaria_cespitosa",
+  "usda": "https://plants.usda.gov/plant-profile/POCA49"
+ },
+ "petasites-japonicus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1067586-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Petasites_japonicus",
+  "usda": "https://plants.usda.gov/plant-profile/PEJA3"
+ },
+ "phalaris-arundinacea": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:415571-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Phalaris_arundinacea",
+  "usda": "https://plants.usda.gov/plant-profile/PHAR3"
+ },
+ "phragmites-australis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30337627-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Phragmites_australis",
+  "usda": "https://plants.usda.gov/plant-profile/PHAU7"
+ },
+ "phyllanthus-tenellus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:354756-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Phyllanthus_tenellus",
+  "usda": "https://plants.usda.gov/plant-profile/PHTE5"
+ },
+ "phyllanthus-urinaria": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:354815-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Phyllanthus_urinaria",
+  "usda": "https://plants.usda.gov/plant-profile/PHUR"
+ },
+ "phyllostachys-aurea": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:415983-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Phyllostachys_aurea",
+  "usda": "https://plants.usda.gov/plant-profile/PHAU8"
+ },
+ "phyllostachys-aureosulcata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:415984-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Phyllostachys_aureosulcata",
+  "usda": "https://plants.usda.gov/plant-profile/PHAU80"
+ },
+ "phyllostachys-dulcis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:415996-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Phyllostachys_dulcis",
+  "usda": "https://plants.usda.gov/plant-profile/PHDU3"
+ },
+ "phyllostachys-nuda": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:416033-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Phyllostachys_nuda"
+ },
+ "pilosella-caespitosa": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:238026-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pilosella_caespitosa"
+ },
+ "pinellia-ternata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:972483-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pinellia_ternata",
+  "usda": "https://plants.usda.gov/plant-profile/PITE"
+ },
+ "pinus-thunbergii": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263377-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pinus_thunbergii",
+  "usda": "https://plants.usda.gov/plant-profile/PITH2"
+ },
+ "pistia-stratiotes": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317684-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pistia",
+  "usda": "https://plants.usda.gov/plant-profile/PIST2"
+ },
+ "plantago-lanceolata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321285-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Plantago_lanceolata",
+  "usda": "https://plants.usda.gov/plant-profile/PLLA"
+ },
+ "plantago-major": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321286-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Plantago_major",
+  "usda": "https://plants.usda.gov/plant-profile/PLMA2"
+ },
+ "poa-compressa": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:204172-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Poa_compressa",
+  "usda": "https://plants.usda.gov/plant-profile/POCO"
+ },
+ "pohlia-filum": {
+  "usda": "https://plants.usda.gov/plant-profile/POFI11"
+ },
+ "polypogon-viridis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:418741-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Polypogon_viridis",
+  "usda": "https://plants.usda.gov/plant-profile/POVI9"
+ },
+ "pontederia-crassipes": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:310928-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pontederia_crassipes"
+ },
+ "populus-alba": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776573-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Populus_alba",
+  "usda": "https://plants.usda.gov/plant-profile/POAL7"
+ },
+ "portulaca-oleracea": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323270-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Portulaca_oleracea",
+  "usda": "https://plants.usda.gov/plant-profile/POOL"
+ },
+ "potamogeton-crispus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323116-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Potamogeton_crispus",
+  "usda": "https://plants.usda.gov/plant-profile/POCR3"
+ },
+ "potentilla-indica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:728289-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Potentilla_indica",
+  "usda": "https://plants.usda.gov/plant-profile/POIN5"
+ },
+ "pourthiaea-villosa": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:729390-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pourthiaea_villosa",
+  "usda": "https://plants.usda.gov/plant-profile/PHVI81"
+ },
+ "primula-japonica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:702109-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Primula_japonica",
+  "usda": "https://plants.usda.gov/plant-profile/PRJA2"
+ },
+ "prunus-avium": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30093848-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Prunus_avium",
+  "usda": "https://plants.usda.gov/plant-profile/PRAV"
+ },
+ "prunus-padus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:730076-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Prunus_padus",
+  "usda": "https://plants.usda.gov/plant-profile/PRPA5"
+ },
+ "prunus-sargentii": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:730239-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Prunus_sargentii"
+ },
+ "prunus-x-subhirtella": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:730318-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Prunus_%C3%97_subhirtella",
+  "usda": "https://plants.usda.gov/plant-profile/PRSU4"
+ },
+ "prunus-x-yedoensis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30119904-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Prunus_%C3%97_yedoensis"
+ },
+ "pueraria-montana": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:516708-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pueraria_montana",
+  "usda": "https://plants.usda.gov/plant-profile/PUMO"
+ },
+ "pyrus-calleryana": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:730740-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pyrus_calleryana",
+  "usda": "https://plants.usda.gov/plant-profile/PYCA80"
+ },
+ "ranunculus-lingua": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:713102-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ranunculus_lingua"
+ },
+ "ranunculus-repens": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:713678-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ranunculus_repens",
+  "usda": "https://plants.usda.gov/plant-profile/RARE3"
+ },
+ "reynoutria-sachalinensis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:696697-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Reynoutria_sachalinensis",
+  "usda": "https://plants.usda.gov/plant-profile/RESA2"
+ },
+ "reynoutria-x-bohemica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:928652-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bohemian_knotweed"
+ },
+ "rhamnus-cathartica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:718256-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rhamnus_cathartica",
+  "usda": "https://plants.usda.gov/plant-profile/RHCA3"
+ },
+ "rhamnus-davurica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:718301-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rhamnus_davurica",
+  "usda": "https://plants.usda.gov/plant-profile/RHDA"
+ },
+ "rhodotypos-scandens": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:731425-1",
+  "usda": "https://plants.usda.gov/plant-profile/RHSC3"
+ },
+ "robinia-pseudoacacia": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30034699-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Robinia_pseudoacacia",
+  "usda": "https://plants.usda.gov/plant-profile/ROPS"
+ },
+ "rorippa-amphibia": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:288622-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rorippa_amphibia",
+  "usda": "https://plants.usda.gov/plant-profile/ROAM"
+ },
+ "rosa-multiflora": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927374-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rosa_multiflora",
+  "usda": "https://plants.usda.gov/plant-profile/ROMU"
+ },
+ "rosa-rugosa": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927373-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rosa_rugosa",
+  "usda": "https://plants.usda.gov/plant-profile/RORU"
+ },
+ "rosa-wichuriana": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:734724-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rosa_lucieae",
+  "usda": "https://plants.usda.gov/plant-profile/ROWI"
+ },
+ "rottboellia-cochinchinensis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:909653-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rottboellia_cochinchinensis",
+  "usda": "https://plants.usda.gov/plant-profile/ROCO6"
+ },
+ "rubus-bifrons": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60449596-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rubus_bifrons",
+  "usda": "https://plants.usda.gov/plant-profile/RUBI6"
+ },
+ "rubus-caesius": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:735608-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rubus_caesius",
+  "usda": "https://plants.usda.gov/plant-profile/RUCA"
+ },
+ "rubus-discolor": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:736345-1",
+  "usda": "https://plants.usda.gov/plant-profile/RUDI2"
+ },
+ "rubus-fruticosus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:736933-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rubus_fruticosus",
+  "usda": "https://plants.usda.gov/plant-profile/RUFR80"
+ },
+ "rubus-moluccanus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:738460-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rubus_moluccanus",
+  "usda": "https://plants.usda.gov/plant-profile/RUMO4"
+ },
+ "rubus-nemoralis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:738594-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rubus_laciniatus",
+  "usda": "https://plants.usda.gov/plant-profile/RULA"
+ },
+ "rubus-parvifolius": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:738967-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rubus_parvifolius",
+  "usda": "https://plants.usda.gov/plant-profile/RUPA2"
+ },
+ "rumex-acetosella": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:224391-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rumex_acetosella",
+  "usda": "https://plants.usda.gov/plant-profile/RUAC3"
+ },
+ "rumex-crispus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:224413-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rumex_crispus",
+  "usda": "https://plants.usda.gov/plant-profile/RUCR"
+ },
+ "rumex-hypogaeus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77152626-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rumex_hypogaeus",
+  "usda": "https://plants.usda.gov/plant-profile/EMAU"
+ },
+ "rumex-obtusifolius": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:310739-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rumex_obtusifolius",
+  "usda": "https://plants.usda.gov/plant-profile/RUOB"
+ },
+ "rumex-spinosus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:697516-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rumex_spinosus",
+  "usda": "https://plants.usda.gov/plant-profile/RUSP9"
+ },
+ "saccharum-spontaneum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:420031-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Saccharum_spontaneum",
+  "usda": "https://plants.usda.gov/plant-profile/SASP"
+ },
+ "sagina-japonica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:156462-1",
+  "usda": "https://plants.usda.gov/plant-profile/SAJA2"
+ },
+ "sagittaria-sagittifolia": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30074004-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sagittaria_sagittifolia",
+  "usda": "https://plants.usda.gov/plant-profile/SASA7"
+ },
+ "salix-atrocinerea": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:777109-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Salix_atrocinerea",
+  "usda": "https://plants.usda.gov/plant-profile/SAAT2"
+ },
+ "salix-cinerea": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:301107-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Salix_cinerea",
+  "usda": "https://plants.usda.gov/plant-profile/SACI"
+ },
+ "salsola-vermiculata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:167146-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Caroxylon_vermiculatum",
+  "usda": "https://plants.usda.gov/plant-profile/SAVE6"
+ },
+ "salvia-glutinosa": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:456289-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Salvia_glutinosa",
+  "usda": "https://plants.usda.gov/plant-profile/SAGL12"
+ },
+ "salvia-nemorosa": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:456774-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Salvia_nemorosa",
+  "usda": "https://plants.usda.gov/plant-profile/SANE"
+ },
+ "salvinia-auriculata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17219800-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Salvinia_auriculata",
+  "usda": "https://plants.usda.gov/plant-profile/SAAU"
+ },
+ "salvinia-biloba": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17219820-1",
+  "usda": "https://plants.usda.gov/plant-profile/SABI9"
+ },
+ "salvinia-minima": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:227109-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Salvinia_minima",
+  "usda": "https://plants.usda.gov/plant-profile/SAMI7"
+ },
+ "salvinia-molesta": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17453700-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Salvinia_molesta",
+  "usda": "https://plants.usda.gov/plant-profile/SAMO5"
+ },
+ "schoenoplectiella-mucronata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77106233-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Schoenoplectiella_mucronata",
+  "usda": "https://plants.usda.gov/plant-profile/SCMU15"
+ },
+ "scilla-siberica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927545-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Scilla_siberica",
+  "usda": "https://plants.usda.gov/plant-profile/SCSI2"
+ },
+ "sesbania-punicea": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:518525-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sesbania_punicea",
+  "usda": "https://plants.usda.gov/plant-profile/SEPU7"
+ },
+ "setaria-pumila": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:421764-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Setaria_pumila",
+  "usda": "https://plants.usda.gov/plant-profile/SEPU8"
+ },
+ "silene-flos-cuculi": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:911444-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Silene_flos-cuculi",
+  "usda": "https://plants.usda.gov/plant-profile/SIFL5"
+ },
+ "silphium-perfoliatum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:236461-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Silphium_perfoliatum",
+  "usda": "https://plants.usda.gov/plant-profile/SIPE2"
+ },
+ "solanum-dulcamara": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:285213-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Solanum_dulcamara",
+  "usda": "https://plants.usda.gov/plant-profile/SODU"
+ },
+ "solanum-nigrum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30048260-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Solanum_nigrum",
+  "usda": "https://plants.usda.gov/plant-profile/SONI4"
+ },
+ "solanum-tampicense": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:821208-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Solanum_tampicense",
+  "usda": "https://plants.usda.gov/plant-profile/SOTA3"
+ },
+ "solanum-torvum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:821287-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Solanum_torvum",
+  "usda": "https://plants.usda.gov/plant-profile/SOTO4"
+ },
+ "solanum-viarum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:330693-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Solanum_viarum",
+  "usda": "https://plants.usda.gov/plant-profile/SOVI2"
+ },
+ "sonchus-oleraceus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:250268-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sonchus_oleraceus",
+  "usda": "https://plants.usda.gov/plant-profile/SOOL"
+ },
+ "sorbaria-sorbifolia": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1034036-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sorbaria_sorbifolia",
+  "usda": "https://plants.usda.gov/plant-profile/SOSO2"
+ },
+ "sorbus-aucuparia": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:741641-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sorbus_aucuparia",
+  "usda": "https://plants.usda.gov/plant-profile/SOAU"
+ },
+ "sorghum-bicolor": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:422090-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sorghum",
+  "usda": "https://plants.usda.gov/plant-profile/SOBI2"
+ },
+ "sorghum-halepense": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:422139-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Johnson_grass",
+  "usda": "https://plants.usda.gov/plant-profile/SOHA"
+ },
+ "sparganium-erectum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836758-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sparganium_erectum",
+  "usda": "https://plants.usda.gov/plant-profile/SPER"
+ },
+ "spermacoce-alata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:766585-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Spermacoce_alata",
+  "usda": "https://plants.usda.gov/plant-profile/SPAL3"
+ },
+ "spiraea-japonica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:742319-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Spiraea_japonica",
+  "usda": "https://plants.usda.gov/plant-profile/SPJA"
+ },
+ "stellaria-media": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:159330-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Stellaria_media",
+  "usda": "https://plants.usda.gov/plant-profile/STME2"
+ },
+ "stratiotes-aloides": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:431936-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Stratiotes_aloides",
+  "usda": "https://plants.usda.gov/plant-profile/STAL6"
+ },
+ "strombocarpa-reptans": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:519581-1"
+ },
+ "strombocarpa-strombulifera": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:519582-1"
+ },
+ "styphnolobium-japonicum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1119529-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Styphnolobium_japonicum",
+  "usda": "https://plants.usda.gov/plant-profile/STJA9"
+ },
+ "styrax-japonicus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:826818-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Styrax_japonicus",
+  "usda": "https://plants.usda.gov/plant-profile/STJA5"
+ },
+ "symplocos-paniculata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827233-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Symplocos_paniculata",
+  "usda": "https://plants.usda.gov/plant-profile/SYPA12"
+ },
+ "syringa-reticulata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:611156-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Syringa_reticulata",
+  "usda": "https://plants.usda.gov/plant-profile/SYRE2"
+ },
+ "tamarix-chinensis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828082-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tamarix_chinensis",
+  "usda": "https://plants.usda.gov/plant-profile/TACH2"
+ },
+ "taraxacum-officinale": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1003018-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Taraxacum_officinale",
+  "usda": "https://plants.usda.gov/plant-profile/TAOF"
+ },
+ "tetradium-daniellii": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:909756-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tetradium_daniellii",
+  "usda": "https://plants.usda.gov/plant-profile/TEDA"
+ },
+ "torilis-japonica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:849533-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Torilis_japonica",
+  "usda": "https://plants.usda.gov/plant-profile/TOJA"
+ },
+ "trapa-natans": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:614405-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Water_caltrop",
+  "usda": "https://plants.usda.gov/plant-profile/TRNA"
+ },
+ "trapeliopsis-granulosa": {
+  "usda": "https://plants.usda.gov/plant-profile/TRGR14"
+ },
+ "triadica-sebifera": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:256588-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Triadica_sebifera",
+  "usda": "https://plants.usda.gov/plant-profile/TRSE6"
+ },
+ "tridax-procumbens": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:257735-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tridax_procumbens",
+  "usda": "https://plants.usda.gov/plant-profile/TRPR5"
+ },
+ "trifolium-repens": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:523626-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Trifolium_repens",
+  "usda": "https://plants.usda.gov/plant-profile/TRRE3"
+ },
+ "tripidium-ravennae": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77075505-1",
+  "usda": "https://plants.usda.gov/plant-profile/TRRA2"
+ },
+ "tussilago-farfara": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:256904-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tussilago",
+  "usda": "https://plants.usda.gov/plant-profile/TUFA"
+ },
+ "typha-laxmannii": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836872-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Typha_laxmannii"
+ },
+ "typha-minima": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20003722-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Typha_minima"
+ },
+ "ulmus-pumila": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:303333-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ulmus_pumila",
+  "usda": "https://plants.usda.gov/plant-profile/ULPU2"
+ },
+ "urochloa-panicoides": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:426270-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Urochloa_panicoides",
+  "usda": "https://plants.usda.gov/plant-profile/URPA"
+ },
+ "urtica-dioica": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:260630-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Urtica_dioica",
+  "usda": "https://plants.usda.gov/plant-profile/URDI"
+ },
+ "valeriana-officinalis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:860012-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Valerian_(herb)",
+  "usda": "https://plants.usda.gov/plant-profile/VAOF"
+ },
+ "verbascum-thapsus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:770183-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Verbascum_thapsus",
+  "usda": "https://plants.usda.gov/plant-profile/VETH"
+ },
+ "viburnum-opulus": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326268-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Viburnum_opulus",
+  "usda": "https://plants.usda.gov/plant-profile/VIOP"
+ },
+ "viburnum-plicatum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149876-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Viburnum_plicatum",
+  "usda": "https://plants.usda.gov/plant-profile/VIPL"
+ },
+ "viburnum-sieboldii": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149928-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Viburnum_sieboldii",
+  "usda": "https://plants.usda.gov/plant-profile/VISI"
+ },
+ "vicia-cracca": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30263827-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vicia_cracca",
+  "usda": "https://plants.usda.gov/plant-profile/VICR"
+ },
+ "vinca-major": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:82697-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vinca_major",
+  "usda": "https://plants.usda.gov/plant-profile/VIMA"
+ },
+ "vincetoxicum-hirundinaria": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:102810-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vincetoxicum_hirundinaria",
+  "usda": "https://plants.usda.gov/plant-profile/VIHI3"
+ },
+ "vincetoxicum-nigrum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1088174-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vincetoxicum_nigrum",
+  "usda": "https://plants.usda.gov/plant-profile/VINI3"
+ },
+ "vincetoxicum-rossicum": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60456000-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vincetoxicum_rossicum",
+  "usda": "https://plants.usda.gov/plant-profile/VIRO9"
+ },
+ "vitex-rotundifolia": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:865973-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vitex_rotundifolia",
+  "usda": "https://plants.usda.gov/plant-profile/VIRO80"
+ },
+ "wisteria-floribunda": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:525791-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wisteria_floribunda",
+  "usda": "https://plants.usda.gov/plant-profile/WIFL"
+ },
+ "wisteria-sinensis": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60459148-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Wisteria_sinensis",
+  "usda": "https://plants.usda.gov/plant-profile/WISI"
+ },
+ "zanthoxylum-simulans": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776025-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zanthoxylum_simulans",
+  "usda": "https://plants.usda.gov/plant-profile/ZASI2"
+ },
+ "zelkova-serrata": {
+  "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:858079-1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zelkova_serrata",
+  "usda": "https://plants.usda.gov/plant-profile/ZESE80"
+ }
+}

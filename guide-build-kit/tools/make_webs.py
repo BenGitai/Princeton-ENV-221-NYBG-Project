@@ -50,12 +50,16 @@ def cascade_web(sp, c, src):
     return {"id": sp["id"], "title": cap(sp["common_names"][0]), "generated_from": src, "nodes": nodes, "edges": edges}
 
 def rule_web(sp, all_species, R):
-    name = cap(sp["common_names"][0] if sp["common_names"] else sp["forest_plan"]["common_name"])
-    prov = sp["provenance"]
+    name = cap(sp["common_names"][0] if sp.get("common_names") else sp["forest_plan"]["common_name"])
+    prov = sp.get("provenance") or {}
     srcname = lambda path: prov.get("forest_plan") if path.startswith("forest_plan") else prov.get("info_page")
+    voices = sp.get("voices") or []
+    vtext = [(s, v["source"]) for v in voices for t in v.get("text", []) for s in sentences(t)]
+    lead = get(sp, "forest_plan.summary") or get(sp, "info_page.impact")
     nodes = [{"id": "invader", "name": name, "short": name, "group": "invader", "x": 196, "y": 300,
-              "quote": (sentences(get(sp, "forest_plan.summary") or get(sp, "info_page.impact")) or [""])[0],
-              "source": srcname("forest_plan.summary" if get(sp, "forest_plan.summary") else "info_page.impact"),
+              "quote": (sentences(lead) or [vtext[0][0] if vtext else ""])[0],
+              "source": srcname("forest_plan.summary" if get(sp, "forest_plan.summary") else "info_page.impact") if lead
+                        else (vtext[0][1] if vtext else ""),
               "species": sp["id"], "step": "The invader"}]
     edges, hit = [], set()
     used = {"left": [], "right": []}
@@ -84,13 +88,19 @@ def rule_web(sp, all_species, R):
                              {"from": "invader", "to": r["id"], "sign": "harm", "label": r["label"], "source": srcname(path)})
                 break
     ctrl = get(sp, R["manager"]["field"])
+    steam = next(((s, src) for s, src in vtext if re.search(r"steam|remov|cover crop|replant", s, re.I)), None)
+    if not ctrl and steam:   # NYBG staff describing how the Garden manages it (content/nybg-voices.json)
+        M = R["manager"]
+        nodes.append({"id": "manager", "name": "NYBG gardeners", "short": "NYBG gardeners", "group": M["group"], "x": 196, "y": 470,
+                      "quote": steam[0], "source": steam[1], "shared": M["shared"], "step": "Holds it back"})
+        edges.append({"from": "manager", "to": "invader", "sign": "harm", "label": M["label"], "source": steam[1]})
     if ctrl:
         M = R["manager"]
         nodes.append({"id": "manager", "name": M["name"], "short": M["name"], "group": M["group"], "x": 196, "y": 470,
                       "quote": sentences(ctrl)[0], "source": prov.get("forest_plan"), "shared": M["shared"], "step": "Holds it back"})
         edges.append({"from": "manager", "to": "invader", "sign": "harm", "label": M["label"], "source": prov.get("forest_plan")})
     # cross-links: species whose Forest Plan text names this one, or that this one names
-    me = [n.lower() for n in sp["common_names"] + [get(sp, "forest_plan.common_name")] if n]
+    me = [n.lower() for n in (sp.get("common_names") or []) + [get(sp, "forest_plan.common_name")] if n]
     slots = [(196, 96), (300, 60), (92, 60)]
     for other in all_species:
         if other["id"] == sp["id"] or not other.get("forest_plan"):
@@ -117,8 +127,10 @@ if __name__ == "__main__":
     tour = json.load(open(os.path.join(kit, "content/tour.json")))
     by_id = {s["id"]: s for s in species}
     webs = []
-    for stop in tour["stops"]:
-        sp = by_id.get(stop.get("species"))
+    # Tour species first, then species that left the tour but keep their web (tour.json "former_webs").
+    ids = [s.get("species") for s in tour["stops"] if s.get("species")] + tour.get("former_webs", [])
+    for sid in dict.fromkeys(ids):
+        sp = by_id.get(sid)
         if not sp:
             continue
         if sp.get("cascade"):

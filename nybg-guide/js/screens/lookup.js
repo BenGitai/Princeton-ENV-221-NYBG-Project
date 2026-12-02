@@ -32,8 +32,7 @@
       var more = h('div', { class: 'lk-more' }, moreBtn);
       var empty = C.placeholder('No species match. Try a common name, a scientific name or a synonym.', { read: false, class: 'lk-empty' });
       moreBtn.addEventListener('click', function () { st.limit += PAGE; refreshList(); });
-      var listScroll = h('div', { class: 'scroll' }, rows, empty, more,
-        h('p', { class: 'lk-note' }, 'Dots: how many of our 4 sources cover each species.'));
+      var listScroll = h('div', { class: 'scroll' }, rows, empty, more);
       var list = h('section', { class: 'lk-list', 'aria-label': 'Species list' },
         h('div', { class: 'screen-head', style: 'padding-bottom: 8px' },
           h('div', { class: 'head-row' }, h('h1', { class: 'h1' }, 'Species lookup'), countEl),
@@ -54,16 +53,12 @@
       function row(e) {
         var tags = [];
         if (e.tour_stop) tags.push(h('span', { class: 'tag tag-stop' }, 'Stop ' + e.tour_stop));
-        if (e.category) tags.push(h('span', { class: 'tag tag-cat' }, 'Category ' + e.category));
         if (e.kind !== 'plant') tags.push(h('span', { class: 'tag tag-pest' }, e.kind === 'pest' ? 'Pest' : 'Disease'));
-        var parts = [!!e.forest_plan, !!e.info_page, !!e.cascade, !!e.public];
-        var n = parts.filter(Boolean).length;
         return h('li', null, h('a', { class: 'row', href: '#/species/' + encodeURIComponent(e.id), 'data-id': e.id },
           h('span', { class: 'row-text' },
             h('span', { class: 'row-name' }, S.name(e)),
             h('span', { class: 'row-sci' }, e.scientific_name),
             tags.length ? h('span', { class: 'row-tags' }, tags) : null),
-          h('span', { class: 'dots', role: 'img', 'aria-label': n + ' of 4 sources' }, parts.map(function (on) { return h('span', { class: on ? 'on' : '' }); })),
           NYBG.icon('chevRight', 18, { style: 'flex: none; color: var(--ink-soft)' })));
       }
 

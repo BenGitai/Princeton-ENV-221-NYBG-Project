@@ -4,8 +4,8 @@
      #/stop/N           stop N (phones: the stop page; wide screens: map + stop panel)
      #/species/<id>     species page (inside the lookup screen: list + page side by side when wide)
      #/lookup?q=&filter=  species lookup
-     #/layers/<id>      forest layers for a tour species
-     #/quest            Garden Escape Quest
+     #/layers/<id>      (retired) opens Home with the garlic mustard example under "Why it matters"
+     #/quest            Garden Escape Quest ("My finds"; not in the menu)
      #/hub              Take it home
      #/guide, #/guide/<section>   How to use this guide (scrolls to a section)
    When the new route belongs to the screen already shown, the screen updates in place
@@ -35,7 +35,7 @@
       case 'stop': return { name: 'map', nav: 'map', params: { view: 'stop', n: Number(b) || 1 } };
       case 'species': return { name: 'lookup', nav: 'species', params: { open: b || null } };
       case 'lookup': return { name: 'lookup', nav: 'species', params: { open: null, q: query.q, filter: query.filter } };
-      case 'layers': return { name: 'layers', nav: 'layers', params: { id: b || null } };
+      case 'layers': return { name: 'home', nav: 'home', params: { example: true } }; // old links: Home, example open
       case 'quest': return { name: 'quest', nav: 'quest', params: {} };
       case 'hub': return { name: 'hub', nav: 'hub', params: {} };
       case 'guide': return { name: 'guide', nav: 'guide', params: { section: b || null } };

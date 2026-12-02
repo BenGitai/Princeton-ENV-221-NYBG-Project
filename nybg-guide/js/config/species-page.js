@@ -77,6 +77,11 @@
       }
     },
     {
+      id: 'observe', slot: 'head',
+      when: function () { return true; },
+      render: function (sp) { return C.observe(sp); }
+    },
+    {
       id: 'read-aloud', slot: 'head',
       when: function () { return true; },
       render: function () { return C.readAloud(); }
@@ -145,19 +150,33 @@
       }
     },
     {
-      id: 'about', slot: 'main', title: 'About this species', readTitle: false,
-      when: function (sp) { return !S.hasPageText(sp); },
-      render: function () {
-        // Fills in when a Forest Plan entry, an info-page slide (content/info-pages/*.pptx) or a <name>-cascade.html page is added.
-        return C.placeholder('Only the NYBG list covers this species so far.');
+      /* Little text of our own: point to reference databases instead (build/learn_more.json, fetch_learn_more.py).
+         USDA PLANTS and Kew's Plants of the World Online when either has a page; Wikipedia only when neither does. */
+      id: 'about', slot: 'main', title: 'Learn more about this species',
+      when: function (sp) { return !S.hasPageText(sp) && S.learnMore(sp).length > 0; },
+      render: function (sp) {
+        return [
+          h('p', { 'data-read': '' }, 'Our sources do not describe this species yet. These references do:'),
+          h('ul', { class: 'learn' }, S.learnMore(sp).map(function (l) {
+            return h('li', null, h('a', { class: 'learn-link', href: l.url, target: '_blank', rel: 'noopener' },
+              h('span', { class: 'learn-text' }, h('span', { class: 'learn-name' }, l.name), h('span', { class: 'learn-sub' }, l.sub)),
+              NYBG.icon('external', 18), h('span', { class: 'sr-only' }, '(opens in a new tab)')));
+          }))
+        ];
       },
-      source: function (sp) { return S.source(sp, 'names') || 'NYBG invasive species list 2026'; }
+      /* No reference page found either (a few hybrids and misspelled names): say so. */
+      placeholder: function (sp) {
+        if (S.hasPageText(sp)) return null;
+        return h('section', { class: 'sp-text', 'data-section': 'about' },
+          h('h3', { class: 'h3' }, 'About this species'),
+          C.placeholder('Only the NYBG list covers this species so far.'));
+      }
     },
 
     /* ---------- side column ---------- */
     {
       id: 'checklist', slot: 'side',
-      when: function () { return true; },
+      when: function (sp) { return S.checklist(sp).items.length > 0; }, // no checklist in the sources: no section
       render: function (sp) { return C.checklist(sp); }
     },
     {
@@ -183,16 +202,26 @@
       }
     },
     {
-      id: 'layers', slot: 'side',
-      when: function (sp) { return !!S.web(sp.id); },
+      /* NYBG Plant Tracker: where this species grows in the living collection (build/living_collection.json). */
+      id: 'living', slot: 'side',
+      when: function (sp) { return !!S.living(sp); },
       render: function (sp) {
-        return h('a', { class: 'layers-card', href: '#/layers/' + sp.id },
-          C.webView.thumb(S.web(sp.id)),
-          h('span', { class: 'layers-card-text' },
-            h('span', { class: 'layers-card-kicker' }, 'Explore the ripple effects'),
-            h('span', { class: 'layers-card-title' }, S.name(sp) + ': forest layers'),
-            h('span', { class: 'layers-card-sub' }, 'A diagram of who this invader harms and helps, from canopy trees down to soil fungi. Tap any species in it to read how they are linked.')),
-          NYBG.icon('arrowRight', 20, { style: 'flex: none; color: var(--moss-light)' }));
+        var L = S.living(sp), pub = L.plants.filter(function (p) { return p.public; });
+        var places = [];
+        pub.forEach(function (p) { if (places.indexOf(p.location) < 0) places.push(p.location); });
+        var hidden = L.plants.length - pub.length;
+        return h('section', { class: 'living', 'aria-label': 'In NYBG’s living collection' },
+          h('div', { class: 'living-head' },
+            h('span', { class: 'living-ic', 'aria-hidden': 'true' }, NYBG.icon('herbarium', 22)),
+            h('h3', { class: 'h3', 'data-read': '' }, 'In NYBG’s living collection')),
+          h('p', { class: 'living-text', 'data-read': '' }, 'NYBG’s records list ' + L.plants.length + ' living plant' + (L.plants.length === 1 ? '' : 's') +
+            ' of this species' + (L.plants.some(function (p) { return p.name !== sp.scientific_name; }) ? ' (including garden varieties)' : '') + '.' +
+            (places.length ? ' Where to see ' + (L.plants.length === 1 ? 'it' : 'them') + ':' : '')),
+          places.length ? h('ul', { class: 'living-list' }, places.slice(0, 6).map(function (pl) { return h('li', { 'data-read': '' }, pl); })) : null,
+          hidden > 0 ? h('p', { class: 'living-note' }, hidden + ' more in greenhouses or areas closed to visitors.') : null,
+          h('a', { class: 'living-link', href: L.url, target: '_blank', rel: 'noopener' }, 'See ' + (L.plants.length === 1 ? 'it' : 'them') + ' on Plant Tracker', NYBG.icon('external', 16),
+            h('span', { class: 'sr-only' }, '(opens in a new tab)')),
+          C.sourceLine('NYBG Plant Tracker, living plants' + (S.livingChecked() ? ' (checked ' + S.livingChecked() + ')' : '')));
       }
     },
     {

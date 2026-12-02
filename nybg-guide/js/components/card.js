@@ -5,7 +5,7 @@
 
   NYBG.components.card = {
     tile: function (t) {
-      return h('a', { class: 'tile', href: t.href },
+      return h('a', { class: 'tile' + (t.tone ? ' tone-' + t.tone : ''), href: t.href },
         NYBG.icon(t.icon, 26, { style: 'color: var(' + t.color + ')' }),
         h('span', { class: 'tile-title' }, t.title),
         h('span', { class: 'tile-sub' }, t.sub));

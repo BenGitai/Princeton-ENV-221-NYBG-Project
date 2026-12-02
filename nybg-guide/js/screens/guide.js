@@ -27,14 +27,13 @@
   function anatomy() {
     var rows = [
       ['photo', 'Photo', 'with who took it, and where (often inside the Garden)'],
-      ['flag', 'Status', 'NYBG Category 1 (spreading here) or Category 2 (do not buy), plus state and regional lists'],
-      ['list', 'What it is · Why it matters', 'how it spreads and the harm it does, quoted from the sources'],
+      ['flag', 'Status', 'NYBG’s high-risk list, New York State and regional lists, and whether NYBG grows it in its collection'],
+      ['list', 'What it is · Why it matters', 'how it spreads and the harm it does, quoted from the sources; species with less to read link to the USDA PLANTS Database, Kew’s Plants of the World Online or Wikipedia'],
       ['tree', 'Threat to the Thain Forest · How NYBG manages it', 'from NYBG’s Forest Plan, when it covers the species'],
-      ['check', 'Spot-it checklist', 'tick the features you can see; three ticks at a tour stop adds it to your Quest'],
+      ['check', 'Spot-it checklist', 'when our sources have one: tick the features you can see; three ticks at a tour stop adds it to your finds'],
       ['calendar', 'When to look', 'a 12-month strip of when it is in flower in New York, and whether now is a good time'],
       ['seedling', 'Plant these instead', 'native plants with a similar look or role, for your own garden'],
-      ['layers', 'Forest layers', 'tour species only: a diagram of its ripple effects through the forest'],
-      ['target', 'iNaturalist · NYBG herbarium', 'recent sightings in the Garden, and NYBG’s pressed specimens'],
+      ['target', 'Observe on iNaturalist · NYBG herbarium', 'see sightings in the Garden or add your own, and NYBG’s pressed specimens'],
       ['book', 'Sources for this page', 'every section names where its words come from']
     ];
     return h('ol', { class: 'gd-anatomy', 'aria-label': 'What a species page shows, top to bottom' }, rows.map(function (r) {
@@ -49,7 +48,7 @@
       var intro = S.landing().intro || {};
       var tourCount = S.speciesStops().length;
       var toc = [['about', 'About'], ['map', 'Map & stops'], ['species', 'Species pages'], ['lookup', 'Species lookup'],
-        ['layers', 'Forest layers'], ['quest', 'Quest'], ['hub', 'At home'], ['tips', 'Tips']];
+        ['quest', 'My finds'], ['hub', 'At home'], ['tips', 'Tips']];
 
       var root = h('div', { class: 'scr' }, h('div', { class: 'scroll gd-scroll' },
         h('header', { class: 'gd-hero' }, h('div', { class: 'wrap gd-hero-in' },
@@ -72,37 +71,31 @@
             'NYBG’s Garden Map with ' + S.stops().length + ' numbered stops joined by a dashed walking route. Pink pins are invaders to find.',
             [['Tap a pin', 'to preview its stop, then open it for the full page.'],
              ['Pinch or use + and −', 'to zoom; “List view” shows every stop in order.'],
-             ['“I found it”', 'marks a stop as found. Your progress shows on Home and in the Quest (saved on this device only).'],
+             ['“I found it”', 'marks a stop as found. Your progress shows on Home and under “My finds” (saved on this device only).'],
+             ['“Observe on iNaturalist”', 'on each stop shows recent sightings of that species in the Garden, and lets you add your own.'],
              ['On a computer,', 'the map and the stop page sit side by side.']],
             [['Open the map', '#/map']]),
 
           part('species', 'species', 'Species & stop pages',
             'Every stop on the walk opens that invader’s species page. The same page layout is used for all ' + S.count() + ' species, so once you know one you know them all. From top to bottom:',
-            null, [['See an example: garlic mustard', '#/stop/4']]),
+            null, [['See an example: ' + (S.speciesStops()[0] ? S.stopName(S.speciesStops()[0]).toLowerCase() : 'a stop'), '#/stop/' + ((S.speciesStops()[0] || {}).n || 2)]]),
           anatomy(),
           h('p', { class: 'gd-note' }, 'A dashed box in [brackets] marks something our sources do not cover yet, and names the file that would fill it.'),
 
           part('lookup', 'search', 'Species lookup',
             'Search the whole NYBG list by common name, scientific name or synonym.',
-            [['Filters', 'narrow the list: on the tour, has a full page, Category 1 or 2, pests & diseases.'],
-             ['Dots', 'beside each name show how many of our 4 main sources cover it: more dots, more to read.'],
-             ['Category 1', 'means invasive locally, in and around the Garden.'],
-             ['Category 2', 'means NYBG advises: do not buy or plant it.']],
+            [['Filters', 'narrow the list: on the tour, has a full page, pests & diseases, in the living collection.'],
+             ['Species with less to read', 'link to the USDA PLANTS Database and Kew’s Plants of the World Online (or Wikipedia) to learn more.']],
             [['Search all species', '#/lookup']]),
 
-          part('layers', 'layers', 'Forest layers',
-            'Invasive species do not act alone. Each forest-layers diagram follows one tour invader through the Thain Family Forest, from the canopy trees overhead down to the soil underfoot, and shows who it harms, who it helps, and who depends on whom.',
-            [['Tap any circle', 'to read a short quote, with its source, explaining that link.'],
-             ['Arrow styles', 'mean different things: solid pink harms, dashed gold helps, dotted green are partners.'],
-             ['“Also in”', 'jumps to another invader’s web that shares the same species, so you can see how the problems connect.'],
-             ['Find it', 'on any tour species page (the dark green “Forest layers” card) or in the top menu on a computer.']],
-            [['Open forest layers', '#/layers']]),
 
-          part('quest', 'quest', 'Garden Escape Quest',
-            'Your scavenger-hunt log. It lists the ' + tourCount + ' invaders on the walk and which ones you have found.',
-            [['Mark finds', 'here, on the map, or by ticking 3 features on a stop’s spot-it checklist.'],
-             ['Share sightings', 'with scientists through NYBG’s iNaturalist project (link on the Quest page).']],
-            [['Open the Quest', '#/quest']]),
+          part('quest', 'flag', 'My finds',
+            'Your scavenger-hunt log, opened from “My finds” on Home or the counter on the map. It lists the ' + tourCount + ' invaders on the walk and which ones you have found.',
+            [['“High risk”', 'stops are the species NYBG names as its highest-risk invaders, placed where people most often record them growing wild in the Garden.'],
+             ['“Living collection”', 'stops are invasive plants NYBG still grows in its collections, placed at the plant’s spot on NYBG’s Plant Tracker.'],
+             ['Mark finds', 'here, on the map, or by ticking 3 features on a stop’s spot-it checklist.'],
+             ['Share sightings', 'with scientists through NYBG’s iNaturalist project (link on the My finds page).']],
+            [['Open my finds', '#/quest']]),
 
           part('hub', 'hub', 'At home',
             'Many invaders arrived as garden plants and are still sold today. This page explains why your own choices matter and pairs popular invasive ornamentals with native plants that look similar.',
@@ -113,7 +106,7 @@
 
           part('tips', 'star', 'Tips',
             null,
-            [['Read aloud:', 'the ▶ button on a stop reads the page to you; Home has a switch to start it automatically when you arrive.'],
+            [['Read aloud:', 'the ▶ button on a stop reads the page to you; the switch at the top of Home (off until you turn it on) starts it automatically when you arrive at a stop.'],
              ['Works offline:', 'once loaded, the guide keeps working without a signal (iNaturalist photos need a connection).'],
              ['Your progress', 'stays in this browser; nothing is sent anywhere.'],
              ['Lost?', 'Home is always one tap away, and this guide is under “Guide” / “How to use”.']],

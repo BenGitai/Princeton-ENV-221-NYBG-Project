@@ -24,7 +24,7 @@
             h('blockquote', { 'data-read': '' }, '“' + q.text + '”'),
             h('figcaption', { class: 'source' }, 'Source: ' + q.source));
         }),
-        C.card.link({ href: '#/quest', invader: true, title: 'Join the Garden Escape Quest' }),
+        C.card.link({ href: '#/map', invader: true, title: 'Start the hunt on the map' }),
         C.card.link({ href: '#/lookup', icon: 'search', title: 'Look up any invasive species' }));
     } else {
       body = h('div', { class: 'place-body tight' },

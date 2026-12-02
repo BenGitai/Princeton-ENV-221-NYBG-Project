@@ -12,6 +12,8 @@ Steps (each step is its own script, so any one can be rerun or replaced):
      extract_public_sources.py sources/public/ documents     -> build/public_sources.json
      build_species.py        NYBG list + all of the above  -> build/species.json
   5. make_webs.py            species.json + content/web-rules.json -> build/webs.json
+     refresh_species.py      content/nybg-voices.json + tour.json -> build/species.json (works without the workbook)
+     fetch_plant_tracker.py  NYBG Plant Tracker -> build/living_collection.json
      fetch_inat.py           iNaturalist API -> build/inat.json (photos, flowering months), build/inat_natives.json
   6. bundle_site_data.py     build/ + content/ -> nybg-guide/data/guide-data.js + nybg-guide/assets/
 Nothing in this pipeline writes or paraphrases text: it only copies and tags it.
@@ -57,9 +59,14 @@ run(py, os.path.join(T, "fetch_public_photos.py"), KIT)
 run(py, os.path.join(T, "extract_public_sources.py"), KIT)
 XLSX = os.path.join(ROOT, "NYBG Resources", "Appendix5_Categories1&2_ForStaffHub_2026.xlsx")
 run(py, os.path.join(T, "build_species.py"), KIT, XLSX, os.path.join(B, "species.json"))
+run(py, os.path.join(T, "refresh_species.py"), KIT)
 run(py, os.path.join(T, "make_webs.py"), KIT)
 # iNaturalist: openly licensed photos (nearest to the Garden first) and flowering months; only missing species are fetched
 run(py, os.path.join(T, "fetch_inat.py"), KIT)
 run(py, os.path.join(T, "fetch_inat.py"), KIT, "--natives")
+# NYBG Plant Tracker: which invasive species are planted in the living collection, and where
+run(py, os.path.join(T, "fetch_plant_tracker.py"), KIT)
+# "Learn more" links: USDA PLANTS, Kew Plants of the World Online, or Wikipedia
+run(py, os.path.join(T, "fetch_learn_more.py"), KIT)
 run(py, os.path.join(T, "bundle_site_data.py"), KIT, os.path.join(ROOT, "nybg-guide"))
 print("Done. Outputs in guide-build-kit/build/ and nybg-guide/data/")
