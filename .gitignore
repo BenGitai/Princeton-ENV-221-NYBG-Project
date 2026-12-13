@@ -17,6 +17,9 @@ NYBG Brand Guidelines*.pdf
 # never commit these, even inside the allowed folders
 *.zip
 __pycache__/
+node_modules/
+/guide-build-kit/tools/voice/texts.json
+/guide-build-kit/tools/voice/samples/
 .DS_Store
 Thumbs.db
 

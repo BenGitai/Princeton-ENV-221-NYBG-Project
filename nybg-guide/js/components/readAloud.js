@@ -4,12 +4,56 @@
    Only the information is marked: titles, headings, paragraphs, checklist items, quotes, natives,
    swaps. Source lines, photo credits, subtitles, placeholders, links and controls are not marked,
    so they are never read.
-   Uses the browser's Web Speech API only: no recordings, no added narration. */
+   Voice: each passage is looked up, by a hash of its exact on-screen text, among the clips recorded
+   from that same text by guide-build-kit/tools/voice (audio/voice/, listed in audio/voice-manifest.js).
+   A passage with no clip (new or live text, or a clip that fails to load) is spoken by the browser's
+   Web Speech API instead, so the words are always the page's own: no added narration. */
 (function () {
   'use strict';
   var NYBG = window.NYBG, h = NYBG.h;
   var synth = window.speechSynthesis || null;
-  var supported = !!(synth && window.SpeechSynthesisUtterance);
+  var canSynth = !!(synth && window.SpeechSynthesisUtterance);
+
+  /* ---------- recorded clips ---------- */
+  var voice = NYBG.voice || null; // set by audio/voice-manifest.js (generated); absent = browser voice only
+  var clipSet = null;
+  function clips() {
+    if (clipSet) return clipSet;
+    clipSet = {};
+    if (voice && voice.keys) voice.keys.split(' ').forEach(function (k) { if (k) clipSet[k] = true; });
+    return clipSet;
+  }
+  /* cyrb53 hash of the text with whitespace collapsed. guide-build-kit/tools/voice/make_voice.mjs
+     names the clip files with the same function: change one, change the other. */
+  function clipKey(text) {
+    var str = String(text).replace(/\s+/g, ' ').trim();
+    var h1 = 0xdeadbeef, h2 = 0x41c6ce57;
+    for (var i = 0; i < str.length; i++) {
+      var ch = str.charCodeAt(i);
+      h1 = Math.imul(h1 ^ ch, 2654435761);
+      h2 = Math.imul(h2 ^ ch, 1597334677);
+    }
+    h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+    h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+    return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(36);
+  }
+  function clipUrl(text) {
+    var k = clipKey(text);
+    return clips()[k] ? (voice.dir || 'audio/voice/') + k + '.' + (voice.ext || 'mp3') : null;
+  }
+  var canClip = !!(voice && voice.keys && window.Audio);
+  var supported = canSynth || canClip;
+  var audio = null;     // one element for the whole app: once a tap has started it, later clips may follow
+  var preloader = null; // fetches the next clip while this one plays
+  function audioEl() {
+    if (!audio) { audio = new Audio(); audio.preload = 'auto'; }
+    return audio;
+  }
+  function quiet() {
+    if (!audio) return;
+    audio.onended = audio.onerror = null;
+    try { audio.pause(); } catch (e) { /* ignore */ }
+  }
 
   /* ---------- the speech controller (one at a time for the whole app) ---------- */
   var session = null; // {owner, parts:[{el,text}], i, paused, utter}
@@ -17,7 +61,7 @@
   function emit() { listeners.forEach(function (fn) { fn(session); }); }
 
   function pickVoice() {
-    if (!supported) return null;
+    if (!canSynth) return null;
     var vs = synth.getVoices() || [];
     var en = vs.filter(function (v) { return /^en(-|_|$)/i.test(v.lang); });
     // Local voices avoid Chrome's cut-off of long utterances on network voices.
@@ -39,20 +83,52 @@
     if (!part.el.isConnected) { finish(s); return; }
     // Read the element's text as it is now, so a late update (e.g. a live count) is spoken as shown.
     var text = part.el.textContent.replace(/\s+/g, ' ').trim() || part.text;
+    mark(part.el);
+    var url = canClip ? clipUrl(text) : null;
+    if (url) playClip(s, url, text); else speakSynth(s, text);
+    emit();
+  }
+
+  function next(s) { if (session === s) { s.i++; speakPart(s); } }
+
+  /* A recorded clip. If it cannot load, the browser voice reads this one passage instead. */
+  function playClip(s, url, text) {
+    var a = audioEl();
+    s.mode = 'clip';
+    s.utter = null;
+    a.onended = function () { next(s); };
+    a.onerror = function () { if (session === s) speakSynth(s, text); };
+    a.src = url;
+    var p = a.play();
+    if (p && p.catch) p.catch(function (err) {
+      if (session !== s || s.mode !== 'clip' || a.src.indexOf(url) < 0) return;
+      // Autoplay without a tap (e.g. "read each stop aloud when I arrive") can be refused.
+      if (err && err.name === 'NotAllowedError') { s.blocked = true; finish(s); }
+    });
+    var after = s.parts[s.i + 1];
+    var nextUrl = after && clipUrl(after.text);
+    if (nextUrl) {
+      if (!preloader) { preloader = new Audio(); preloader.preload = 'auto'; }
+      preloader.src = nextUrl;
+    }
+  }
+
+  function speakSynth(s, text) {
+    if (!canSynth) { next(s); return; }
+    quiet();
+    s.mode = 'synth';
     var u = new SpeechSynthesisUtterance(text);
     u.lang = 'en-US';
     var v = pickVoice();
     if (v) u.voice = v;
-    u.onend = function () { if (session === s && s.utter === u) { s.i++; speakPart(s); } };
+    u.onend = function () { if (session === s && s.utter === u) next(s); };
     u.onerror = function (ev) {
       if (session !== s || s.utter !== u) return;
       if (ev && (ev.error === 'not-allowed' || ev.error === 'audio-busy' || ev.error === 'synthesis-unavailable')) { s.blocked = true; finish(s); return; }
       if (ev && (ev.error === 'interrupted' || ev.error === 'canceled')) return;
-      s.i++; speakPart(s);
+      next(s);
     };
     s.utter = u; // keep a reference: some browsers drop events of collected utterances
-    mark(part.el);
-    emit();
     synth.speak(u);
   }
 
@@ -60,6 +136,7 @@
     if (session !== s) return;
     var blocked = s.blocked;
     session = null;
+    quiet();
     mark(null);
     emit();
     if (blocked && s.owner && s.owner.onBlocked) s.owner.onBlocked();
@@ -85,20 +162,27 @@
       if (!supported) return;
       NYBG.speech.stop();
       if (!parts.length) return;
-      session = { owner: owner, parts: parts, i: 0, paused: false };
-      synth.cancel();
+      session = { owner: owner, parts: parts, i: 0, paused: false, mode: null };
+      if (canSynth) synth.cancel();
       speakPart(session);
     },
     pause: function () {
       if (!session || session.paused) return;
       session.paused = true;
-      synth.pause();
+      if (session.mode === 'clip') { try { audio.pause(); } catch (e) { /* ignore */ } }
+      else synth.pause();
       emit();
     },
     resume: function () {
       if (!session || !session.paused) return;
       var s = session;
       s.paused = false;
+      if (s.mode === 'clip') {
+        var p = audio.play();
+        if (p && p.catch) p.catch(function () { /* stays where it is; play can be tapped again */ });
+        emit();
+        return;
+      }
       synth.resume();
       emit();
       // Some engines (Android Chrome) cannot resume: speak the current part again.
@@ -107,15 +191,17 @@
     stop: function () {
       if (!session) return;
       session = null;
-      try { synth.cancel(); } catch (e) { /* ignore */ }
+      quiet();
+      try { if (canSynth) synth.cancel(); } catch (e) { /* ignore */ }
       mark(null);
       emit();
     },
     session: function () { return session; },
+    clipUrl: function (text) { return canClip ? clipUrl(text) : null; },
     subscribe: function (fn) { listeners.push(fn); return function () { listeners = listeners.filter(function (x) { return x !== fn; }); }; },
     collect: collect
   };
-  if (supported && synth.addEventListener) synth.addEventListener('voiceschanged', function () { /* voices load lazily */ });
+  if (canSynth && synth.addEventListener) synth.addEventListener('voiceschanged', function () { /* voices load lazily */ });
   window.addEventListener('pagehide', function () { NYBG.speech.stop(); });
 
   /* ---------- the player ---------- */

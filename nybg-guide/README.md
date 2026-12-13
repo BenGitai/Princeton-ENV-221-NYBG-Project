@@ -139,6 +139,32 @@ Everything in `nybg-guide/` and `guide-build-kit/` is public. It holds facts and
   with their sources. The policy document mentioned in feedback is not in the repository; passages from it
   can be added here once it is public.
 
+### Read-aloud voice
+
+The clips are recorded on your computer with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), an
+open-source (Apache 2.0) text-to-speech model: a synthetic voice, with no account, key or cost. Needs
+Node.js. The first run downloads the model (about 330 MB).
+
+```
+cd guide-build-kit/tools/voice
+npm install
+node make_voice.mjs
+```
+
+The script opens the site, collects every passage the player can read on every stop and species page (in
+each of the 12 months, because some lines name the current month), records the ones that have no clip yet,
+deletes clips whose text is gone, and rewrites `nybg-guide/audio/voice-manifest.js`. **Run it after any
+content change** (after `build_data.py`): until then the changed passages are read by the browser voice
+while the rest keep the recorded one. A full recording takes about 40 minutes; an update takes seconds.
+
+- Another voice: `node make_voice.mjs --force --voice af_bella` (the voices are listed in Kokoro's
+  [VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md); the default is `af_heart`).
+- A quick test: `node make_voice.mjs --force --only "garlic mustard"` records only matching passages.
+- Pronunciation: the voice is given the page's words. `speakable()` in the script only turns marks into
+  speech (`·` to a pause, `April–May` to "April to May", `cm` to "centimeters"). Add a rule there if a
+  word is said wrong, then rerun with `--force --only "<the word>"`.
+- No clips at all (browser voice only): delete `nybg-guide/audio/`.
+
 ### Windows notes
 
 - `build_data.py` re-runs itself in UTF-8 mode, because Windows Python reads files as cp1252 by default.
@@ -154,6 +180,8 @@ Plain HTML, CSS and JavaScript. No framework and no build step. Classic `<script
 index.html              loads everything in order
 data/guide-data.js      NYBG.data = {species, webs, shared_nodes, tour, links, assets}  (generated)
 data/nurseries.js       placeholder nurseries
+audio/voice-manifest.js the list of read-aloud clips (generated)
+audio/voice/            one .mp3 per read-aloud passage, named by a hash of its text (generated)
 assets/                 photos, garden-map-2025.png (NYBG's Garden Map), forest-layers-bg.svg (copied by the pipeline)
 css/tokens.css          every color, font, radius and spacing value (NYBG brand palette and type roles)
 css/base.css            reset, app shell, focus rings, reduced motion
@@ -176,8 +204,10 @@ bar and multi-column layouts (map + 480px stop panel, lookup list + page, web + 
 species page queries its own width (760px), so inside the 480px map panel it stays one column.
 
 **Read-aloud** reads the `textContent` of the visible elements marked `data-read` on the current
-page, in on-screen order, with the browser's speech engine. So it can never say anything that isn't
-on the page. Only the information is marked: names, status, headings, paragraphs, checklist items,
+page, in on-screen order. So it can never say anything that isn't on the page. Each passage is played
+from a clip recorded from that exact text (`audio/voice/`, found by a hash of the text; see "Read-aloud
+voice" below). A passage with no clip, such as new text or a clip that fails to load, is spoken by the
+browser's own speech engine instead. Only the information is marked: names, status, headings, paragraphs, checklist items,
 quotes, natives and swaps. Source lines, photo credits, subtitles, placeholders, links and controls are
 not marked, so they are never read. Speech stops when the page changes.
 

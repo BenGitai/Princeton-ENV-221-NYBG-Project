@@ -43,4 +43,6 @@ its source, and the site cites the source under each section.
 - **Cornell IPM:** the native alternatives in `guide-build-kit/content/cornell-alternatives.json`, from
   *Invasive Ornamental Plant Alternatives* (Eshenaur & Bachman, 2015, updated 2017), credited on each page.
 - **iNaturalist:** "When to look" months, counted from research-grade observations in New York State.
+- **Read-aloud voice:** synthetic, recorded with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M)
+  (open source, Apache 2.0) by `guide-build-kit/tools/voice/make_voice.mjs`. It reads the page's own text.
 - **Map and forest-layer artwork:** made for this project (`guide-build-kit/*.svg`).

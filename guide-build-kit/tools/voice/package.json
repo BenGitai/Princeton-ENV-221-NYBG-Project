@@ -1,0 +1,14 @@
+{
+  "name": "nybg-guide-voice",
+  "private": true,
+  "description": "Pre-records the read-aloud clips for nybg-guide with Kokoro (open-source, runs locally).",
+  "scripts": {
+    "texts": "node make_voice.mjs --texts-only",
+    "voice": "node make_voice.mjs"
+  },
+  "dependencies": {
+    "@breezystack/lamejs": "^1.2.7",
+    "jsdom": "^25.0.1",
+    "kokoro-js": "^1.2.1"
+  }
+}
