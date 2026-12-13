@@ -163,7 +163,17 @@ while the rest keep the recorded one. A full recording takes about 40 minutes; a
 - Pronunciation: the voice is given the page's words. `speakable()` in the script only turns marks into
   speech (`·` to a pause, `April–May` to "April to May", `cm` to "centimeters"). Add a rule there if a
   word is said wrong, then rerun with `--force --only "<the word>"`.
+- All 28 English voices, to choose by ear: `node make_samples.mjs`, then open `samples/voices.html`.
+- A human narrator: `node make_voice.mjs --texts-only` writes `texts.json` (every passage with its `key`).
+  Save each recording as `nybg-guide/audio/voice/<key>.mp3` and run `node make_voice.mjs` to rebuild the
+  list. Passages you have not recorded get the synthetic voice. Existing clips are never overwritten
+  unless you pass `--force`, so do not use `--force` once human recordings are in place.
+- Another voice service: replace the `tts.generate(...)` call in `make_voice.mjs`; the rest stays the same.
 - No clips at all (browser voice only): delete `nybg-guide/audio/`.
+
+How the clips are found: the player hashes each passage's on-screen text (`clipKey` in
+`js/components/readAloud.js`) and plays `audio/voice/<hash>.mp3` if `audio/voice-manifest.js` lists it.
+`make_voice.mjs` uses the same function to name the files, so the two copies must stay identical.
 
 ### Windows notes
 
@@ -188,7 +198,7 @@ css/base.css            reset, app shell, focus rings, reduced motion
 css/components.css      one block per component
 css/screens.css         one block per screen; container queries at 900px (screens) and 760px (species page)
 js/ns.js                namespace, DOM helpers, icons
-js/state.js             localStorage: quest progress, checklist ticks, read-aloud setting (all in try/catch)
+js/state.js             localStorage: quest progress, checklist ticks, read-aloud setting, off by default (all in try/catch)
 js/store.js             the only code that reads NYBG.data
 js/router.js            hash routes; back/forward; stops speech on every page change
 js/config/nav.js        the one list behind the top bar and the tab bar
@@ -209,7 +219,8 @@ from a clip recorded from that exact text (`audio/voice/`, found by a hash of th
 voice" below). A passage with no clip, such as new text or a clip that fails to load, is spoken by the
 browser's own speech engine instead. Only the information is marked: names, status, headings, paragraphs, checklist items,
 quotes, natives and swaps. Source lines, photo credits, subtitles, placeholders, links and controls are
-not marked, so they are never read. Speech stops when the page changes.
+not marked, so they are never read. Speech stops when the page changes. Sound never starts by itself: the player waits for a tap, and the
+Home setting "Read each stop aloud when I arrive" is off until the visitor turns it on.
 
 ## Publishing
 

@@ -18,6 +18,42 @@ repository. Regenerating the data needs them next to these folders. The site its
 
 Every push to `main` republishes the site (`.github/workflows/pages.yml`).
 
+## Handing the project to NYBG
+
+Start with **[HANDOFF.md](HANDOFF.md)**. It is written for NYBG staff: what the project is, how to run and
+publish it, how to change content, how the read-aloud voice was made and how to make your own, and what
+needs review before the guide goes public.
+
+- **Hosting:** the site is the `nybg-guide/` folder and nothing else. Upload it to any web server, or
+  fork this repository and turn on GitHub Pages (Settings > Pages > Source: GitHub Actions).
+- **Changing content:** edit a file in `guide-build-kit/content/`, then run
+  `python guide-build-kit/tools/build_data.py` and `node make_voice.mjs` (in `guide-build-kit/tools/voice`).
+  The pipeline also needs two NYBG documents that are not in this repository; NYBG already has them (it
+  supplied them to the student team). The references the students compiled themselves are optional.
+  HANDOFF.md lists the file names and where to put them.
+- **The one rule:** no text on the site is hand-written. Everything is copied word for word from a cited source.
+- **With an AI assistant:** [CLAUDE.md](CLAUDE.md) gives Claude Code the project's rules, layout and
+  commands, so you can ask for changes in plain language.
+
+## Read-aloud voice
+
+Every stop and species page can be read aloud. The player stays silent until the visitor presses play,
+and "Read each stop aloud when I arrive" is off by default.
+
+- **What it is:** a synthetic voice, recorded ahead of time. One MP3 per passage of on-screen text
+  (2,367 clips, about 154 minutes, 54 MB) in `nybg-guide/audio/voice/`.
+- **How it was made:** with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), a free open-source
+  text-to-speech model (Apache 2.0), voice `af_heart`, run on a laptop by
+  `guide-build-kit/tools/voice/make_voice.mjs`. No account, key or cost, and no text leaves the computer.
+- **How it stays honest:** each clip is named by a hash of the exact text it was recorded from, and the
+  player looks clips up from what is on the page. If the text changes, the old clip no longer matches and
+  the browser's own voice reads that passage until the recorder is rerun. It cannot say words that are
+  not on the page.
+- **Make your own:** `cd guide-build-kit/tools/voice`, `npm install`, `node make_voice.mjs`. To hear
+  all 28 English voices first, run `node make_samples.mjs` and open `samples/voices.html`; then
+  `node make_voice.mjs --force --voice <name>`. HANDOFF.md also covers pronunciation fixes, recording a
+  human narrator (for example an NYBG educator) for some or all passages, and using a commercial voice service.
+
 
 ## Content and credits
 
