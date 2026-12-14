@@ -40,7 +40,7 @@ nybg-guide/                 the website (this folder alone is what gets publishe
   js/router.js              hash routes; stops speech on every route change
   js/config/                nav.js, home.js, species-page.js (section registry: add an entry, it appears on every species page)
   js/components/            one file per component (readAloud.js is the voice player)
-  js/screens/               home map stop species lookup layers quest hub guide
+  js/screens/               home map stop species lookup quest hub guide
   debug.html                prints what the store returns
 guide-build-kit/
   content/*.json            HAND-EDITED inputs: tour, id-checklists, nybg-voices, landing, links,
@@ -54,14 +54,14 @@ claude-code-handoff/        the original design mockup; reference only, do not e
 ```
 
 Routes: `#/` home, `#/map`, `#/map/N`, `#/stop/N`, `#/species/<id>`, `#/lookup?q=&filter=`,
-`#/layers/<id>`, `#/quest`, `#/hub`, `#/guide`, `#/guide/<section>`. Species ids are in `guide-build-kit/build/species.json`.
+`#/layers/<id>` (retired: opens Home with the garlic mustard example), `#/quest`, `#/hub`, `#/guide`, `#/guide/<section>`. Species ids are in `guide-build-kit/build/species.json`.
 
 ## Commands
 
 ```
 # Rebuild the site data (run from the repository root; needs the private source files, see below)
 python guide-build-kit/tools/build_data.py
-#   ends with: "site data: 40 species, 8 webs, ... -> nybg-guide/data/guide-data.js"
+#   ends with: "site data: ... -> nybg-guide/data/guide-data.js"
 
 # Rerecord read-aloud clips for any new or changed text (run after every content change)
 cd guide-build-kit/tools/voice && npm install && node make_voice.mjs
@@ -96,7 +96,7 @@ for f in nybg-guide/js/*.js nybg-guide/js/*/*.js nybg-guide/data/*.js; do node -
 - **`clipKey` exists twice, in `readAloud.js` and in `make_voice.mjs`, and the two must stay identical.**
 - `make_voice.mjs` loads the site in jsdom, visits every stop and species page for each of the 12 months
   (some lines contain the month), records missing passages with Kokoro-82M (`kokoro-js`, voice `af_heart`,
-  open source, runs locally on CPU, about 30 minutes for all 2,367 clips), deletes clips whose text is
+  open source, runs locally on CPU, about 30 minutes for all 2,526 clips), deletes clips whose text is
   gone, and rewrites the manifest. Existing clips are kept unless `--force`.
   Flags: `--texts-only`, `--force`, `--voice <id>`, `--only "<text>"`, `--speed`, `--kbps`.
 - `speakable()` in `make_voice.mjs` is the only place text is altered for speech (marks to pauses,
@@ -119,11 +119,11 @@ for f in nybg-guide/js/*.js nybg-guide/js/*/*.js nybg-guide/data/*.js; do node -
 
 ## Known open items (do not "fix" by inventing content)
 
-- 8 of 10 tour stops are unconfirmed on the ground (`verify` in `tour.json`).
+- 11 of 12 tour stops (stops 2 to 12) are unconfirmed on the ground (`verify` in `tour.json`).
 - Placeholders: walk time `[~75 min]`, weekly sightings `[###]`, nurseries, and
-  "[native range not in sources]" on 382 list-only species (this one is inside a `data-read` element, so
+  "[native range not in sources]" on 383 species (this one is inside a `data-read` element, so
   the player reads it aloud; whether to keep that is NYBG's decision).
-- The At home page has `data-read` marks but no player.
+- The At home page has no read-aloud player.
 - Brand fonts are stand-ins until NYBG supplies its licensed font files.
 - The site does not tell visitors the voice is synthetic.
 - The full generated list is at the end of `nybg-guide/README.md`.

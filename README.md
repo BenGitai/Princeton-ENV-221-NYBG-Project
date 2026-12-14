@@ -41,7 +41,7 @@ Every stop and species page can be read aloud. The player stays silent until the
 and "Read each stop aloud when I arrive" is off by default.
 
 - **What it is:** a synthetic voice, recorded ahead of time. One MP3 per passage of on-screen text
-  (2,367 clips, about 154 minutes, 54 MB) in `nybg-guide/audio/voice/`.
+  (2,526 clips, about 168 minutes, 58 MB) in `nybg-guide/audio/voice/`.
 - **How it was made:** with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), a free open-source
   text-to-speech model (Apache 2.0), voice `af_heart`, run on a laptop by
   `guide-build-kit/tools/voice/make_voice.mjs`. No account, key or cost, and no text leaves the computer.

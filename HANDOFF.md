@@ -20,10 +20,11 @@ is still open. You do not need to be a programmer for most of it.
 | `README.md`, `nybg-guide/README.md` | The technical documentation. `nybg-guide/README.md` is the detailed one: every kind of content change is listed there. |
 | `CLAUDE.md` | Instructions for an AI coding assistant (see [Working with an AI assistant](#working-with-an-ai-assistant)). |
 
-What the site does: a 10-stop walking tour on NYBG's Garden Map, a page for each of the 421 species on
-NYBG's 2026 invasive list (40 with full sourced text, 381 with list data only), a species lookup, "forest
-layers" diagrams for the tour species, a scavenger hunt, native alternatives to plant at home, and a
-read-aloud player on every stop and species page.
+What the site does: a walking tour on NYBG's Garden Map (12 stops: an introduction, 10 plant stops and a
+"Take it home" stop), a page for each of the 421 species on NYBG's 2026 invasive list (38 with sourced
+text, 383 with list data only), a species lookup, a "forest layers" diagram for garlic mustard on the Home
+page, a scavenger hunt, native alternatives to plant at home, and a read-aloud player on every stop and
+species page.
 
 **The one rule the project was built on:** no species text on the site is hand-written. Every sentence is
 copied word for word from a named source by the pipeline, and every section shows its source. Where no
@@ -46,7 +47,7 @@ The site is only static files, so any host works.
   (`.github/workflows/pages.yml`). To run it under NYBG's own GitHub account, fork or transfer the
   repository, then set Settings > Pages > Source to "GitHub Actions" once.
 - **On NYBG's own web server:** upload the contents of `nybg-guide/`. Nothing else is needed. It is about
-  70 MB, of which about 54 MB is the read-aloud audio.
+  75 MB, of which about 58 MB is the read-aloud audio.
 
 ## Change the content
 
@@ -111,8 +112,8 @@ passage, and highlights the passage being read. It never says anything that is n
   a free open-source text-to-speech model (Apache 2.0 license), using its `af_heart` voice. It ran on a
   student laptop: no account, no API key, no cost, and no text was sent to any outside service.
 - **How it was made.** `guide-build-kit/tools/voice/make_voice.mjs` opens the site, collects every passage
-  the player can read on all 431 stop and species pages (in each of the 12 months, because some lines name
-  the current month), and records one MP3 per unique passage: 2,367 clips, about 154 minutes, 54 MB, in
+  the player can read on all 433 stop and species pages (in each of the 12 months, because some lines name
+  the current month), and records one MP3 per unique passage: 2,526 clips, about 168 minutes, 58 MB, in
   `nybg-guide/audio/voice/`. Each file is named by a hash of the passage's exact text, which is how the
   player finds it.
 - **If text changes,** that passage no longer matches its clip and the visitor's browser reads it in its
@@ -140,8 +141,8 @@ Run with no options, it records only what is missing, which takes seconds after 
 3. **Use a human narrator, such as an NYBG educator.** Run `node make_voice.mjs --texts-only`. It writes
    `texts.json`: every passage with its `key`. Record each passage and save it as
    `nybg-guide/audio/voice/<key>.mp3`, then run `node make_voice.mjs` once to rebuild the list of clips.
-   You do not have to record all 2,367: the recorder fills in whatever is missing with the synthetic
-   voice, and it never overwrites an existing clip unless you pass `--force`. A sensible start is the 10
+   You do not have to record all 2,526: the recorder fills in whatever is missing with the synthetic
+   voice, and it never overwrites an existing clip unless you pass `--force`. A sensible start is the 12
    tour stops. Do not use `--force` afterwards, or the human recordings are replaced.
 4. **Use a commercial voice service** (ElevenLabs, OpenAI, Google, Azure). Replace the `tts.generate(...)`
    call in `make_voice.mjs` with a call to that service; everything else (collecting passages, file names,
@@ -158,12 +159,12 @@ that disclosed, add a line near the player or on the "How to use" page.
 `nybg-guide/README.md` ends with a generated list, "Open items for Eve", that is rewritten on every
 pipeline run. The main points:
 
-- **Stop locations.** 8 of the 10 stops are marked "Spot to confirm": someone should walk the route and
+- **Stop locations.** 11 of the 12 stops (stops 2 to 12) are marked "Spot to confirm": someone should walk the route and
   confirm each plant is really there, then set `verify` in `tour.json`.
 - **Text filled from public sources.** 14 species have sections copied from U.S. government publications
   rather than NYBG's own documents. They are listed for review.
 - **Placeholders.** The walk time (`[~75 min]`), the weekly sightings count, the nurseries, and the native
-  range on 382 list-only species pages ("[native range not in sources]", which the player also reads aloud).
+  range on 383 species pages ("[native range not in sources]", which the player also reads aloud).
 - **Photos.** 411 of 421 species have an openly licensed photo, chosen automatically from iNaturalist.
   Please spot-check them for correct identification. They are loaded from iNaturalist, not stored here.
 - **Fonts.** The site uses free stand-ins (Chonburi, Source Serif 4) for NYBG's licensed brand fonts (NY
