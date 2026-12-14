@@ -40,7 +40,6 @@
       write('ticks', all);
     },
 
-    /* "Read each stop aloud when I arrive" (on by default, as in the mockup) */
     /* The welcome pop-up (js/components/intro.js) shows until it has been closed once. */
     introSeen: function () { return !!read('introSeen', false); },
     setIntroSeen: function () { write('introSeen', true); },
