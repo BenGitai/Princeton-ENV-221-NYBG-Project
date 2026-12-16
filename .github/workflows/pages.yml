@@ -1,4 +1,5 @@
-# Publishes nybg-guide/ to GitHub Pages on every push to main.
+# Publishes nybg-guide/ to GitHub Pages on every push to main, but only after the safety check passes.
+# If the check fails, nothing is published and the live site stays as it was.
 # One-time setup on GitHub: Settings > Pages > Build and deployment > Source: "GitHub Actions".
 name: Publish site
 
@@ -7,23 +8,43 @@ on:
     branches: [main]
   workflow_dispatch:
 
+# Least privilege: the check only reads the code; only the deploy job may publish.
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
-  deploy:
+  check:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Safety check (guide-build-kit/tools/check_site.mjs)
+        run: node guide-build-kit/tools/check_site.mjs
+
+  deploy:
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

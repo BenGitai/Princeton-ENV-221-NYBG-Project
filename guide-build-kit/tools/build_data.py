@@ -69,4 +69,8 @@ run(py, os.path.join(T, "fetch_plant_tracker.py"), KIT)
 # "Learn more" links: USDA PLANTS, Kew Plants of the World Online, or Wikipedia
 run(py, os.path.join(T, "fetch_learn_more.py"), KIT)
 run(py, os.path.join(T, "bundle_site_data.py"), KIT, os.path.join(ROOT, "nybg-guide"))
+# Safety check: the same one GitHub runs before publishing (.github/workflows/pages.yml)
+print("$ node guide-build-kit/tools/check_site.mjs")
+if subprocess.run(["node", os.path.join(T, "check_site.mjs")]).returncode:
+    sys.exit("The safety check found problems (listed above). Fix them before publishing; GitHub will not publish until they are fixed.")
 print("Done. Outputs in guide-build-kit/build/ and nybg-guide/data/")

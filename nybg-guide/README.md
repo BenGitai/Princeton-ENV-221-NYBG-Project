@@ -253,7 +253,9 @@ Home setting "Read each stop aloud when I arrive" is off until the visitor turns
 The repository root (the `NY Botanical Gardens` folder) has a `.gitignore` that only lets `nybg-guide/`,
 `guide-build-kit/` and `claude-code-handoff/` into git, so the raw source files stay local.
 `.github/workflows/pages.yml` publishes `nybg-guide/` to GitHub Pages on every push to `main`
-(one-time setting: Settings > Pages > Source: GitHub Actions). The site works from any static host
+(one-time setting: Settings > Pages > Source: GitHub Actions), but only after the safety check
+`node guide-build-kit/tools/check_site.mjs` passes. Run the same check yourself before pushing; see
+"Safety guardrails" in the root `README.md`. The site works from any static host
 because it uses no server and no `fetch()` of local files.
 
 ## Open items for Eve (generated)

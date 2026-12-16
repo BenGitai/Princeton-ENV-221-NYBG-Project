@@ -1,0 +1,30 @@
+# Runs the safety check on every pull request and on pushes to branches other than main,
+# so problems show up before anything is merged. Publishing is done by pages.yml.
+name: Check site
+
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Safety check (guide-build-kit/tools/check_site.mjs)
+        run: node guide-build-kit/tools/check_site.mjs

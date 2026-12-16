@@ -6,12 +6,22 @@
   var PREFIX = 'nybg-guide.';
   var memory = {};
 
+  /* Saved values must have the same shape as their default (a plain object for found stops and ticks,
+     true/false for settings). Anything else (an old format, a hand edit, another site's data) is ignored. */
+  function sameKind(v, fallback) {
+    if (fallback !== null && typeof fallback === 'object') return v !== null && typeof v === 'object' && !Array.isArray(v);
+    return typeof v === typeof fallback;
+  }
+
   function read(key, fallback) {
     try {
       var raw = window.localStorage.getItem(PREFIX + key);
-      if (raw != null) return JSON.parse(raw);
+      if (raw != null) {
+        var v = JSON.parse(raw);
+        if (sameKind(v, fallback)) return v;
+      }
     } catch (e) { /* storage blocked or bad JSON: use memory */ }
-    return key in memory ? memory[key] : fallback;
+    return key in memory && sameKind(memory[key], fallback) ? memory[key] : fallback;
   }
 
   function write(key, value) {
@@ -31,10 +41,10 @@
     },
 
     /* Spot-it checklist ticks: ticks[speciesId][itemIndex] = true */
-    ticks: function (id) { return read('ticks', {})[id] || {}; },
+    ticks: function (id) { var t = read('ticks', {})[id]; return t && typeof t === 'object' ? t : {}; },
     setTick: function (id, i, on) {
       var all = read('ticks', {});
-      var mine = all[id] || {};
+      var mine = all[id] && typeof all[id] === 'object' ? all[id] : {};
       if (on) mine[i] = true; else delete mine[i];
       all[id] = mine;
       write('ticks', all);

@@ -6,9 +6,9 @@
   var NYBG = window.NYBG;
   var D = NYBG.data || { species: [], webs: [], shared_nodes: {}, tour: { stages: [], stops: [] }, links: {}, assets: { photos: {} } };
 
-  var byId = {};
+  var byId = Object.create(null); // no prototype: #/species/__proto__ must not match anything
   D.species.forEach(function (e) { byId[e.id] = e; });
-  var webById = {};
+  var webById = Object.create(null);
   D.webs.forEach(function (w) { webById[w.id] = w; });
 
   function cap(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : ''; }

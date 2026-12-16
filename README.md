@@ -16,7 +16,39 @@ The raw source files (NYBG species list workbook, Forest Plan PDF, info-page dec
 repository. Regenerating the data needs them next to these folders. The site itself only needs
 `nybg-guide/`. See "What is published" in [`nybg-guide/README.md`](nybg-guide/README.md).
 
-Every push to `main` republishes the site (`.github/workflows/pages.yml`).
+Every push to `main` republishes the site (`.github/workflows/pages.yml`), after the safety check below passes.
+
+## Safety guardrails
+
+The site is built so that a mistake in a content file, a broken or tampered link, or a visitor's own
+browser data cannot take it down or make it run anything it should not.
+
+- **A check runs before every publish.** `node guide-build-kit/tools/check_site.mjs` (needs only Node.js)
+  fails if:
+  - a script the site loads is missing or has a syntax error;
+  - the data does not load, or a tour stop points to a species that is not on the list;
+  - any link or image in the data or in `nurseries.js` is not a web, mail or phone link (for example `javascript:`);
+  - the code builds HTML from text or uses `eval`;
+  - a private file (NYBG spreadsheets, slide decks, Word files, the Brand Guidelines) or a password, key or token is in git.
+
+  GitHub runs it before publishing (`pages.yml`) and on every pull request (`checks.yml`). If it fails,
+  nothing is published and the live site stays as it was. `build_data.py` runs it at the end of the pipeline too.
+- **The site protects itself in the browser.**
+  - Malformed or made-up links (`#/lookup?q=100%`, `#/stop/999`, `#/species/__proto__`) open a normal page.
+    If a page ever fails to draw, Home is shown instead of a blank screen.
+  - Corrupted saved progress is ignored instead of crashing the site.
+  - Unsafe links are dropped when a page is built, even if one gets into the data.
+  - Photos that no longer load (for example, deleted on iNaturalist) are hidden instead of showing a broken image.
+- **No accounts, passwords, cookies, analytics or server.** A visitor's progress stays in their own browser.
+  Only the deploy job can publish, and only after the check.
+- **Tested (December 2026, Microsoft Edge, from `file://` and from a web server):**
+  - All 451 pages show exactly the same text as before these guardrails.
+  - None of 45 break attempts crashed the site (bad links, corrupted saved data, planted unsafe links).
+  - Each planted problem (a stray comma, a `javascript:` link, a spreadsheet, a token) was caught by the check.
+  - Not yet tested in Firefox or Safari.
+- **Recommended on GitHub (repository owner only):**
+  - Settings > Branches: protect `main`, require a pull request and the "Check site" check before merging.
+  - Keep two-factor sign-in on for everyone with write access.
 
 ## Handing the project to NYBG
 

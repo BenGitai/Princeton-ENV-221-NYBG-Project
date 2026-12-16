@@ -46,6 +46,10 @@ The site is only static files, so any host works.
 - **As it is now (GitHub Pages):** every push to the `main` branch republishes the site automatically
   (`.github/workflows/pages.yml`). To run it under NYBG's own GitHub account, fork or transfer the
   repository, then set Settings > Pages > Source to "GitHub Actions" once.
+- **A safety check runs first.** Before each publish, GitHub runs `node guide-build-kit/tools/check_site.mjs`.
+  If a change would break the site, or a private file or password is in the repository, nothing is
+  published and the live site stays as it was. The Actions tab shows what to fix. Details: "Safety
+  guardrails" in `README.md`.
 - **On NYBG's own web server:** upload the contents of `nybg-guide/`. Nothing else is needed. It is about
   75 MB, of which about 58 MB is the read-aloud audio.
 

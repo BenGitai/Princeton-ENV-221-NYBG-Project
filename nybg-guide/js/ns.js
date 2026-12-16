@@ -19,11 +19,32 @@
     }
   }
 
+  /* Links and image sources come from content files that people edit by hand. Only web, mail and phone
+     links and paths inside the site are allowed, so a mistyped or planted "javascript:" link never runs. */
+  var URL_ATTR = /^(href|src|xlink:href|action|formaction|poster)$/i;
+  function safeUrl(v) {
+    var s = String(v);
+    var m = /^([a-z][a-z0-9+.\-]*):/i.exec(s.replace(/[\u0000- \u007f-\u009f]/g, ''));
+    if (!m || /^(https?|mailto|tel)$/i.test(m[1])) return s;
+    if (window.console) console.warn('Garden Escapes blocked an unsafe link: ' + s.slice(0, 80));
+    return null;
+  }
+  NYBG.safeUrl = safeUrl;
+
+  /* A photo that no longer loads (deleted on iNaturalist, or offline) is hidden instead of showing a
+     broken-image icon. Components that offer their own fallback still get the error event. */
+  document.addEventListener('error', function (e) {
+    var t = e.target;
+    if (t && t.tagName === 'IMG') t.style.visibility = 'hidden';
+  }, true);
+
   function setAttrs(el, attrs, isSvg) {
     if (!attrs) return;
     Object.keys(attrs).forEach(function (key) {
       var v = attrs[key];
       if (v == null || v === false) return;
+      if (URL_ATTR.test(key)) { v = safeUrl(v); if (v == null) return; }
+      if (/^on/i.test(key) && typeof v !== 'function') return; // event handlers only as functions, never as text
       if (key === 'class') el.setAttribute('class', v);
       else if (key === 'text') el.textContent = v;
       else if (key === 'style' && typeof v === 'object') Object.keys(v).forEach(function (p) { el.style.setProperty(p, v[p]); });

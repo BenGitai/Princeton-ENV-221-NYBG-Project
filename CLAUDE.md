@@ -80,8 +80,14 @@ for f in nybg-guide/js/*.js nybg-guide/js/*/*.js nybg-guide/data/*.js; do node -
     Guide.pdf`, any `*-cascade.html`. `build_data.py` skips them when absent and reuses their saved
     extractions (`build/info_pages_*.json`, `build/cascade_*.json`, `content/transcribed/`). Do not
     delete those saved files.
-- There is no test suite and no linter. Verify by serving `nybg-guide/` with any static server, opening
-  each route, and checking for console errors, broken images and horizontal overflow at 375px and 1024px+.
+- Run `node guide-build-kit/tools/check_site.mjs` before every push. GitHub runs it before publishing
+  (`pages.yml`) and on pull requests (`checks.yml`), so a failure blocks the publish. Never weaken or skip it
+  to get a deploy through; fix the cause. It is not a full test suite: also serve `nybg-guide/` with any
+  static server, open each route, and check for console errors, broken images and horizontal overflow at
+  375px and 1024px+.
+- Keep the runtime guards: `safeUrl` and the on-handler rule in `js/ns.js` `setAttrs`, `decode`,
+  `stopNumber` and the render try/catch in `js/router.js`, `sameKind` in `js/state.js`, and the
+  prototype-free `byId` maps in `js/store.js`.
 - `fetch_inat.py` calls the iNaturalist API (network); results are cached in `build/inat.json`
   (`--refresh` refetches).
 

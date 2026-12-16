@@ -14,6 +14,17 @@
   'use strict';
   var NYBG = window.NYBG;
 
+  /* A link with a stray "%" (e.g. #/lookup?q=100%) makes decodeURIComponent throw; use the raw text instead. */
+  function decode(s) {
+    try { return decodeURIComponent(s); } catch (e) { return s; }
+  }
+
+  /* The number of a stop that exists on the tour, or null. */
+  function stopNumber(b) {
+    var n = Number(b);
+    return n && NYBG.store && NYBG.store.stop(n) ? n : null;
+  }
+
   function parse(hash) {
     var h = (hash || '').replace(/^#/, '');
     var qi = h.indexOf('?');
@@ -23,16 +34,18 @@
       h.slice(qi + 1).split('&').forEach(function (kv) {
         if (!kv) return;
         var i = kv.indexOf('=');
-        var k = decodeURIComponent(i >= 0 ? kv.slice(0, i) : kv);
-        query[k] = decodeURIComponent((i >= 0 ? kv.slice(i + 1) : '').replace(/\+/g, ' '));
+        var k = decode(i >= 0 ? kv.slice(0, i) : kv);
+        query[k] = decode((i >= 0 ? kv.slice(i + 1) : '').replace(/\+/g, ' '));
       });
     }
-    var parts = path.split('/').filter(Boolean).map(decodeURIComponent);
+    var parts = path.split('/').filter(Boolean).map(decode);
     var a = parts[0] || '', b = parts[1];
     switch (a) {
       case '': return { name: 'home', nav: 'home', params: {} };
-      case 'map': return { name: 'map', nav: 'map', params: { view: 'map', n: b ? Number(b) : null } };
-      case 'stop': return { name: 'map', nav: 'map', params: { view: 'stop', n: Number(b) || 1 } };
+      case 'map': return { name: 'map', nav: 'map', params: { view: 'map', n: stopNumber(b) } };
+      case 'stop': // a stop that does not exist (#/stop/999) opens the plain map
+        return stopNumber(b || 1) ? { name: 'map', nav: 'map', params: { view: 'stop', n: stopNumber(b || 1) } }
+          : { name: 'map', nav: 'map', params: { view: 'map', n: null } };
       case 'species': return { name: 'lookup', nav: 'species', params: { open: b || null } };
       case 'lookup': return { name: 'lookup', nav: 'species', params: { open: null, q: query.q, filter: query.filter } };
       case 'layers': return { name: 'home', nav: 'home', params: { example: true } }; // old links: Home, example open
@@ -52,6 +65,19 @@
     previousHash = lastHash;
     lastHash = hash;
 
+    try {
+      render(route);
+    } catch (err) {
+      /* Safety net: if a page fails to draw (bad link or bad data), show Home instead of a blank screen. */
+      if (window.console) console.error('Garden Escapes could not show ' + hash, err);
+      if (route.name === 'home') throw err;
+      try { if (current && current.el && current.el.nybgDestroy) current.el.nybgDestroy(); } catch (e) { /* ignore */ }
+      current = null;
+      render({ name: 'home', nav: 'home', params: {} });
+    }
+  }
+
+  function render(route) {
     var screen = NYBG.screens[route.name];
     var handled = false;
     if (current && current.name === route.name && current.el && typeof current.el.nybgUpdate === 'function') {
